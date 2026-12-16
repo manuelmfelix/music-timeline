@@ -11,5 +11,5 @@
     "noEmit": true,
     "skipLibCheck": true
   },
-  "include": ["pipeline", "app/src/pack.ts"]
+  "include": ["pipeline", "cards", "app/src/pack.ts"]
 }

@@ -109,12 +109,12 @@ Columns: `id, artist, title, year_override, itunes_track_id_override, clip_start
 ## 6. Card generator (`/cards`)
 
 - Input: `data/songs.lock.json` plus the vinyl style.
-- Output: print-ready PDFs of front pages (QR) and back pages (year, band, title), plus a PNG preview of a few cards.
-- Card size: 60 x 60 mm by default (configurable), 3 mm bleed, crop marks in a home-print variant.
-- Design follows the vinyl style samples: cream sleeve, black record with grooves, label colour by decade (1970s `#C8581A`, 1980s `#C2255C`, 1990s `#12786B`, 2010s `#5B3FD6`; define the rest, including 1950s, 1960s, 2000s and 2020s, with the same contrast care). Fonts: Abril Fatface for the year, DM Sans for text (both open licence).
-- QR: error correction M, encoding `hg:NNN`, at least 28 mm square on the card, dark modules on a light panel with a clear quiet zone. Print the three-digit ID in small text on the scan side, for manual entry. Nothing on the scan side may depend on the song or its decade, and the game's name does not appear on the cards. Check scannability by decoding the generated PNGs in a test.
+- Output: `cards-home.pdf` (A4 sheets), `cards-print-shop.pdf` (one card side per page) and `cards-preview.png`. Every QR code and text is read back from the print-shop PDF before the files are saved.
+- Card size: 60 x 60 mm by default (configurable), 3 mm bleed for the print shop, 2 mm bleed and crop marks in the home-print variant.
+- Design follows the vinyl style samples: cream sleeve, black record with grooves, label colour by decade: before 1950 `#5F3A22`, 1950s `#8E1B1B`, 1960s `#8F6A00`, 1970s `#C8581A`, 1980s `#C2255C`, 1990s `#12786B`, 2000s `#1B62B0`, 2010s `#5B3FD6`, 2020s `#3E4A57` (approved on 2026-12-16). Long titles and artists shrink or wrap, and are never cut off. Fonts: Abril Fatface for the year, DM Sans for text (both open licence).
+- QR: error correction M, encoding `hg:NNN`, at least 28 mm square on the card, dark modules on a light panel with a quiet zone of four modules. Print the three-digit ID in small text above the panel, for manual entry. Nothing on the scan side may depend on the song or its decade, and the game's name does not appear on the cards. Check scannability by decoding the generated PNGs in a test.
 - Backs must be ordered so duplex printing lines up: provide the back pages mirrored for flip-on-long-edge printing, and document it in the README.
-- Suggested approach: an HTML/CSS template per card rendered to PDF with a headless browser.
+- Approach: the PDFs are drawn directly with `pdfkit`, so no headless browser is needed.
 
 ## 7. Rules sheet (`/rules`)
 
