@@ -40,3 +40,5 @@ Do this on one iPhone (iOS 18.4 or later) and one Android phone (current Chrome)
 
 | Date | Phone | Version | Failed steps and notes |
 |---|---|---|---|
+| 2026-12-16 | iPhone | not noted | None. All 17 steps passed (reported by the user) with the 20-song pack. |
+| 2026-12-16 | Android | not noted | None. All 17 steps passed (reported by the user) with the 20-song pack. |
