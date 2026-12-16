@@ -1,0 +1,102 @@
+{
+  "001": {
+    "year": 1984,
+    "artist": "a-ha",
+    "title": "Take On Me"
+  },
+  "002": {
+    "year": 1992,
+    "artist": "Whitney Houston",
+    "title": "I Will Always Love You"
+  },
+  "003": {
+    "year": 1957,
+    "artist": "Elvis Presley",
+    "title": "Jailhouse Rock"
+  },
+  "004": {
+    "year": 1982,
+    "artist": "Michael Jackson",
+    "title": "Billie Jean"
+  },
+  "005": {
+    "year": 2019,
+    "artist": "The Weeknd",
+    "title": "Blinding Lights"
+  },
+  "006": {
+    "year": 1953,
+    "artist": "Amália Rodrigues",
+    "title": "Uma Casa Portuguesa"
+  },
+  "007": {
+    "year": 1975,
+    "artist": "Queen",
+    "title": "Bohemian Rhapsody"
+  },
+  "008": {
+    "year": 1988,
+    "artist": "Xutos & Pontapés",
+    "title": "A Minha Casinha"
+  },
+  "009": {
+    "year": 1991,
+    "artist": "Nirvana",
+    "title": "Smells Like Teen Spirit"
+  },
+  "010": {
+    "year": 1978,
+    "artist": "Gloria Gaynor",
+    "title": "I Will Survive"
+  },
+  "011": {
+    "year": 2008,
+    "artist": "Taylor Swift",
+    "title": "Love Story"
+  },
+  "012": {
+    "year": 2022,
+    "artist": "Harry Styles",
+    "title": "As It Was"
+  },
+  "013": {
+    "year": 2007,
+    "artist": "Da Weasel",
+    "title": "Dialectos da Ternura"
+  },
+  "014": {
+    "year": 1971,
+    "artist": "José Afonso",
+    "title": "Grândola, Vila Morena"
+  },
+  "015": {
+    "year": 1968,
+    "artist": "The Beatles",
+    "title": "Hey Jude"
+  },
+  "016": {
+    "year": 2003,
+    "artist": "Beyoncé",
+    "title": "Crazy in Love"
+  },
+  "017": {
+    "year": 1980,
+    "artist": "Rui Veloso",
+    "title": "Chico Fininho"
+  },
+  "018": {
+    "year": 1958,
+    "artist": "Chuck Berry",
+    "title": "Johnny B. Goode"
+  },
+  "019": {
+    "year": 2013,
+    "artist": "Daft Punk",
+    "title": "Get Lucky"
+  },
+  "020": {
+    "year": 1974,
+    "artist": "Bob Marley & The Wailers",
+    "title": "No Woman, No Cry"
+  }
+}

@@ -1,0 +1,22 @@
+# Audio is never committed
+*.m4a
+*.mp3
+*.wav
+*.flac
+*.aac
+*.ogg
+*.aif
+*.aiff
+*.zip
+/data/manual-audio/
+
+# Build output
+/dist/
+/app/dist/
+
+# Pipeline cache (API responses, downloaded previews)
+/.cache/
+
+node_modules/
+.env*
+.DS_Store

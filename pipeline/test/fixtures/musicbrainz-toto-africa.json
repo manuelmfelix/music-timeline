@@ -1,0 +1,3956 @@
+{
+ "count": 100,
+ "recordings": [
+  {
+   "id": "cc59e001-a034-4aef-a525-77e7c59c29a5",
+   "title": "Africa",
+   "disambiguation": "part of “Popmix” dj-mix by Ben Liebrand",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Popmix",
+     "status": "Official",
+     "date": "2007",
+     "artist-credit": [
+      {
+       "name": "Ben Liebrand"
+      }
+     ],
+     "release-group": {
+      "id": "79c36e1d-a86b-3619-849e-763926753bd9",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "f75d7553-cdf2-4a5f-ac8f-05db7a47fef6",
+   "title": "Africa",
+   "disambiguation": "part of “One Love: Neon Lights” DJ-mix",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "One Love: Neon Lights",
+     "status": "Official",
+     "date": "2008-08-11",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "25b5aae1-3ee1-382e-a165-c5640e46229a",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation",
+       "DJ-mix"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "90bc93c0-117f-42f8-bc00-a1b4697b6519",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Time–Life Rock: Rock Legends",
+     "status": "Official",
+     "date": "2007",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "ec7970ea-00d9-4914-9547-86a257c2b1c9",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "42858f57-7885-43ec-93a1-9c5bd5942d5e",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Quality at a Nice Price",
+     "status": "Official",
+     "date": "1988",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "fced39ec-dd01-4de0-b75a-56966c9c4bfe",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "d686dd57-0aec-4ca5-ad6f-abf691d0f9e3",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "All In: 1978–2018",
+     "status": "Official",
+     "date": "2018-11-30",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "af8aca76-2b2d-44b7-a9c2-80a8626de9ca",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "fb6709b5-58b8-49cd-8356-96524670f0c6",
+   "title": "Africa",
+   "disambiguation": "live, 1990-12-18: Le Zénith, Paris, France",
+   "video": true,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "All In: 1978–2018",
+     "status": "Official",
+     "date": "2018-11-30",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "af8aca76-2b2d-44b7-a9c2-80a8626de9ca",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "b69333bf-7eee-4a0c-9717-bbba67e9a804",
+   "title": "Africa",
+   "disambiguation": "live, 2013-06-25: Atlas Arena, Łódź, Poland",
+   "video": true,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "35th Anniversary Tour – Live in Poland",
+     "status": "Official",
+     "date": "2014-04-25",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "ea3001fb-6e2e-4aff-b0c7-1621092dd2c1",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ]
+     }
+    },
+    {
+     "title": "35th Anniversary Tour – Live in Poland",
+     "status": "Official",
+     "date": "2014-04-25",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "ea3001fb-6e2e-4aff-b0c7-1621092dd2c1",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "9a724ff3-0ffb-4312-8466-f7b69a8f8ecf",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Classic Rock Box, Vol. 2",
+     "status": "Official",
+     "date": "2008",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "e80a510c-be03-48bd-a95c-7e83fb568604",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ea9de250-1006-427e-8357-8922694abe08",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "25th Anniversary: Live in Amsterdam",
+     "status": "Official",
+     "date": "",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "d5500a84-c467-3d70-9e4a-8163a10b19cf",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "9752276c-7f7d-4f48-9e8c-3165bbe6550c",
+   "title": "Africa",
+   "disambiguation": "live, 1993",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Das wohl unmöglichste Konzert des Jahrhunderts: Super Rock",
+     "status": "Official",
+     "date": "1997-09-05",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "a52c0015-5bdd-4b63-8143-e5d0952d58ca",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation",
+       "Live"
+      ]
+     }
+    },
+    {
+     "title": "Sold Out: The Ultimate Selection of Live Performances",
+     "status": "Official",
+     "date": "2008",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "540a160e-3f5f-408a-a1c9-9660a9fe08b8",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation",
+       "Live"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "0fb83e0f-465d-4687-82d5-c1a4f3cb1b86",
+   "title": "Africa",
+   "disambiguation": "live",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "20 Jahre Donau Insel Fest: Live!",
+     "status": "Official",
+     "date": "2003",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "4805bd11-e0c3-4dc5-9a7d-bbcfaa1c6d4a",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation",
+       "Live"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "6d23cc8c-3876-4158-9619-0c0fb35e2716",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Sony Music Pop & Reggae",
+     "status": "Official",
+     "date": "1995",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "6ef94c54-747f-4e71-a7b1-3f090b1ad02d",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "0ceddb7a-1c56-4859-9335-7dab8f557279",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Meine 80er",
+     "status": "Official",
+     "date": "2020-07-17",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "bfc3bb19-32bd-4819-a765-5be65e35d8b6",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "77921b97-9fbe-4754-8851-48ebd3489293",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "NOW That’s What I Call Timeless: The Eternal Collection",
+     "status": "Official",
+     "date": "2026-01-30",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "265fd0f0-cb7f-487d-92ce-58707142486c",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    },
+    {
+     "title": "NOW That’s What I Call Timeless - The Eternal Collection",
+     "status": "Official",
+     "date": "2026-01-30",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "265fd0f0-cb7f-487d-92ce-58707142486c",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    },
+    {
+     "title": "NOW That’s What I Call Timeless: The Eternal Collection",
+     "status": "Official",
+     "date": "2026-01-30",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "265fd0f0-cb7f-487d-92ce-58707142486c",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "a00e2c28-3667-4f60-969c-46940a61842b",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "The Greatest Popsongs of the 80’s",
+     "status": "Official",
+     "date": "1985",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "e51af863-fb2f-4582-a0ab-8761fa749e6c",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "8a06d32d-30a5-4ed2-ad9c-80c60ce20812",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Rock Classics",
+     "status": "Official",
+     "date": "1990",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "979a4d3c-1da3-4653-a04d-52dcc6dee7aa",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    },
+    {
+     "title": "Billboard Top Hits: 1983",
+     "status": "Official",
+     "date": "1992-09-15",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "16a9cd68-3b92-3a72-bb68-f86b4a72e3a2",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    },
+    {
+     "title": "Billboard Top Hits: 1983",
+     "status": "Official",
+     "date": "1992-09-15",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "16a9cd68-3b92-3a72-bb68-f86b4a72e3a2",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "6f637db8-3c7a-4eb5-b915-b69bb110edda",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "The Original Rock Meets Classic, Vol. 2",
+     "status": "Official",
+     "date": "2014",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "1105ec14-c449-4d74-8588-848db13c5a1c",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "c7d9e152-31c0-409c-b649-38304e856fe1",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Magic Moments",
+     "status": "Official",
+     "date": "1992",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "b912cae7-e5c2-3da2-b14b-f45cb12f78de",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    },
+    {
+     "title": "Rock Anthems",
+     "status": "Official",
+     "date": "1998",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "fb65afcb-f2a6-3552-99b3-fec07ae9a7d1",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "3ca95b72-e507-4fc5-80c6-6bef323764ef",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "The Best of Soft Rock, Volume 2",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "9e6304fd-8e79-35c0-aa8f-db352931615b",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "61c183a2-2c1a-49bc-a193-5b74b33ebe31",
+   "title": "Africa",
+   "disambiguation": "live, 1990-10-05: Le Zénith, Paris, France",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Best of Live Vol. 1",
+     "status": "Official",
+     "date": "1992",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "a9955235-6762-4d88-b018-0d9c9f0e111e",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    },
+    {
+     "title": "1990-10-05: Energy: Live in Zenith, Paris, France",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "ba1df410-5727-3d29-a2d2-a0832004c4be",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "c6d8bb8c-c141-4203-bf73-e83e684115b9",
+   "title": "Africa",
+   "disambiguation": "live, 2003-05-29: Amsterdam, Netherlands",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "25th Anniversary: Live in Amsterdam",
+     "status": "Official",
+     "date": "2003",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "d5500a84-c467-3d70-9e4a-8163a10b19cf",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ]
+     }
+    },
+    {
+     "title": "25th Anniversary: Live in Amsterdam",
+     "status": "Official",
+     "date": "2003",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "d5500a84-c467-3d70-9e4a-8163a10b19cf",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ]
+     }
+    },
+    {
+     "title": "25th Anniversary: Live in Amsterdam",
+     "status": "Official",
+     "date": "2003-09-22",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "d5500a84-c467-3d70-9e4a-8163a10b19cf",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "4c15871a-9b04-47f2-bf44-ccd5dd4c3777",
+   "title": "Africa",
+   "disambiguation": "live, 1992-12-14: Universal Amphitheatre, Universal City, CA, USA",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Jeff Porcaro Tribute Concert",
+     "status": "Official",
+     "date": "1992-12-14",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "941c47de-a0f5-4fc2-9a7f-b9f78290ea8d",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ]
+     }
+    },
+    {
+     "title": "Jeff Porcaro Tribute Concert",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "941c47de-a0f5-4fc2-9a7f-b9f78290ea8d",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ff7ba888-6d35-4437-b1ca-7470e4c3a904",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "DER LETZTE BULLE - MICKs MIX TAPE",
+     "status": "Official",
+     "date": "2019",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "012bf6d4-6c52-4216-944d-e918ce416b1c",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "e47b786a-36b5-40d4-998c-ef8bd3027ca9",
+   "title": "Africa",
+   "disambiguation": "live, 1991-07-05: Casino de Montreux, Montreux, Switzerland",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Live at Montreux 1991",
+     "status": "Official",
+     "date": "2016",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "ee9f9e5b-33d3-473c-a2e1-7cf0f01a4650",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ]
+     }
+    },
+    {
+     "title": "Live at Montreux 1991",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "ee9f9e5b-33d3-473c-a2e1-7cf0f01a4650",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "9057dd42-10ff-427f-8cad-de8a788ebfd3",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Superchart 83, Volume One",
+     "status": "Official",
+     "date": "1983",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "55c256ce-46c1-4113-9d87-9190a153c1e9",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    },
+    {
+     "title": "100 No. 1 Hits",
+     "status": "Official",
+     "date": "1997",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "72597928-f7be-493a-ac06-a1cf32e988df",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "5ca91762-43d4-4d37-bd5c-ce875013394b",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Happy",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "3dac1d38-d4fb-4806-9a1a-8893dd3b52f9",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ea1c6b8f-30d5-476d-a1c1-33f4b246e377",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Feel Like Making Love",
+     "status": "Official",
+     "date": "1995",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "b10906a9-c2f1-332f-a065-3871f2f1a7fa",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    },
+    {
+     "title": "Mega Party, Volume 7",
+     "status": "Official",
+     "date": "2006-09-12",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "020bf53a-0193-3491-b1d9-0689b80a324f",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    },
+    {
+     "title": "Absolute 80’s",
+     "status": "Official",
+     "date": "2008",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "d5880bfc-dd60-3311-a3c4-b551253a60eb",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "d9600dc5-b5fa-4147-88a3-e5d75995e644",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Classic Rock: The Box Set Series",
+     "status": "Official",
+     "date": "2014-05-27",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "86c278d6-fa01-4c88-940b-491239193af6",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "dd9a104f-7372-4a4f-b855-28e2f02714bd",
+   "title": "Africa",
+   "disambiguation": "live, 2013-06-25: Atlas Arena, Łódź, Poland",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "35th Anniversary: Live in Poland",
+     "status": "Official",
+     "date": "2014-04-29",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "ea3001fb-6e2e-4aff-b0c7-1621092dd2c1",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ad0c9021-b343-40da-8a17-fe75516c064e",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Hits + Stars Eighties",
+     "status": "Official",
+     "date": "2009-11-20",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "f156b77f-841a-41ca-9b25-25028a259cb8",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "2e7e9f6b-dda0-4e34-8fc1-2a7512df73e6",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "American Heartbeat",
+     "status": "Official",
+     "date": "1984",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "bddbc075-f1b0-3edd-98c2-b85aa748f07f",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "d93ba6ec-081f-4276-8472-64f0d70e0fd5",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Car Songs",
+     "status": "Official",
+     "date": "2019",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "409c1afe-d12a-4aee-982e-05793925c4ee",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "2853fe85-aab5-44bc-8b52-a928b1d7fbd3",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Class of 94.7",
+     "status": "Official",
+     "date": "1997",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "beda9c7e-13ca-4ba6-a644-a69ee0dc9b14",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "5ecd751b-95ba-48a6-a7e1-b7a9e5579786",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "80's Navi",
+     "status": "Official",
+     "date": "2005-02-02",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "63070aeb-df46-4e7d-9597-b04405c3da41",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    },
+    {
+     "title": "Superstars & Classic Hits 2",
+     "status": "Official",
+     "date": "",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "1141dcfa-756e-49cf-8566-50ac6c712706",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "a3b4c650-b6a1-44e4-b192-a6bfe1b670ce",
+   "title": "Africa",
+   "disambiguation": "live, 1993",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Absolutely Live",
+     "status": "Official",
+     "date": "1993-09-27",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "c69ebaf1-fd41-3c03-896e-6004ecb4b557",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ]
+     }
+    },
+    {
+     "title": "Absolutely Live",
+     "status": "Official",
+     "date": "1993-10-28",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "c69ebaf1-fd41-3c03-896e-6004ecb4b557",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "f2436f25-9c6b-46f4-a751-c8845f1ff14f",
+   "title": "Africa",
+   "disambiguation": "5.1 mix",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Toto IV",
+     "status": "Official",
+     "date": "2002-05-28",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "0d70d25f-a64a-3eed-8b26-13fe068a4519",
+      "primary-type": "Album"
+     }
+    },
+    {
+     "title": "Toto IV",
+     "status": "Official",
+     "date": "2003",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "0d70d25f-a64a-3eed-8b26-13fe068a4519",
+      "primary-type": "Album"
+     }
+    },
+    {
+     "title": "Toto IV",
+     "status": "Official",
+     "date": "2022-08-03",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "0d70d25f-a64a-3eed-8b26-13fe068a4519",
+      "primary-type": "Album"
+     }
+    }
+   ]
+  },
+  {
+   "id": "090ad92e-eb2f-44d8-94bd-6713b994a863",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Eighties #2’s & #3’s",
+     "status": "Official",
+     "date": "2024-06-15",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "3892b4b7-24fb-4e29-b59e-989799e4c005",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "6c37a29e-a616-4ace-b720-2f449d43c28d",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "De 50 Grootste 80’s Hits",
+     "status": "Official",
+     "date": "2008",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "478f0dc0-b6cb-4b4e-8071-59ae1ba25a7f",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "f367e2c5-51f9-486d-8f59-704a6e51cd7a",
+   "title": "Africa",
+   "disambiguation": "live at Le Zenith, Paris in October 1990",
+   "video": true,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "The Collection",
+     "status": "Official",
+     "date": "2008-03-17",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "94c6bc9b-8e5f-4a08-b5ce-6569a4bff3b2",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "4c13ed17-7d29-4467-a20d-7061acf0c25d",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Los 100 mayores éxitos de los 80",
+     "status": "Official",
+     "date": "1997",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "c1bf92f9-7dda-3cc1-855a-fc225faaff48",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "69d0e896-7816-48c9-805c-f8df86dd185e",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "1983: The Best Year of My Life!",
+     "status": "Official",
+     "date": "2011",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "d05adcc5-52d2-43da-bc94-47c31052112f",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "948d0a37-4782-41f2-ac4d-cefcea514cce",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Ronny’s Pop Show 80er Jahre Megamix",
+     "status": "Official",
+     "date": "2002",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "0417ba7e-fc25-40c8-8751-84f0045a7534",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "6b06fb90-5cc3-4af5-9cdf-143c8cf6762c",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Rebels: 32 Giants of Rock",
+     "status": "Official",
+     "date": "2007",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "fb55c17a-b1a7-4342-b630-cc26844012e7",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "016ebdbe-7d8e-4161-9f9f-2cfba6f86fe8",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Greatest Hits Live",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "b0a91062-4cf6-4aa3-a734-c738f347c009",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "d189ea8e-423a-4377-afb4-2ca412a023d6",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Super Rock Stars, Volume 1",
+     "status": "Official",
+     "date": "1997",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "9561b0fd-9781-431a-9f7c-17d10a19c361",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "60492a9a-2a34-4141-88ab-1bd35981719c",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "The Very Best of Rock (1980-83)",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "a5aeb441-a7dc-40da-b589-b3ccc3410f57",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "e5e6b53b-d697-41ee-a8e1-87a584ee35c1",
+   "title": "Africa",
+   "disambiguation": "live, 1990-10; Le Zenith, Paris",
+   "video": true,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Greatest Hits Live....and More",
+     "status": "Official",
+     "date": "2002-10-21",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "d2451ce3-03f8-4f67-839e-c6170910599b",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "334f8a39-9b8e-4af7-8abe-7f49885e608c",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "NOW That's What I Call An 80s Summer",
+     "status": "Official",
+     "date": "2026-06-12",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "76b06180-7097-4ded-b7aa-8180c6786120",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "acda683b-5de6-4369-bac9-67920e82840e",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Hits 80",
+     "status": "Official",
+     "date": "2002",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "9131e818-232f-40a3-8995-27f0b5d36c6c",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "fa27671e-2687-47d1-b68c-d5355380f57d",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "1980’s Radio Hits",
+     "status": "Official",
+     "date": "1999",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "e03624e0-c5b3-3650-8910-8c0b6d18fdf7",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "6fa7cb1c-79c9-48ef-96f4-62d9c3a2def7",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Platinum 2: The Best Hits Selection",
+     "status": "Official",
+     "date": "2002",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "7e590073-9017-4ef3-b88b-79cd5ed8b7ca",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "0d35e251-6396-4489-8ff6-87e0e7de5d79",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "The Hits Album: Super Stars the 80s",
+     "status": "Official",
+     "date": "2025",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "bc6a2153-a207-4cd2-86ed-fe4ed6c07d88",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "8f8682c6-a313-4962-8038-41be030bd18c",
+   "title": "Africa",
+   "disambiguation": "live, 2007",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Falling in Between: Live",
+     "status": "Official",
+     "date": "2007",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "058e6a49-6ad9-390f-88c5-51975fa519bc",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ]
+     }
+    },
+    {
+     "title": "Falling in Between Live",
+     "status": "Official",
+     "date": "2007",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "058e6a49-6ad9-390f-88c5-51975fa519bc",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ]
+     }
+    },
+    {
+     "title": "Falling in Between: Live",
+     "status": "Official",
+     "date": "2007-11",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "058e6a49-6ad9-390f-88c5-51975fa519bc",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "8c5f1ed7-5b2c-4daf-9b82-ee5f9e732d5f",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "The Sound of Magic",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "2cf99ef2-7edf-460f-ad36-b7597d0d777d",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "0c14d17f-1330-4a4d-b2d7-3cb0eb5c117e",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Simply the Best 80s",
+     "status": "Official",
+     "date": "2018",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "153317d2-f4a3-45b4-80e1-978fe215878a",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "5cd9cd6e-d9d3-4930-8274-775d38172167",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "The All Time Greatest Car Sing‐a‐Long",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "56d16bdf-4e8f-492c-97df-b1c00a37052d",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "be6002d2-9d0a-4db6-9249-5556d2a42dab",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "The Best College Classics in the World... Ever!",
+     "status": "Official",
+     "date": "2004-09",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "2267f1b5-e1cf-439a-b979-440976022faf",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "5b916cc2-34ee-42f1-b29e-406f0fdd5a3a",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Outoppie Rock: Never Too Old to Rock",
+     "status": "Official",
+     "date": "",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "f2f4c855-8d19-4400-aa1a-234eb52685b4"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a7125116-53d1-4bea-8a03-2f63ca4004aa",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Nachtschicht, vol. 4",
+     "status": "Official",
+     "date": "2001",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "d6ec6445-a2ca-423f-89e1-62b1b1bb4517",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "c456aa3d-3e79-4800-a25d-360bc625f063",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Party Mums: Your Ultimate Party Music",
+     "status": "Official",
+     "date": "2017",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "80a0c9fe-7457-451e-958d-ce44d374443a",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "483141f2-1d20-42f2-8100-56b7e83c4449",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Mr. Radio's Hits On Air",
+     "status": "Official",
+     "date": "2004",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "5a5ce10d-eb8c-4fc3-903d-034181f87156",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "fc2b37a8-bca9-46f1-9d89-055dd1d8cc45",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Le Disque d'or des années 80",
+     "status": "Official",
+     "date": "2022-11-04",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "8443d304-5972-47f6-b8a6-11478ca59689",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ea470154-1bca-4c5b-80be-894d386805d3",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "The Best Singles of All Time",
+     "status": "Official",
+     "date": "1999",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "71e9d1e8-a8bc-3e4a-a499-61ecb292a14a",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "25c5906c-5912-47c5-9a5a-1aacc4220013",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": true,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "The Ultimate Clip Collection",
+     "status": "Official",
+     "date": "2004",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "43e4aa5f-e4f2-49d7-b588-c7e5a47d2fd2",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "42832cbc-75d2-44ac-a5fe-adee938359fa",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": true,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "The Power of Love",
+     "status": "Official",
+     "date": "2004",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "555e0fe7-cbf6-45da-a377-293d24278010",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    },
+    {
+     "title": "Past to Present 1977–1990",
+     "status": "Official",
+     "date": "2009-03-25",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "af99e565-8399-3c45-acea-7ab891f85633",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    },
+    {
+     "title": "Anos 80: A década de ouro",
+     "status": "Official",
+     "date": "2009-04-01",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "0025a839-7748-43a5-820d-ace9c31f1b80",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "6fd7416a-b81b-4f9e-b4b2-674d358d26bb",
+   "title": "Africa",
+   "disambiguation": "single version",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Africa",
+     "status": "Official",
+     "date": "1982",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "5754545e-891d-4556-bc61-9643ade389c8",
+      "primary-type": "Single"
+     }
+    },
+    {
+     "title": "Hits of '83, Vol. 2",
+     "status": "Official",
+     "date": "1983",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "a615fd52-a3d7-4829-a6c9-cdad8873a3f3",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    },
+    {
+     "title": "Chart Encounters of the Hit Kind",
+     "status": "Official",
+     "date": "1983",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "7c0e6d75-0198-4468-9433-c1bb212f1b55",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "37c96cd8-810b-4314-a1fa-4ef3c257d3eb",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Radio Kiss Kiss: 40 anni di emozioni vissute insieme",
+     "status": "Official",
+     "date": "2016-12-21",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "08fb1567-97be-4f11-809f-e93305475a22",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "dd0943e8-cda7-4c7b-a442-752e6fb30ace",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "The Ultimate 80’s Ballads",
+     "status": "Official",
+     "date": "1994",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "4fa06f5f-f5cd-47df-a95e-2a7478438197",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "45e9ad8d-f400-4f7c-b557-7004f6022e4e",
+   "title": "Africa",
+   "disambiguation": "part of “Summer Waves, Vol. 4” DJ-mix",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Summer Waves, Vol. 4",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "Cookin’ Soul"
+      }
+     ],
+     "release-group": {
+      "id": "cf1482b1-5afc-4d25-b393-07520caf1691",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation",
+       "DJ-mix",
+       "Mixtape/Street"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ae3316d0-fe7a-4a28-b9e3-365b189b9f87",
+   "title": "Africa",
+   "disambiguation": "live, 2018-03-17: Ziggo Dome, Amsterdam, Netherlands",
+   "video": true,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "40 Tours Around the Sun",
+     "status": "Official",
+     "date": "2019-03-22",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "b8163f61-5d48-4c93-b102-21b464525516",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "1680315a-267c-429f-b8d5-9b54bd3aebc0",
+   "title": "Africa",
+   "disambiguation": "single version",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "101 More 80s Hits",
+     "status": "Official",
+     "date": "2009",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "d4f07f78-97db-451c-b24d-fde259988fac",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    },
+    {
+     "title": "The Pop Years: 1982–1983",
+     "status": "Official",
+     "date": "2009-05-08",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "b85a4284-6739-4a3a-be0a-efc551b0a185",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    },
+    {
+     "title": "The Pop Years: The 80s",
+     "status": "Official",
+     "date": "2010-07-26",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "bc63585b-78e0-4103-83c8-57a8eb8eaaf1",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "bac5c959-87f5-47a2-803c-ebdb49cda04d",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "NOW That’s What I Call Rock Anthems",
+     "status": "Official",
+     "date": "2024-05-31",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "4b3ce95d-c1cb-4b5f-9bce-bbbbee987505",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "e6778500-1517-4542-bf09-5b6c7674d0ac",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "The Definitive 80’s",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "04a5c222-6395-4003-97c5-98296570ff51",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "885839d3-5a4c-4c9c-b87b-21f7e6be625e",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "80s Fitness!",
+     "status": "Official",
+     "date": "2019",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "e3168143-ab54-40a3-99f9-7a8626d93381",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "499f9378-ddbb-49f0-a800-920c5d63baff",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Pop Giganten: Hits der 80er, Vol. II",
+     "status": "Official",
+     "date": "1994-07-04",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "acd2ab87-112c-31b1-afa3-984b08e6d82e",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    },
+    {
+     "title": "Best of Super Stars, Volume 2",
+     "status": "Official",
+     "date": "1999",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "e7d48f8c-0de5-4c1a-8aa2-d78c39846f74",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    },
+    {
+     "title": "Absolute Hits: Driving Rock Ballads",
+     "status": "Official",
+     "date": "2007",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "f720c7bd-608d-4f00-b2a6-de45287781af",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "d76989c0-68f1-45b5-80fa-04e09fa0579b",
+   "title": "Africa",
+   "disambiguation": "live recording",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Toto XX: 1977–1997",
+     "status": "Official",
+     "date": "1998",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "a9edc58b-c9eb-3c66-958e-cab936f57895",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    },
+    {
+     "title": "Toto XX: 1977–1997",
+     "status": "Official",
+     "date": "1998-05-13",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "a9edc58b-c9eb-3c66-958e-cab936f57895",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    },
+    {
+     "title": "Toto XX: 1977–1997",
+     "status": "Official",
+     "date": "1998-12-08",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "a9edc58b-c9eb-3c66-958e-cab936f57895",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "45147ec6-39a6-4c1e-8815-c557b7f2f146",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Greatest Ever! Driving Songs: The Definitive Collection",
+     "status": "Official",
+     "date": "2007-06-11",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "476d8494-5a0a-3be4-8b62-879a6665fc36",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "4d89c734-db46-4418-86c0-3f00814412bd",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Africa",
+     "status": "Official",
+     "date": "1982",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "5754545e-891d-4556-bc61-9643ade389c8",
+      "primary-type": "Single"
+     }
+    },
+    {
+     "title": "Africa",
+     "status": "Official",
+     "date": "1982",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "5754545e-891d-4556-bc61-9643ade389c8",
+      "primary-type": "Single"
+     }
+    },
+    {
+     "title": "25 Years of Rock ’n’ Roll: 1983: 20 of the Year’s Greatest Tracks",
+     "status": "Official",
+     "date": "1988",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "94ade07e-62d4-4146-98e0-115b13655434",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "2b40c2d0-8c9b-41d7-a605-585a7e729d46",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Together Forever",
+     "status": "Official",
+     "date": "2008-08-28",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "090ba03b-d50f-4d36-bb5b-8da1e8825b50",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "91598a31-7e0c-43d3-aed0-18ff50c9e860",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "De beste wereldsterren ooit",
+     "status": "Official",
+     "date": "2006",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "c5c5abed-64b3-496c-aeb8-aad03ea73dad",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "6475f0c2-ea4c-4439-a334-3725e6192f89",
+   "title": "Africa",
+   "disambiguation": "live, 2018-03-17: Ziggo Dome, Amsterdam, Netherlands",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "40 Tours Around the Sun",
+     "status": "Official",
+     "date": "2018-10-12",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "b8163f61-5d48-4c93-b102-21b464525516",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ]
+     }
+    },
+    {
+     "title": "40 Tours Around the Sun",
+     "status": "Official",
+     "date": "2019-01-30",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "b8163f61-5d48-4c93-b102-21b464525516",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ]
+     }
+    },
+    {
+     "title": "40 Tours Around the Sun",
+     "status": "Official",
+     "date": "2019-01-30",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "b8163f61-5d48-4c93-b102-21b464525516",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "05dcabec-0163-4b95-a7b4-c14abc5f3e96",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Greatest Ever! Power Ballads",
+     "status": "Official",
+     "date": "2006-11-27",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "24e5a277-69d0-42c7-a6be-529739f71b4a",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    },
+    {
+     "title": "Gold: Das Album der Weltstars",
+     "status": "Official",
+     "date": "2010",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "cfd4022e-94f3-482b-83d1-af48ec465486",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    },
+    {
+     "title": "Bravo Hits 80’s, Vol.2",
+     "status": "Bootleg",
+     "date": "2022-04-29",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "7f355a14-3431-4cd5-907e-204b84f891d3",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "55dc4892-b5ae-4bd7-9e98-2a0d4dd53cbc",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Toto IV",
+     "status": "Official",
+     "date": "1982",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "0d70d25f-a64a-3eed-8b26-13fe068a4519",
+      "primary-type": "Album"
+     }
+    },
+    {
+     "title": "Toto IV",
+     "status": "Official",
+     "date": "1982",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "0d70d25f-a64a-3eed-8b26-13fe068a4519",
+      "primary-type": "Album"
+     }
+    },
+    {
+     "title": "Toto IV",
+     "status": "Official",
+     "date": "1982",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "0d70d25f-a64a-3eed-8b26-13fe068a4519",
+      "primary-type": "Album"
+     }
+    }
+   ]
+  },
+  {
+   "id": "830f5725-ad78-40d4-b464-96a05970ab4b",
+   "title": "Africa (live)",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Audio’s Audiophile, Volume 11: Power Beats",
+     "status": "Official",
+     "date": "2000",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "66a60b8f-d54d-4580-baa0-8e16bffec506",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "5a1c6de3-1c55-4c8c-b2fd-78e1835a7399",
+   "title": "Africa (live)",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Classic Rock: Live Rock",
+     "status": "Official",
+     "date": "1999",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "b601833b-f25b-3205-91a9-328308c2547e",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation",
+       "Live"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "1ac86918-4c20-4672-a27a-850ceecd3554",
+   "title": "Africa (live)",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Africa",
+     "status": "Official",
+     "date": "1991",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "5754545e-891d-4556-bc61-9643ade389c8",
+      "primary-type": "Single"
+     }
+    }
+   ]
+  },
+  {
+   "id": "040384d4-1384-436e-a686-983bf301ce7c",
+   "title": "Africa (live)",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "All In: 1978–2018",
+     "status": "Official",
+     "date": "2018-11-30",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "af8aca76-2b2d-44b7-a9c2-80a8626de9ca",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "68df58bf-39b8-41c4-991e-5cdb9589bdc9",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto Cutugno",
+     "artist": {
+      "name": "Toto Cutugno"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Le più belle canzoni di Toto Cutugno",
+     "status": "Official",
+     "date": "1986",
+     "artist-credit": [
+      {
+       "name": "Toto Cutugno"
+      }
+     ],
+     "release-group": {
+      "id": "008cb496-f6f2-40a6-ab53-c4ee0ea2fccf",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "0d5012cf-5954-40bb-a8cb-282fd5730c5c",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto Cutugno",
+     "artist": {
+      "name": "Toto Cutugno"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Toto Cutugno",
+     "status": "Official",
+     "date": "1992",
+     "artist-credit": [
+      {
+       "name": "Toto Cutugno"
+      }
+     ],
+     "release-group": {
+      "id": "d3f879ad-ab69-427f-8158-e370a5da4931",
+      "primary-type": "Album"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca7b8e06-9c15-4091-95f4-068dcd8f7e3a",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto Cutugno",
+     "artist": {
+      "name": "Toto Cutugno"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Canción italiana - Grandes Éxitos de la Música Ligera Italiana",
+     "status": "Official",
+     "date": "1992",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "e2d01f6c-df70-4fec-83a2-0a4258337707",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    },
+    {
+     "title": "Greatest Hits",
+     "status": "Official",
+     "date": "2002",
+     "artist-credit": [
+      {
+       "name": "Toto Cutugno"
+      }
+     ],
+     "release-group": {
+      "id": "0837febe-1875-4550-8a04-4f57c4dd508e",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "643dc5fe-7215-455b-b0dd-5d621f0003e3",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto Cutugno",
+     "artist": {
+      "name": "Toto Cutugno"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "The Very Best of Toto Cutugno",
+     "status": "Official",
+     "date": "1995",
+     "artist-credit": [
+      {
+       "name": "Toto Cutugno"
+      }
+     ],
+     "release-group": {
+      "id": "2532dc4d-dd1c-492f-955a-19b36c5cf00d",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "2a8953b1-c7fe-4ef6-aa26-f07c471f5f24",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto Cutugno",
+     "artist": {
+      "name": "Toto Cutugno"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Cantando",
+     "status": "Official",
+     "date": "2005",
+     "artist-credit": [
+      {
+       "name": "Toto Cutugno"
+      }
+     ],
+     "release-group": {
+      "id": "462a93bc-1f53-4c32-a646-1ae3b17e6ee3",
+      "primary-type": "Album"
+     }
+    },
+    {
+     "title": "Cantando",
+     "status": "Official",
+     "date": "2006",
+     "artist-credit": [
+      {
+       "name": "Toto Cutugno"
+      }
+     ],
+     "release-group": {
+      "id": "462a93bc-1f53-4c32-a646-1ae3b17e6ee3",
+      "primary-type": "Album"
+     }
+    }
+   ]
+  },
+  {
+   "id": "02ddf1a5-3e47-4ab8-a71a-a4350da45adb",
+   "title": "Africa (live 1992)",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Journey’s End (Live 1992)",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "Toto"
+      }
+     ],
+     "release-group": {
+      "id": "49eef39d-faa7-4209-9782-0249e0ca8273",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "8ddb41a1-fa37-4473-bab0-395c55a7f87f",
+   "title": "Africa (5.1 mix)",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "New Sound Experience",
+     "status": "Official",
+     "date": "2004",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "68cd8c26-081b-4a71-8ffe-aa79e576f577",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "13649a37-0732-4e4f-9332-7d93e917ff98",
+   "title": "Africa (single version)",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Now That’s What I Call Soft Rock & Power Pop Anthems",
+     "status": "Official",
+     "date": "2026-05-29",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "f107e51b-3895-426e-bd6c-f837e619d820",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "155a9d30-581b-4494-9385-ddb404af2b76",
+   "title": "Africa (single version)",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "The Best Soft Rock Album in the World… Ever!",
+     "status": "Official",
+     "date": "",
+     "artist-credit": [
+      {
+       "name": "Various Artists"
+      }
+     ],
+     "release-group": {
+      "id": "2a873343-86a4-4325-b75a-8086fa2d9093",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "1ed876bd-65a1-40cf-ab59-198a93b29ac7",
+   "title": "Africa Addio",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto Torquati",
+     "artist": {
+      "name": "Toto Torquati"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "Antonio Torquati",
+     "status": "Official",
+     "date": "1972",
+     "artist-credit": [
+      {
+       "name": "Toto Torquati"
+      }
+     ],
+     "release-group": {
+      "id": "0e4b29d0-997b-4d63-a3be-cc22933f85e7",
+      "primary-type": "Album"
+     }
+    }
+   ]
+  },
+  {
+   "id": "0dd9ac02-24c7-4a91-bb26-ca43dc8cab2e",
+   "title": "Africa",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Daryl Verah",
+     "artist": {
+      "name": "Daryl Verah"
+     }
+    },
+    {
+     "name": "Toto",
+     "artist": {
+      "name": "Toto"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "The Voyager: Borderline Reality",
+     "status": "Official",
+     "date": "2012-12-21",
+     "artist-credit": [
+      {
+       "name": "Daryl Verah"
+      }
+     ],
+     "release-group": {
+      "id": "7a7bea8b-364e-448e-bc81-9289f919c186",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Mixtape/Street"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "a86e8f07-e46a-4788-bb04-90f34750610c",
+   "title": "Africa (L'Été indien)",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto Cutugno",
+     "artist": {
+      "name": "Toto Cutugno"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "The Very Best Of",
+     "status": "Official",
+     "date": "1991",
+     "artist-credit": [
+      {
+       "name": "Toto Cutugno"
+      }
+     ],
+     "release-group": {
+      "id": "65387ec5-8d92-4887-8c4d-c1738b94de2a",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "f7f560a1-5cb9-4142-bf98-127390badffa",
+   "title": "Africa (l'été indien)",
+   "disambiguation": null,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Toto Cutugno",
+     "artist": {
+      "name": "Toto Cutugno"
+     }
+    }
+   ],
+   "releases": [
+    {
+     "title": "16 Hits",
+     "status": "Official",
+     "date": "1990",
+     "artist-credit": [
+      {
+       "name": "Toto Cutugno"
+      }
+     ],
+     "release-group": {
+      "id": "6916f0a0-1ba5-341b-a203-d1771b4b1090",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

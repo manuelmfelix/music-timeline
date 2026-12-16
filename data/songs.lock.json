@@ -1,0 +1,533 @@
+{
+  "lastId": 20,
+  "songs": {
+    "001": {
+      "artist": "a-ha",
+      "title": "Take On Me",
+      "year": 1984,
+      "yearSource": "musicbrainz",
+      "flags": [],
+      "itunesFor": "a-ha | Take On Me",
+      "itunes": {
+        "track": {
+          "trackId": 368555810,
+          "storefront": "PT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/38/02/2b3802d7-c646-e2ba-d85d-e968c4149bb2/mzaf_1456367453160287920.plus.aac.p.m4a",
+          "artistName": "a-ha",
+          "trackName": "Take On Me",
+          "collectionName": "The Singles 1984-2004 (Remastered)",
+          "releaseYear": 1984,
+          "version": "studio"
+        }
+      },
+      "musicbrainzFor": "a-ha | Take On Me",
+      "musicbrainz": {
+        "year": 1984,
+        "release": "Take On Me (Original) (1984-10-19)",
+        "recordings": 42
+      }
+    },
+    "002": {
+      "artist": "Whitney Houston",
+      "title": "I Will Always Love You",
+      "year": 1992,
+      "yearSource": "musicbrainz",
+      "flags": [],
+      "itunesFor": "Whitney Houston | I Will Always Love You",
+      "itunes": {
+        "track": {
+          "trackId": 388151901,
+          "storefront": "PT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/d2/1a/03d21aca-c69e-09af-03ef-118004e68ab5/mzaf_17408932698913708736.plus.aac.p.m4a",
+          "artistName": "Whitney Houston",
+          "trackName": "I Will Always Love You",
+          "collectionName": "The Bodyguard (Original Soundtrack Album)",
+          "releaseYear": 1992,
+          "version": "studio"
+        }
+      },
+      "musicbrainzFor": "Whitney Houston | I Will Always Love You",
+      "musicbrainz": {
+        "year": 1992,
+        "release": "The Bodyguard (Original Soundtrack Album) (1992-11-17)",
+        "recordings": 14
+      }
+    },
+    "003": {
+      "artist": "Elvis Presley",
+      "title": "Jailhouse Rock",
+      "year": 1957,
+      "yearSource": "musicbrainz",
+      "flags": [],
+      "itunesFor": "Elvis Presley | Jailhouse Rock",
+      "itunes": {
+        "track": {
+          "trackId": 388127937,
+          "storefront": "PT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c6/ec/2a/c6ec2a92-ffe4-2c99-a7fe-7184ad6c422e/mzaf_18174769531383869947.plus.aac.p.m4a",
+          "artistName": "Elvis Presley",
+          "trackName": "Jailhouse Rock",
+          "collectionName": "Elv1s: 30 #1 Hits",
+          "releaseYear": 1957,
+          "version": "studio"
+        }
+      },
+      "musicbrainzFor": "Elvis Presley | Jailhouse Rock",
+      "musicbrainz": {
+        "year": 1957,
+        "release": "Jailhouse Rock (1957-09-24)",
+        "recordings": 181
+      }
+    },
+    "004": {
+      "artist": "Michael Jackson",
+      "title": "Billie Jean",
+      "year": 1982,
+      "yearSource": "musicbrainz",
+      "flags": [],
+      "itunesFor": "Michael Jackson | Billie Jean",
+      "itunes": {
+        "track": {
+          "trackId": 336644237,
+          "storefront": "PT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/20/1b/a0201bf3-e6a7-f2fc-a836-a536593c3e51/mzaf_3717140176449046337.plus.aac.p.m4a",
+          "artistName": "Michael Jackson",
+          "trackName": "Billie Jean (Single Version)",
+          "collectionName": "Michael Jackson's This Is It (The Music That Inspired the Movie)",
+          "releaseYear": 1982,
+          "version": "studio"
+        }
+      },
+      "musicbrainzFor": "Michael Jackson | Billie Jean",
+      "musicbrainz": {
+        "year": 1982,
+        "release": "Billie Jean (1982)",
+        "recordings": 18
+      }
+    },
+    "005": {
+      "artist": "The Weeknd",
+      "title": "Blinding Lights",
+      "year": 2019,
+      "yearSource": "musicbrainz",
+      "flags": [],
+      "itunesFor": "The Weeknd | Blinding Lights",
+      "itunes": {
+        "track": {
+          "trackId": 1499386265,
+          "storefront": "PT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/c5/03/0cc503b5-9299-b207-a13c-ba5358733c56/mzaf_18217607061023109918.plus.aac.p.m4a",
+          "artistName": "The Weeknd",
+          "trackName": "Blinding Lights",
+          "collectionName": "After Hours",
+          "releaseYear": 2019,
+          "version": "studio"
+        }
+      },
+      "musicbrainzFor": "The Weeknd | Blinding Lights",
+      "musicbrainz": {
+        "year": 2019,
+        "release": "Blinding Lights (2019-11-29)",
+        "recordings": 3
+      }
+    },
+    "006": {
+      "artist": "Amália Rodrigues",
+      "title": "Uma Casa Portuguesa",
+      "year": 1953,
+      "yearSource": "override",
+      "flags": [],
+      "itunesFor": "Amália Rodrigues | Uma Casa Portuguesa",
+      "itunes": {
+        "track": {
+          "trackId": 441057200,
+          "storefront": "PT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/c9/51/cb/c951cb6d-c5ec-b4ab-2645-11d3a2830e50/mzaf_6321366131524831838.plus.aac.p.m4a",
+          "artistName": "Amália Rodrigues",
+          "trackName": "Uma Casa Portuguesa",
+          "collectionName": "Fado Alfacinha",
+          "releaseYear": 1956,
+          "version": "studio"
+        }
+      },
+      "musicbrainzFor": "Amália Rodrigues | Uma Casa Portuguesa",
+      "musicbrainz": {
+        "year": 1953,
+        "release": "Uma casa portuguesa / Vieste depois (1953-03)",
+        "recordings": 21
+      }
+    },
+    "007": {
+      "artist": "Queen",
+      "title": "Bohemian Rhapsody",
+      "year": 1975,
+      "yearSource": "musicbrainz",
+      "flags": [],
+      "itunesFor": "Queen | Bohemian Rhapsody",
+      "itunes": {
+        "track": {
+          "trackId": 6781080934,
+          "storefront": "PT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/b7/14/bbb714e5-8d2f-dc88-8773-67b19d71178b/mzaf_6782698911866218823.plus.aac.p.m4a",
+          "artistName": "Queen",
+          "trackName": "Bohemian Rhapsody",
+          "collectionName": "The Platinum Collection",
+          "releaseYear": 1975,
+          "version": "studio"
+        }
+      },
+      "musicbrainzFor": "Queen | Bohemian Rhapsody",
+      "musicbrainz": {
+        "year": 1975,
+        "release": "A Night at the Opera (1975-11-21)",
+        "recordings": 13
+      }
+    },
+    "008": {
+      "artist": "Xutos & Pontapés",
+      "title": "A Minha Casinha",
+      "year": 1988,
+      "yearSource": "musicbrainz",
+      "flags": [],
+      "itunesFor": "Xutos & Pontapés | A Minha Casinha",
+      "itunes": {
+        "track": {
+          "trackId": 1533413580,
+          "storefront": "PT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/44/5d/bc445d83-d1a5-07a7-60f6-c727506e3977/mzaf_4396139381710825086.plus.aac.p.m4a",
+          "artistName": "Xutos & Pontapés",
+          "trackName": "A Minha Casinha",
+          "collectionName": "88",
+          "releaseYear": 1988,
+          "version": "studio"
+        }
+      },
+      "musicbrainzFor": "Xutos & Pontapés | A Minha Casinha",
+      "musicbrainz": {
+        "year": 1988,
+        "release": "88 (1988)",
+        "recordings": 8
+      }
+    },
+    "009": {
+      "artist": "Nirvana",
+      "title": "Smells Like Teen Spirit",
+      "year": 1991,
+      "yearSource": "musicbrainz",
+      "flags": [],
+      "itunesFor": "Nirvana | Smells Like Teen Spirit",
+      "itunes": {
+        "track": {
+          "trackId": 1586895442,
+          "storefront": "PT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/44/8e/f3448ec9-0637-5596-0591-64967a1b91e0/mzaf_48309923359714877.plus.aac.p.m4a",
+          "artistName": "Nirvana",
+          "trackName": "Smells Like Teen Spirit",
+          "collectionName": "Nevermind (Deluxe Edition)",
+          "releaseYear": 1991,
+          "version": "studio"
+        }
+      },
+      "musicbrainzFor": "Nirvana | Smells Like Teen Spirit",
+      "musicbrainz": {
+        "year": 1991,
+        "release": "Nevermind (1991)",
+        "recordings": 7
+      }
+    },
+    "010": {
+      "artist": "Gloria Gaynor",
+      "title": "I Will Survive",
+      "year": 1978,
+      "yearSource": "override",
+      "flags": [],
+      "itunesFor": "Gloria Gaynor | I Will Survive",
+      "itunes": {
+        "track": {
+          "trackId": 1475006475,
+          "storefront": "PT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/c0/68/55c068b9-5ede-7d3e-72a7-28a46cb84a18/mzaf_5983156821773736245.plus.aac.p.m4a",
+          "artistName": "Gloria Gaynor",
+          "trackName": "I Will Survive",
+          "collectionName": "Love Tracks",
+          "releaseYear": 1978,
+          "version": "studio"
+        }
+      },
+      "musicbrainzFor": "Gloria Gaynor | I Will Survive",
+      "musicbrainz": {
+        "problem": "artist's own releases say 1978, but a compilation says 1977",
+        "candidates": [
+          {
+            "year": 1978,
+            "release": "Substitute / I Will Survive (1978)"
+          },
+          {
+            "year": 1977,
+            "release": "The Best of Gloria Gaynor (1977)"
+          }
+        ]
+      }
+    },
+    "011": {
+      "artist": "Taylor Swift",
+      "title": "Love Story",
+      "year": 2008,
+      "yearSource": "musicbrainz",
+      "flags": [],
+      "itunesFor": "Taylor Swift | Love Story",
+      "itunes": {
+        "track": {
+          "trackId": 1452879748,
+          "storefront": "PT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/56/96/6d569608-914f-1d41-7796-6a679d258468/mzaf_14908337953300182278.plus.aac.p.m4a",
+          "artistName": "Taylor Swift",
+          "trackName": "Love Story",
+          "collectionName": "Fearless (Platinum Edition)",
+          "releaseYear": 2008,
+          "version": "studio"
+        }
+      },
+      "musicbrainzFor": "Taylor Swift | Love Story",
+      "musicbrainz": {
+        "year": 2008,
+        "release": "Fearless (2008-11-11)",
+        "recordings": 7
+      }
+    },
+    "012": {
+      "artist": "Harry Styles",
+      "title": "As It Was",
+      "year": 2022,
+      "yearSource": "musicbrainz",
+      "flags": [],
+      "itunesFor": "Harry Styles | As It Was",
+      "itunes": {
+        "track": {
+          "trackId": 1615585008,
+          "storefront": "PT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/10/16/67101606-3869-ca44-6c03-e13d6322cb51/mzaf_1135399237022217274.plus.aac.p.m4a",
+          "artistName": "Harry Styles",
+          "trackName": "As It Was",
+          "collectionName": "Harry's House",
+          "releaseYear": 2022,
+          "version": "studio"
+        }
+      },
+      "musicbrainzFor": "Harry Styles | As It Was",
+      "musicbrainz": {
+        "year": 2022,
+        "release": "As It Was (2022-04-01)",
+        "recordings": 2
+      }
+    },
+    "013": {
+      "artist": "Da Weasel",
+      "title": "Dialectos da Ternura",
+      "year": 2007,
+      "yearSource": "musicbrainz",
+      "flags": [],
+      "itunesFor": "Da Weasel | Dialectos da Ternura",
+      "itunes": {
+        "track": {
+          "trackId": 692098275,
+          "storefront": "PT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/99/90/7e/99907e44-1838-fae6-4eac-cb8da6452fdb/mzaf_1193426769177256343.plus.aac.p.m4a",
+          "artistName": "Da Weasel",
+          "trackName": "Dialectos Da Ternura",
+          "collectionName": "Dialectos Da Ternura - Single",
+          "releaseYear": 2007,
+          "version": "studio"
+        }
+      },
+      "musicbrainzFor": "Da Weasel | Dialectos da Ternura",
+      "musicbrainz": {
+        "year": 2007,
+        "release": "Amor, Escárnio E Maldizer (2007-03-30)",
+        "recordings": 5
+      }
+    },
+    "014": {
+      "artist": "José Afonso",
+      "title": "Grândola, Vila Morena",
+      "year": 1971,
+      "yearSource": "musicbrainz",
+      "flags": [],
+      "itunesFor": "José Afonso | Grândola, Vila Morena",
+      "itunes": {
+        "track": {
+          "trackId": 1806612847,
+          "storefront": "PT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/58/53/d2585342-01a5-f220-c44e-b435e0d50311/mzaf_14629653306570251030.plus.aac.p.m4a",
+          "artistName": "José Afonso",
+          "trackName": "Grândola, Vila Morena",
+          "collectionName": "Grândola, Vila Morena - Single",
+          "releaseYear": 1971,
+          "version": "studio"
+        }
+      },
+      "musicbrainzFor": "José Afonso | Grândola, Vila Morena",
+      "musicbrainz": {
+        "year": 1971,
+        "release": "Cantigas do Maio (1971)",
+        "recordings": 7
+      }
+    },
+    "015": {
+      "artist": "The Beatles",
+      "title": "Hey Jude",
+      "year": 1968,
+      "yearSource": "musicbrainz",
+      "flags": [],
+      "itunesFor": "The Beatles | Hey Jude",
+      "itunes": {
+        "track": {
+          "trackId": 1441134371,
+          "storefront": "PT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/79/29/0b79298a-62dd-0b35-b93e-8530f5a7711a/mzaf_7245259407320973793.plus.aac.p.m4a",
+          "artistName": "The Beatles",
+          "trackName": "Hey Jude",
+          "collectionName": "Past Masters, Vols. 1 & 2",
+          "releaseYear": 1968,
+          "version": "studio"
+        }
+      },
+      "musicbrainzFor": "The Beatles | Hey Jude",
+      "musicbrainz": {
+        "year": 1968,
+        "release": "Hey Jude / Revolution (1968-08-26)",
+        "recordings": 17
+      }
+    },
+    "016": {
+      "artist": "Beyoncé",
+      "title": "Crazy in Love",
+      "year": 2003,
+      "yearSource": "musicbrainz",
+      "flags": [],
+      "itunesFor": "Beyoncé | Crazy in Love",
+      "itunes": {
+        "track": {
+          "trackId": 201274644,
+          "storefront": "PT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/7f/b3/7a7fb397-c707-f7a6-93be-1db3cd1c7fcb/mzaf_10719026518601275807.plus.aac.p.m4a",
+          "artistName": "Beyoncé",
+          "trackName": "Crazy in Love (feat. JAŸ-Z)",
+          "collectionName": "Dangerously in Love",
+          "releaseYear": 2003,
+          "version": "studio"
+        }
+      },
+      "musicbrainzFor": "Beyoncé | Crazy in Love",
+      "musicbrainz": {
+        "year": 2003,
+        "release": "Crazy in Love (2003)",
+        "recordings": 16
+      }
+    },
+    "017": {
+      "artist": "Rui Veloso",
+      "title": "Chico Fininho",
+      "year": 1980,
+      "yearSource": "musicbrainz",
+      "flags": [],
+      "itunesFor": "Rui Veloso | Chico Fininho",
+      "itunes": {
+        "track": {
+          "trackId": 688707803,
+          "storefront": "PT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/Music6/v4/e8/fa/7e/e8fa7e6a-b740-0edc-7fa8-2252b651d492/mzaf_4479955676802197480.plus.aac.p.m4a",
+          "artistName": "Rui Veloso",
+          "trackName": "Chico Fininho",
+          "collectionName": "O Melhor de Rui Veloso - 20 Anos Depois",
+          "releaseYear": 1980,
+          "version": "studio"
+        }
+      },
+      "musicbrainzFor": "Rui Veloso | Chico Fininho",
+      "musicbrainz": {
+        "year": 1980,
+        "release": "Ar de rock (1980)",
+        "recordings": 3
+      }
+    },
+    "018": {
+      "artist": "Chuck Berry",
+      "title": "Johnny B. Goode",
+      "year": 1958,
+      "yearSource": "override",
+      "flags": [],
+      "itunesFor": "Chuck Berry | Johnny B. Goode",
+      "itunes": {
+        "track": {
+          "trackId": 1425247459,
+          "storefront": "PT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/d8/d6/16d8d658-ae49-013f-363d-30767dd27ca4/mzaf_6604756314526994525.plus.aac.p.m4a",
+          "artistName": "Chuck Berry",
+          "trackName": "Johnny B. Goode",
+          "collectionName": "Chuck Berry Twist",
+          "releaseYear": 1955,
+          "version": "studio"
+        }
+      },
+      "musicbrainzFor": "Chuck Berry | Johnny B. Goode",
+      "musicbrainz": {
+        "year": 1958,
+        "release": "Sweet Little Rock and Roller (1958)",
+        "recordings": 178
+      }
+    },
+    "019": {
+      "artist": "Daft Punk",
+      "title": "Get Lucky",
+      "year": 2013,
+      "yearSource": "musicbrainz",
+      "flags": [],
+      "itunesFor": "Daft Punk | Get Lucky",
+      "itunes": {
+        "track": {
+          "trackId": 636968288,
+          "storefront": "PT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/9c/29/339c2970-e296-b109-c11a-878534d40067/mzaf_12572643936196072909.plus.aac.p.m4a",
+          "artistName": "Daft Punk",
+          "trackName": "Get Lucky (feat. Pharrell Williams) [Radio Edit]",
+          "collectionName": "Get Lucky (feat. Pharrell Williams) [Radio Edit] - Single",
+          "releaseYear": 2013,
+          "version": "studio"
+        }
+      },
+      "musicbrainzFor": "Daft Punk | Get Lucky",
+      "musicbrainz": {
+        "year": 2013,
+        "release": "Get Lucky (radio edit) (2013-04-19)",
+        "recordings": 5
+      }
+    },
+    "020": {
+      "artist": "Bob Marley & The Wailers",
+      "title": "No Woman, No Cry",
+      "year": 1974,
+      "yearSource": "musicbrainz",
+      "flags": [],
+      "itunesFor": "Bob Marley & The Wailers | No Woman, No Cry",
+      "itunes": {
+        "track": {
+          "trackId": 1440861526,
+          "storefront": "PT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/72/17/c07217c9-c2ff-8f96-abc9-5a6c42464d69/mzaf_5036872155813968561.plus.aac.p.m4a",
+          "artistName": "Bob Marley & The Wailers",
+          "trackName": "No Woman, No Cry",
+          "collectionName": "Natty Dread (2013 Remaster)",
+          "releaseYear": 1974,
+          "version": "studio"
+        }
+      },
+      "musicbrainzFor": "Bob Marley & The Wailers | No Woman, No Cry",
+      "musicbrainz": {
+        "year": 1974,
+        "release": "Natty Dread (1974-10-25)",
+        "recordings": 21
+      }
+    }
+  }
+}

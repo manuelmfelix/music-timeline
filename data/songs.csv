@@ -1,0 +1,21 @@
+id,artist,title,year_override,itunes_track_id_override,clip_start,notes
+001,a-ha,Take On Me,,,,First released a year before the version that became the hit
+002,Whitney Houston,I Will Always Love You,,,,Cover of a Dolly Parton song
+003,Elvis Presley,Jailhouse Rock,,,,Pre-1960 song
+004,Michael Jackson,Billie Jean,,,,Album and single came out in different years
+005,The Weeknd,Blinding Lights,,,,Single and album came out in different years
+006,Amália Rodrigues,Uma Casa Portuguesa,1953,,,"Portuguese; old release with uncertain date data"
+007,Queen,Bohemian Rhapsody,,,,Many remasters
+008,Xutos & Pontapés,A Minha Casinha,,,,"Portuguese; a cover"
+009,Nirvana,Smells Like Teen Spirit,,,,On the card style sample
+010,Gloria Gaynor,I Will Survive,1978,,,Many re-recordings on compilations
+011,Taylor Swift,Love Story,,,,Re-recorded later as Taylor's Version
+012,Harry Styles,As It Was,,,,2020s
+013,Da Weasel,Dialectos da Ternura,,,,"Portuguese; 2000s"
+014,José Afonso,"Grândola, Vila Morena",,,,"Portuguese; artist also listed as Zeca Afonso"
+015,The Beatles,Hey Jude,,,,"Single that was not on an original album; many remasters"
+016,Beyoncé,Crazy in Love,,,,"Accent in the name; featured artist"
+017,Rui Veloso,Chico Fininho,,,,"Portuguese; on the card style sample"
+018,Chuck Berry,Johnny B. Goode,1958,,,"Pre-1960; he re-recorded it later"
+019,Daft Punk,Get Lucky,,,,"Featured artists; radio edit and album version"
+020,Bob Marley & The Wailers,"No Woman, No Cry",,,,"The live version was the hit; studio version came first"
