@@ -212,8 +212,8 @@ const update = registerSW({
 $('update').addEventListener('click', () => void update(true));
 
 async function launch(): Promise<void> {
-  // Part of the app itself: the service worker serves it from the phone.
   if (import.meta.env.PROD) $('offline-status').textContent = 'Saving the app on this phone. Stay online…';
+  // Part of the app itself: the service worker serves it from the phone.
   songs = (await (await fetch('./songs.json')).json()) as SongIndex;
   await refreshPack();
   showSetup();
