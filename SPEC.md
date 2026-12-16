@@ -131,6 +131,7 @@ One A4 page in the same style. Content comes from section 2 of this spec and the
 ## 9. Open items and defaults
 
 - Defaults assumed: three-digit IDs, a same-year card counts as correct, one random starting card per player.
-- Still open: the game's real name, the physical card size after a test print, and the print method (home or print service).
+- Settled by the test print on 2026-12-16 (reported by the user): home printing, cutting and scanning on paper work at 60 x 60 mm.
+- Still open: the game's real name, and whether the full deck is printed at home or by a print service.
 - Risk to watch: Apple preview clips are not always the recognisable part of the song. Flag such songs during review, and use `manual-audio` for them.
 - Risk to watch: iOS may evict stored data for unused PWAs. The app should detect missing audio on launch and ask to re-import, not fail silently.
