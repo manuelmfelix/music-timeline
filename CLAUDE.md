@@ -22,6 +22,8 @@ A private-use, Hitster-style music timeline party game. A PWA scans QR cards (`h
 - `npm run dev` (app dev server), `npm run build`, `npm test`, `npm run typecheck`
 - `npm run pipeline -- approve|resolve|years|report|audio|pack` (`approve` gives candidates their permanent IDs; the other steps are re-runnable and cached)
 - Set `PIPELINE_ROOT` to another folder to try songs without touching the real deck.
+- `npm run preview` serves the built app with its service worker. `npm run test-cards` writes `dist/test-cards.html`, QR codes to scan from a screen. The phone checklist is `app/TESTING.md`.
+- Pushing to `main` publishes the app to GitHub Pages (`.github/workflows/publish.yml`).
 - `npm run cards`, `npm run rules`
 
 ## Conventions

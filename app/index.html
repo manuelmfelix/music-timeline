@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#F3EBDD" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="icon" href="./icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <title>Music Timeline</title>
+  </head>
+  <body>
+    <main id="setup" class="screen" hidden>
+      <svg class="record" viewBox="0 0 200 200" aria-hidden="true"><use href="#record" /></svg>
+      <h1>Music Timeline</h1>
+
+      <div id="install-ios" hidden>
+        <p>Add the game to your Home Screen first. The songs must be imported there, not in this tab.</p>
+        <ol>
+          <li>Tap the Share button. On newer iPhones it may be behind the <b>•••</b> button.</li>
+          <li>Tap <b>Add to Home Screen</b>, then <b>Add</b>.</li>
+          <li>Open the game from its new icon.</li>
+        </ol>
+      </div>
+
+      <div id="import-panel" hidden>
+        <p id="pack-status" role="status"></p>
+        <p id="pack-version" class="small"></p>
+        <p id="offline-status" class="small" role="status"></p>
+        <p id="import-error" class="error" role="alert"></p>
+        <progress id="import-progress" aria-label="Import progress" hidden></progress>
+        <button id="start" class="primary" hidden>Start</button>
+        <button id="import" class="primary">Import audio pack</button>
+        <p id="import-hint" class="small">Choose <b>audio-pack.zip</b> as it is. Do not unzip it.</p>
+        <input id="pack-file" type="file" accept=".zip,application/zip,application/x-zip-compressed" hidden />
+      </div>
+    </main>
+
+    <main id="scan" class="screen" hidden>
+      <h1>Scan a card</h1>
+      <div class="viewfinder">
+        <video id="camera" playsinline muted></video>
+        <button id="camera-retry" class="primary" hidden>Try again</button>
+      </div>
+      <p id="scan-message" class="message" role="alert"></p>
+      <form id="typed-card" autocomplete="off">
+        <label for="typed-id">Card will not scan? Type its number.</label>
+        <div class="row">
+          <input id="typed-id" inputmode="numeric" maxlength="3" placeholder="042" />
+          <button>Play</button>
+        </div>
+      </form>
+    </main>
+
+    <main id="playing" class="screen" hidden>
+      <svg id="spinning-record" class="record large" viewBox="0 0 200 200" aria-hidden="true"><use href="#record" /></svg>
+      <p id="play-message" class="message" role="status"></p>
+      <div class="row">
+        <button id="play" class="primary">Play</button>
+        <button id="stop">Stop</button>
+      </div>
+      <button id="next" class="primary wide">Scan next card</button>
+      <button id="reveal-hold" class="small-control">Hold to reveal</button>
+    </main>
+
+    <main id="reveal" class="screen" hidden>
+      <p id="reveal-year"></p>
+      <p id="reveal-artist"></p>
+      <p id="reveal-title"></p>
+      <button id="reveal-back">Back</button>
+    </main>
+
+    <button id="update" hidden>New version ready. Tap to update.</button>
+
+    <svg width="0" height="0" aria-hidden="true" class="defs">
+      <symbol id="record" viewBox="0 0 200 200">
+        <circle cx="100" cy="100" r="98" fill="#17151A" />
+        <g fill="none" stroke="#34303A">
+          <circle cx="100" cy="100" r="90" /><circle cx="100" cy="100" r="82" /><circle cx="100" cy="100" r="74" />
+          <circle cx="100" cy="100" r="66" /><circle cx="100" cy="100" r="58" /><circle cx="100" cy="100" r="50" />
+        </g>
+        <path d="M28 62A82 82 0 0 1 72 23M172 138A82 82 0 0 1 128 177" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="3" stroke-linecap="round" />
+        <circle cx="100" cy="100" r="36" fill="#8A7A62" />
+        <circle cx="100" cy="100" r="29" fill="none" stroke="#fff" stroke-opacity=".35" />
+        <path d="M84 82h32M90 118h20" stroke="#F3EBDD" stroke-width="4" stroke-linecap="round" />
+        <circle cx="100" cy="100" r="4" fill="#F3EBDD" />
+      </symbol>
+    </svg>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
