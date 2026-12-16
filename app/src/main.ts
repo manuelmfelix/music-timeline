@@ -204,16 +204,20 @@ const update = registerSW({
     updateReady = true;
     show(screen);
   },
+  onRegisterError(error) {
+    console.error(error);
+    $('offline-status').textContent = 'The app could not be saved on this phone, so it needs internet. Close it and open it again.';
+  },
 });
 $('update').addEventListener('click', () => void update(true));
 
 async function launch(): Promise<void> {
   // Part of the app itself: the service worker serves it from the phone.
+  if (import.meta.env.PROD) $('offline-status').textContent = 'Saving the app on this phone. Stay online…';
   songs = (await (await fetch('./songs.json')).json()) as SongIndex;
   await refreshPack();
   showSetup();
-  if (import.meta.env.PROD && 'serviceWorker' in navigator) {
-    $('offline-status').textContent = 'Saving the app on this phone. Stay online…';
+  if (import.meta.env.PROD) {
     await navigator.serviceWorker.ready;
     $('offline-status').textContent = 'The app is saved and works offline.';
   }
