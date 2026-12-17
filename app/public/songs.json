@@ -1,4 +1,719 @@
 {
+  "100": {
+    "year": 2010,
+    "artist": "Rosinha",
+    "title": "Eu Chupo"
+  },
+  "101": {
+    "year": 2009,
+    "artist": "Rosinha",
+    "title": "Eu Levo no Pacote"
+  },
+  "102": {
+    "year": 2003,
+    "artist": "O-Zone",
+    "title": "Dragostea Din Tei"
+  },
+  "103": {
+    "year": 1997,
+    "artist": "Alejandro Sanz",
+    "title": "Corazón Partío"
+  },
+  "104": {
+    "year": 1972,
+    "artist": "Deep Purple",
+    "title": "Smoke on the Water"
+  },
+  "105": {
+    "year": 1966,
+    "artist": "The Rolling Stones",
+    "title": "Paint It, Black"
+  },
+  "106": {
+    "year": 1958,
+    "artist": "Ritchie Valens",
+    "title": "La Bamba"
+  },
+  "107": {
+    "year": 2013,
+    "artist": "Ultraleve",
+    "title": "A Chata"
+  },
+  "108": {
+    "year": 2004,
+    "artist": "Juanes",
+    "title": "La Camisa Negra"
+  },
+  "109": {
+    "year": 1996,
+    "artist": "Dragon Ball Z",
+    "title": "Genérico (versão portuguesa)"
+  },
+  "110": {
+    "year": 1983,
+    "artist": "Nena",
+    "title": "99 Luftballons"
+  },
+  "111": {
+    "year": 1978,
+    "artist": "Patrick Hernandez",
+    "title": "Born to Be Alive"
+  },
+  "112": {
+    "year": 2012,
+    "artist": "Loreen",
+    "title": "Euphoria"
+  },
+  "113": {
+    "year": 1967,
+    "artist": "Aretha Franklin",
+    "title": "Respect"
+  },
+  "114": {
+    "year": 2005,
+    "artist": "Rui Veloso",
+    "title": "Canção de Alterne"
+  },
+  "115": {
+    "year": 2012,
+    "artist": "PSY",
+    "title": "Gangnam Style"
+  },
+  "116": {
+    "year": 1960,
+    "artist": "Chubby Checker",
+    "title": "The Twist"
+  },
+  "117": {
+    "year": 1977,
+    "artist": "Fleetwood Mac",
+    "title": "Dreams"
+  },
+  "118": {
+    "year": 1986,
+    "artist": "Bon Jovi",
+    "title": "Livin' on a Prayer"
+  },
+  "119": {
+    "year": 1998,
+    "artist": "Cher",
+    "title": "Believe"
+  },
+  "120": {
+    "year": 2014,
+    "artist": "Pitbull",
+    "title": "Fireball (feat. John Ryan)"
+  },
+  "121": {
+    "year": 1971,
+    "artist": "John Denver",
+    "title": "Take Me Home, Country Roads"
+  },
+  "122": {
+    "year": 2015,
+    "artist": "Little Mix",
+    "title": "Black Magic"
+  },
+  "123": {
+    "year": 1994,
+    "artist": "Pedro Abrunhosa & Os Bandemónio",
+    "title": "Tudo o Que Eu Te Dou"
+  },
+  "124": {
+    "year": 1985,
+    "artist": "Koji Kondo",
+    "title": "Super Mario Bros. Theme"
+  },
+  "125": {
+    "year": 1986,
+    "artist": "Europe",
+    "title": "The Final Countdown"
+  },
+  "126": {
+    "year": 2016,
+    "artist": "MC G15",
+    "title": "Deu Onda"
+  },
+  "127": {
+    "year": 1983,
+    "artist": "Eurythmics",
+    "title": "Sweet Dreams (Are Made of This)"
+  },
+  "128": {
+    "year": 1981,
+    "artist": "Carlos Paião",
+    "title": "Playback"
+  },
+  "129": {
+    "year": 1995,
+    "artist": "Iran Costa",
+    "title": "O Bicho"
+  },
+  "130": {
+    "year": 1976,
+    "artist": "Eagles",
+    "title": "Hotel California"
+  },
+  "131": {
+    "year": 1995,
+    "artist": "Coolio",
+    "title": "Gangsta's Paradise (feat. L.V.)"
+  },
+  "132": {
+    "year": 1981,
+    "artist": "Phil Collins",
+    "title": "In the Air Tonight"
+  },
+  "133": {
+    "year": 1967,
+    "artist": "Quarteto 1111",
+    "title": "A Lenda de El-Rei D. Sebastião"
+  },
+  "134": {
+    "year": 1997,
+    "artist": "Céline Dion",
+    "title": "My Heart Will Go On"
+  },
+  "135": {
+    "year": 1979,
+    "artist": "KISS",
+    "title": "I Was Made for Lovin' You"
+  },
+  "136": {
+    "year": 1999,
+    "artist": "Los Hermanos",
+    "title": "Anna Júlia"
+  },
+  "137": {
+    "year": 2007,
+    "artist": "Rihanna",
+    "title": "Umbrella (feat. JAY-Z)"
+  },
+  "138": {
+    "year": 2002,
+    "artist": "Toy",
+    "title": "És Tão Sensual"
+  },
+  "139": {
+    "year": 1977,
+    "artist": "Donna Summer",
+    "title": "I Feel Love"
+  },
+  "140": {
+    "year": 2023,
+    "artist": "Miley Cyrus",
+    "title": "Flowers"
+  },
+  "141": {
+    "year": 1964,
+    "artist": "Stan Getz & João Gilberto",
+    "title": "The Girl from Ipanema"
+  },
+  "142": {
+    "year": 2013,
+    "artist": "ZAZ",
+    "title": "La Vie en Rose"
+  },
+  "143": {
+    "year": 1982,
+    "artist": "Doce",
+    "title": "Bem Bom"
+  },
+  "144": {
+    "year": 1979,
+    "artist": "Pink Floyd",
+    "title": "Another Brick in the Wall, Pt. 2"
+  },
+  "145": {
+    "year": 1999,
+    "artist": "Ena Pá 2000",
+    "title": "Colhão Colhão"
+  },
+  "146": {
+    "year": 1987,
+    "artist": "Gipsy Kings",
+    "title": "Bamboléo"
+  },
+  "147": {
+    "year": 1978,
+    "artist": "Chic",
+    "title": "Le Freak"
+  },
+  "148": {
+    "year": 1987,
+    "artist": "Guns N' Roses",
+    "title": "Sweet Child O' Mine"
+  },
+  "149": {
+    "year": 2024,
+    "artist": "Céline Dion",
+    "title": "Hymne à l'amour"
+  },
+  "150": {
+    "year": 1991,
+    "artist": "Red Hot Chili Peppers",
+    "title": "Under the Bridge"
+  },
+  "151": {
+    "year": 1990,
+    "artist": "Madredeus",
+    "title": "O Pastor"
+  },
+  "152": {
+    "year": 1987,
+    "artist": "U2",
+    "title": "With or Without You"
+  },
+  "153": {
+    "year": 1953,
+    "artist": "Dean Martin",
+    "title": "That's Amore"
+  },
+  "154": {
+    "year": 2008,
+    "artist": "Deolinda",
+    "title": "Fado Toninho"
+  },
+  "155": {
+    "year": 1961,
+    "artist": "Ben E. King",
+    "title": "Stand by Me"
+  },
+  "156": {
+    "year": 2021,
+    "artist": "Bo Burnham",
+    "title": "Welcome to the Internet"
+  },
+  "157": {
+    "year": 1993,
+    "artist": "Dulce Pontes",
+    "title": "Canção do Mar"
+  },
+  "158": {
+    "year": 1995,
+    "artist": "Alanis Morissette",
+    "title": "Ironic"
+  },
+  "159": {
+    "year": 1978,
+    "artist": "Boney M.",
+    "title": "Rasputin"
+  },
+  "160": {
+    "year": 1963,
+    "artist": "The Beatles",
+    "title": "She Loves You"
+  },
+  "161": {
+    "year": 1971,
+    "artist": "Led Zeppelin",
+    "title": "Stairway to Heaven"
+  },
+  "162": {
+    "year": 2023,
+    "artist": "The Weeknd, JENNIE & Lily-Rose Depp",
+    "title": "One of the Girls"
+  },
+  "163": {
+    "year": 1966,
+    "artist": "The Beach Boys",
+    "title": "Good Vibrations"
+  },
+  "164": {
+    "year": 1964,
+    "artist": "The Animals",
+    "title": "The House of the Rising Sun"
+  },
+  "165": {
+    "year": 2014,
+    "artist": "Mark Ronson",
+    "title": "Uptown Funk (feat. Bruno Mars)"
+  },
+  "166": {
+    "year": 1967,
+    "artist": "Eduardo Nascimento",
+    "title": "O Vento Mudou"
+  },
+  "167": {
+    "year": 1966,
+    "artist": "Nancy Sinatra",
+    "title": "These Boots Are Made for Walkin'"
+  },
+  "168": {
+    "year": 2003,
+    "artist": "Toranja",
+    "title": "Carta"
+  },
+  "169": {
+    "year": 1971,
+    "artist": "John Lennon",
+    "title": "Imagine"
+  },
+  "170": {
+    "year": 1954,
+    "artist": "Bill Haley & His Comets",
+    "title": "Rock Around the Clock"
+  },
+  "171": {
+    "year": 2001,
+    "artist": "Mariza",
+    "title": "Ó Gente da Minha Terra"
+  },
+  "172": {
+    "year": 2004,
+    "artist": "Comme Restus",
+    "title": "Morte aos Ciquelistas"
+  },
+  "173": {
+    "year": 2006,
+    "artist": "Gnarls Barkley",
+    "title": "Crazy"
+  },
+  "174": {
+    "year": 2025,
+    "artist": "JENNIE",
+    "title": "like JENNIE"
+  },
+  "175": {
+    "year": 2002,
+    "artist": "Las Ketchup",
+    "title": "Aserejé"
+  },
+  "176": {
+    "year": 2008,
+    "artist": "Lady Gaga",
+    "title": "Poker Face"
+  },
+  "177": {
+    "year": 1978,
+    "artist": "Blondie",
+    "title": "Heart of Glass"
+  },
+  "178": {
+    "year": 1994,
+    "artist": "The Cranberries",
+    "title": "Zombie"
+  },
+  "179": {
+    "year": 2017,
+    "artist": "Anitta",
+    "title": "Vai Malandra"
+  },
+  "180": {
+    "year": 1977,
+    "artist": "Queen",
+    "title": "We Will Rock You"
+  },
+  "181": {
+    "year": 1987,
+    "artist": "Azumi Inoue",
+    "title": "My Neighbor Totoro (Tonari no Totoro)"
+  },
+  "182": {
+    "year": 2013,
+    "artist": "Avicii",
+    "title": "Wake Me Up"
+  },
+  "183": {
+    "year": 1983,
+    "artist": "The Police",
+    "title": "Every Breath You Take"
+  },
+  "184": {
+    "year": 1955,
+    "artist": "Little Richard",
+    "title": "Tutti Frutti"
+  },
+  "185": {
+    "year": 1979,
+    "artist": "The Clash",
+    "title": "London Calling"
+  },
+  "186": {
+    "year": 1987,
+    "artist": "Trovante",
+    "title": "125 Azul"
+  },
+  "187": {
+    "year": 1983,
+    "artist": "Bonnie Tyler",
+    "title": "Total Eclipse of the Heart"
+  },
+  "188": {
+    "year": 1964,
+    "artist": "The Kinks",
+    "title": "You Really Got Me"
+  },
+  "189": {
+    "year": 1987,
+    "artist": "Sétima Legião",
+    "title": "Sete Mares"
+  },
+  "190": {
+    "year": 2019,
+    "artist": "BLACKPINK",
+    "title": "Kill This Love"
+  },
+  "191": {
+    "year": 1974,
+    "artist": "Lynyrd Skynyrd",
+    "title": "Sweet Home Alabama"
+  },
+  "192": {
+    "year": 2014,
+    "artist": "António Zambujo",
+    "title": "Pica do 7"
+  },
+  "193": {
+    "year": 2019,
+    "artist": "Billie Eilish",
+    "title": "bad guy"
+  },
+  "194": {
+    "year": 1967,
+    "artist": "Louis Armstrong",
+    "title": "What a Wonderful World"
+  },
+  "195": {
+    "year": 2014,
+    "artist": "Ariana Grande",
+    "title": "Santa Tell Me"
+  },
+  "196": {
+    "year": 2004,
+    "artist": "Humanos",
+    "title": "Muda de Vida"
+  },
+  "197": {
+    "year": 2024,
+    "artist": "Sabrina Carpenter",
+    "title": "Espresso"
+  },
+  "198": {
+    "year": 1978,
+    "artist": "Bob Marley & The Wailers",
+    "title": "Is This Love"
+  },
+  "199": {
+    "year": 1974,
+    "artist": "Carl Douglas",
+    "title": "Kung Fu Fighting"
+  },
+  "200": {
+    "year": 1968,
+    "artist": "Otis Redding",
+    "title": "(Sittin' On) The Dock of the Bay"
+  },
+  "201": {
+    "year": 1960,
+    "artist": "Édith Piaf",
+    "title": "Non, je ne regrette rien"
+  },
+  "202": {
+    "year": 1998,
+    "artist": "Britney Spears",
+    "title": "...Baby One More Time"
+  },
+  "203": {
+    "year": 1968,
+    "artist": "Marvin Gaye",
+    "title": "I Heard It Through the Grapevine"
+  },
+  "204": {
+    "year": 1996,
+    "artist": "Spice Girls",
+    "title": "Wannabe"
+  },
+  "205": {
+    "year": 1995,
+    "artist": "Oasis",
+    "title": "Wonderwall"
+  },
+  "206": {
+    "year": 2018,
+    "artist": "BLACKPINK",
+    "title": "DDU-DU DDU-DU"
+  },
+  "207": {
+    "year": 1985,
+    "artist": "GNR",
+    "title": "Dunas"
+  },
+  "208": {
+    "year": 1972,
+    "artist": "Stevie Wonder",
+    "title": "Superstition"
+  },
+  "209": {
+    "year": 1996,
+    "artist": "Netinho",
+    "title": "Milla"
+  },
+  "210": {
+    "year": 1962,
+    "artist": "Amália Rodrigues",
+    "title": "Estranha Forma de Vida"
+  },
+  "211": {
+    "year": 1989,
+    "artist": "Kaoma",
+    "title": "Lambada"
+  },
+  "212": {
+    "year": 1982,
+    "artist": "TOTO",
+    "title": "Africa"
+  },
+  "213": {
+    "year": 2017,
+    "artist": "Ed Sheeran",
+    "title": "Perfect"
+  },
+  "214": {
+    "year": 2005,
+    "artist": "Black Eyed Peas",
+    "title": "My Humps"
+  },
+  "215": {
+    "year": 2022,
+    "artist": "MARO",
+    "title": "saudade, saudade"
+  },
+  "216": {
+    "year": 1996,
+    "artist": "Os Lunáticos",
+    "title": "Estou na Lua"
+  },
+  "217": {
+    "year": 1983,
+    "artist": "Cyndi Lauper",
+    "title": "Girls Just Want to Have Fun"
+  },
+  "218": {
+    "year": 1969,
+    "artist": "Frank Sinatra",
+    "title": "My Way"
+  },
+  "219": {
+    "year": 2018,
+    "artist": "Netta",
+    "title": "Toy"
+  },
+  "220": {
+    "year": 2003,
+    "artist": "The White Stripes",
+    "title": "Seven Nation Army"
+  },
+  "221": {
+    "year": 1997,
+    "artist": "Aqua",
+    "title": "Barbie Girl"
+  },
+  "222": {
+    "year": 2010,
+    "artist": "Adele",
+    "title": "Rolling in the Deep"
+  },
+  "223": {
+    "year": 1967,
+    "artist": "The Doors",
+    "title": "Light My Fire"
+  },
+  "224": {
+    "year": 1969,
+    "artist": "David Bowie",
+    "title": "Space Oddity"
+  },
+  "225": {
+    "year": 1966,
+    "artist": "The Supremes",
+    "title": "You Can't Hurry Love"
+  },
+  "226": {
+    "year": 1978,
+    "artist": "Village People",
+    "title": "Y.M.C.A."
+  },
+  "227": {
+    "year": 2001,
+    "artist": "Kylie Minogue",
+    "title": "Can't Get You Out of My Head"
+  },
+  "228": {
+    "year": 1998,
+    "artist": "Silence 4",
+    "title": "Borrow"
+  },
+  "229": {
+    "year": 2002,
+    "artist": "Eminem",
+    "title": "Lose Yourself"
+  },
+  "230": {
+    "year": 1984,
+    "artist": "Prince & The Revolution",
+    "title": "Purple Rain"
+  },
+  "231": {
+    "year": 2026,
+    "artist": "Angine de Poitrine",
+    "title": "Fabienk"
+  },
+  "232": {
+    "year": 2006,
+    "artist": "The Cast of High School Musical",
+    "title": "We're All in This Together"
+  },
+  "233": {
+    "year": 1978,
+    "artist": "Earth, Wind & Fire",
+    "title": "September"
+  },
+  "234": {
+    "year": 1968,
+    "artist": "Simon & Garfunkel",
+    "title": "Mrs. Robinson"
+  },
+  "235": {
+    "year": 2008,
+    "artist": "Coldplay",
+    "title": "Viva la Vida"
+  },
+  "236": {
+    "year": 1982,
+    "artist": "António Variações",
+    "title": "Estou Além"
+  },
+  "237": {
+    "year": 1968,
+    "artist": "The Jimi Hendrix Experience",
+    "title": "All Along the Watchtower"
+  },
+  "238": {
+    "year": 1970,
+    "artist": "Elton John",
+    "title": "Your Song"
+  },
+  "239": {
+    "year": 1991,
+    "artist": "Metallica",
+    "title": "Nothing Else Matters"
+  },
+  "240": {
+    "year": 1971,
+    "artist": "Bill Withers",
+    "title": "Ain't No Sunshine"
+  },
+  "241": {
+    "year": 1979,
+    "artist": "AC/DC",
+    "title": "Highway to Hell"
+  },
+  "242": {
+    "year": 2011,
+    "artist": "Gotye",
+    "title": "Somebody That I Used to Know (feat. Kimbra)"
+  },
   "001": {
     "year": 1984,
     "artist": "a-ha",
@@ -98,5 +813,400 @@
     "year": 1974,
     "artist": "Bob Marley & The Wailers",
     "title": "No Woman, No Cry"
+  },
+  "021": {
+    "year": 1974,
+    "artist": "Paulo de Carvalho",
+    "title": "E Depois do Adeus"
+  },
+  "022": {
+    "year": 1992,
+    "artist": "Radiohead",
+    "title": "Creep"
+  },
+  "023": {
+    "year": 1999,
+    "artist": "Sara Tavares",
+    "title": "Eu Sei"
+  },
+  "024": {
+    "year": 1981,
+    "artist": "Táxi",
+    "title": "Chiclete"
+  },
+  "025": {
+    "year": 2003,
+    "artist": "The Killers",
+    "title": "Mr. Brightside"
+  },
+  "026": {
+    "year": 1976,
+    "artist": "ABBA",
+    "title": "Dancing Queen"
+  },
+  "027": {
+    "year": 1964,
+    "artist": "Roy Orbison",
+    "title": "Oh, Pretty Woman"
+  },
+  "028": {
+    "year": 2024,
+    "artist": "Ron Puma",
+    "title": "Chapéu"
+  },
+  "029": {
+    "year": 1956,
+    "artist": "Elvis Presley",
+    "title": "Hound Dog"
+  },
+  "030": {
+    "year": 2008,
+    "artist": "Demi Lovato & Joe Jonas",
+    "title": "This Is Me"
+  },
+  "031": {
+    "year": 1987,
+    "artist": "Rádio Macau",
+    "title": "O Anzol"
+  },
+  "032": {
+    "year": 1984,
+    "artist": "Madonna",
+    "title": "Like a Virgin"
+  },
+  "033": {
+    "year": 2000,
+    "artist": "Linkin Park",
+    "title": "In the End"
+  },
+  "034": {
+    "year": 1994,
+    "artist": "Ana Paulino",
+    "title": "Ciclo Sem Fim (O Rei Leão)"
+  },
+  "035": {
+    "year": 1995,
+    "artist": "Emanuel",
+    "title": "Pimba Pimba"
+  },
+  "036": {
+    "year": 1969,
+    "artist": "Simone de Oliveira",
+    "title": "Desfolhada Portuguesa"
+  },
+  "037": {
+    "year": 1980,
+    "artist": "UHF",
+    "title": "Cavalos de Corrida"
+  },
+  "038": {
+    "year": 1993,
+    "artist": "Corona",
+    "title": "The Rhythm of the Night"
+  },
+  "039": {
+    "year": 2012,
+    "artist": "Pitbull",
+    "title": "Feel This Moment (feat. Christina Aguilera)"
+  },
+  "040": {
+    "year": 1994,
+    "artist": "Saul",
+    "title": "O Bacalhau Quer Alho"
+  },
+  "041": {
+    "year": 1987,
+    "artist": "Whitney Houston",
+    "title": "I Wanna Dance with Somebody (Who Loves Me)"
+  },
+  "042": {
+    "year": 1985,
+    "artist": "Kate Bush",
+    "title": "Running Up That Hill (A Deal with God)"
+  },
+  "043": {
+    "year": 2006,
+    "artist": "Amy Winehouse",
+    "title": "Rehab"
+  },
+  "044": {
+    "year": 1986,
+    "artist": "Quim Barreiros",
+    "title": "Bacalhau à Portuguesa"
+  },
+  "045": {
+    "year": 1978,
+    "artist": "Sérgio Godinho",
+    "title": "O Primeiro Dia"
+  },
+  "046": {
+    "year": 2017,
+    "artist": "Luis Fonsi",
+    "title": "Despacito (feat. Daddy Yankee)"
+  },
+  "047": {
+    "year": 1984,
+    "artist": "António Variações",
+    "title": "Canção de Engate"
+  },
+  "048": {
+    "year": 1984,
+    "artist": "Wham!",
+    "title": "Wake Me Up Before You Go-Go"
+  },
+  "049": {
+    "year": 2005,
+    "artist": "Gorillaz",
+    "title": "Feel Good Inc."
+  },
+  "050": {
+    "year": 1956,
+    "artist": "Johnny Cash",
+    "title": "I Walk the Line"
+  },
+  "051": {
+    "year": 1966,
+    "artist": "The Monkees",
+    "title": "I'm a Believer"
+  },
+  "052": {
+    "year": 1956,
+    "artist": "Harry Belafonte",
+    "title": "Day-O (The Banana Boat Song)"
+  },
+  "053": {
+    "year": 1977,
+    "artist": "Bee Gees",
+    "title": "Stayin' Alive"
+  },
+  "054": {
+    "year": 2006,
+    "artist": "Totó",
+    "title": "Abre a Porta, Tânia"
+  },
+  "055": {
+    "year": 2013,
+    "artist": "Amor Electro",
+    "title": "No Teu Poema"
+  },
+  "056": {
+    "year": 1999,
+    "artist": "Ornatos Violeta",
+    "title": "Ouvi Dizer"
+  },
+  "057": {
+    "year": 1977,
+    "artist": "Meat Loaf",
+    "title": "Paradise by the Dashboard Light"
+  },
+  "058": {
+    "year": 1983,
+    "artist": "Heróis do Mar",
+    "title": "Paixão"
+  },
+  "059": {
+    "year": 1965,
+    "artist": "The Rolling Stones",
+    "title": "(I Can't Get No) Satisfaction"
+  },
+  "060": {
+    "year": 1984,
+    "artist": "George Michael",
+    "title": "Careless Whisper"
+  },
+  "061": {
+    "year": 2017,
+    "artist": "Salvador Sobral",
+    "title": "Amar pelos Dois"
+  },
+  "062": {
+    "year": 1973,
+    "artist": "Bob Dylan",
+    "title": "Knockin' on Heaven's Door"
+  },
+  "063": {
+    "year": 1980,
+    "artist": "Marco Paulo",
+    "title": "Eu Tenho Dois Amores"
+  },
+  "064": {
+    "year": 1994,
+    "artist": "Black Company",
+    "title": "Nadar"
+  },
+  "065": {
+    "year": 1981,
+    "artist": "Journey",
+    "title": "Don't Stop Believin'"
+  },
+  "066": {
+    "year": 2006,
+    "artist": "Shakira",
+    "title": "Hips Don't Lie (feat. Wyclef Jean)"
+  },
+  "067": {
+    "year": 2008,
+    "artist": "Buraka Som Sistema",
+    "title": "Kalemba (Wegue Wegue)"
+  },
+  "068": {
+    "year": 1976,
+    "artist": "Carlos do Carmo",
+    "title": "Lisboa, Menina e Moça"
+  },
+  "069": {
+    "year": 1985,
+    "artist": "Xutos & Pontapés",
+    "title": "Homem do Leme"
+  },
+  "070": {
+    "year": 1965,
+    "artist": "The Mamas & The Papas",
+    "title": "California Dreamin'"
+  },
+  "071": {
+    "year": 2003,
+    "artist": "OutKast",
+    "title": "Hey Ya!"
+  },
+  "072": {
+    "year": 1975,
+    "artist": "ABBA",
+    "title": "Mamma Mia"
+  },
+  "073": {
+    "year": 1999,
+    "artist": "Dream Theater",
+    "title": "The Spirit Carries On"
+  },
+  "074": {
+    "year": 1997,
+    "artist": "Excesso",
+    "title": "Eu Sou Aquele"
+  },
+  "075": {
+    "year": 1982,
+    "artist": "Michael Jackson",
+    "title": "Beat It"
+  },
+  "076": {
+    "year": 2020,
+    "artist": "BLACKPINK",
+    "title": "How You Like That"
+  },
+  "077": {
+    "year": 1998,
+    "artist": "Eiffel 65",
+    "title": "Blue (Da Ba Dee)"
+  },
+  "078": {
+    "year": 1991,
+    "artist": "R.E.M.",
+    "title": "Losing My Religion"
+  },
+  "079": {
+    "year": 1982,
+    "artist": "Survivor",
+    "title": "Eye of the Tiger"
+  },
+  "080": {
+    "year": 1994,
+    "artist": "Ala dos Namorados",
+    "title": "Loucos de Lisboa"
+  },
+  "081": {
+    "year": 1996,
+    "artist": "Irmãos Catita",
+    "title": "Conan, o Homem-Rã"
+  },
+  "082": {
+    "year": 2022,
+    "artist": "BLACKPINK",
+    "title": "Pink Venom"
+  },
+  "083": {
+    "year": 1989,
+    "artist": "Tina Turner",
+    "title": "The Best"
+  },
+  "084": {
+    "year": 2021,
+    "artist": "Elton John & Dua Lipa",
+    "title": "Cold Heart (PNAU Remix)"
+  },
+  "085": {
+    "year": 1957,
+    "artist": "Jerry Lee Lewis",
+    "title": "Great Balls of Fire"
+  },
+  "086": {
+    "year": 1969,
+    "artist": "Creedence Clearwater Revival",
+    "title": "Proud Mary"
+  },
+  "087": {
+    "year": 2017,
+    "artist": "Jemaine Clement",
+    "title": "Shiny (Piata Mai Nei)"
+  },
+  "088": {
+    "year": 2001,
+    "artist": "Manu Chao",
+    "title": "Me Gustas Tú"
+  },
+  "089": {
+    "year": 2013,
+    "artist": "Pentatonix",
+    "title": "Daft Punk"
+  },
+  "090": {
+    "year": 1989,
+    "artist": "Madonna",
+    "title": "Like a Prayer"
+  },
+  "091": {
+    "year": 2006,
+    "artist": "Sam The Kid",
+    "title": "Poetas de Karaoke"
+  },
+  "092": {
+    "year": 1987,
+    "artist": "Rick Astley",
+    "title": "Never Gonna Give You Up"
+  },
+  "093": {
+    "year": 1978,
+    "artist": "Gemini",
+    "title": "Dai Li Dou"
+  },
+  "094": {
+    "year": 1984,
+    "artist": "Alphaville",
+    "title": "Forever Young"
+  },
+  "095": {
+    "year": 2001,
+    "artist": "Ivete Sangalo",
+    "title": "Festa"
+  },
+  "096": {
+    "year": 1993,
+    "artist": "Los del Río",
+    "title": "Macarena"
+  },
+  "097": {
+    "year": 1958,
+    "artist": "Domenico Modugno",
+    "title": "Nel blu, dipinto di blu"
+  },
+  "098": {
+    "year": 1999,
+    "artist": "Backstreet Boys",
+    "title": "I Want It That Way"
+  },
+  "099": {
+    "year": 1970,
+    "artist": "The Jackson 5",
+    "title": "ABC"
   }
 }
