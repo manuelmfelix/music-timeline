@@ -22,7 +22,7 @@ it('makes a 20 x 9 cm box face with the name of the game', async () => {
 it('puts a working app code on the Start here card', async () => {
   const [page] = await readPdf(await insertsPdf({}));
   expect((await readCodes(page!, 300)).map((c) => c.text)).toEqual([APP_URL]);
-  expect(await readText(page!)).not.toContain('Withlove');
+  expect(await readText(page!)).not.toContain('Everysong');
 });
 
 it('adds the dedication and the download code when asked to', async () => {
@@ -30,4 +30,6 @@ it('adds the dedication and the download code when asked to', async () => {
   const [page] = await readPdf(await insertsPdf({ name: 'Alex', packLink }));
   expect((await readCodes(page!, 300)).map((c) => c.text).sort()).toEqual([packLink, APP_URL].sort());
   expect(await readText(page!)).toContain('ForAlex');
+  const [other] = await readPdf(await insertsPdf({ name: 'Alex', title: 'Para Alex' }));
+  expect(await readText(other!)).toContain('ParaAlex');
 });

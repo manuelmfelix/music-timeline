@@ -16,7 +16,7 @@ npm run extras
 - `dist/tokens.pdf`: 35 tokens of 3 cm on one A4 page. Page 2 is only for double-sided printing.
 - `dist/box-face.pdf`: the 20 x 9 cm picture for the box, on landscape A4 with cutting marks. `box-face.png` is the same picture without the paper around it.
 
-- `dist/box-inserts.pdf`: the "Start here" card for inside the box. Add `-- --for NAME` for a dedication card, and `-- --pack-link https://…` for a code that downloads the audio pack.
+- `dist/box-inserts.pdf`: the "Start here" card for inside the box. Add `-- --for NAME` for a dedication card (`--title TEXT` changes its large text), and `-- --pack-link https://…` for a code that downloads the audio pack.
 
 Print them at **100%**. The name and the link are only written to `dist/`, so they stay out of this public repository.
 

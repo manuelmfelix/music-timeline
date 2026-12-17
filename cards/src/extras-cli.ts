@@ -6,18 +6,19 @@ import { projectRoot } from '../../pipeline/src/paths.ts';
 import { readPdf, render } from './check.ts';
 import { BOX, boxPdf, insertsPdf, TOKEN_GRID, tokensPdf } from './extras.ts';
 
-const USAGE = `Usage: npm run extras -- [--for NAME] [--pack-link URL]
+const USAGE = `Usage: npm run extras -- [--for NAME] [--title TEXT] [--pack-link URL]
 
   Writes the tokens, the box face and the cards for inside the box to dist/.
   --for adds a dedication to that person.
+  --title is its large text, "For NAME" unless given.
   --pack-link adds a code to the Start here card, to download audio-pack.zip.
-  Neither is saved anywhere but in dist/, so they stay out of the public repository.`;
+  None of this is saved anywhere but in dist/, so it stays out of the public repository.`;
 
 const DPI = 300;
 const px = (mm: number) => Math.round((mm / 25.4) * DPI);
 
 async function main(): Promise<void> {
-  const { values } = parseArgs({ options: { for: { type: 'string' }, 'pack-link': { type: 'string' }, help: { type: 'boolean' } } });
+  const { values } = parseArgs({ options: { for: { type: 'string' }, title: { type: 'string' }, 'pack-link': { type: 'string' }, help: { type: 'boolean' } } });
   if (values.help) return console.log(USAGE);
   const packLink = values['pack-link'];
   if (packLink !== undefined && !/^https:\/\/\S+$/.test(packLink)) throw new Error('--pack-link must start with https://');
@@ -25,7 +26,7 @@ async function main(): Promise<void> {
   const box = await boxPdf();
   writeFileAtomic(out('tokens.pdf'), await tokensPdf());
   writeFileAtomic(out('box-face.pdf'), box);
-  writeFileAtomic(out('box-inserts.pdf'), await insertsPdf({ name: values.for, packLink }));
+  writeFileAtomic(out('box-inserts.pdf'), await insertsPdf({ name: values.for, title: values.title, packLink }));
 
   const page = await render((await readPdf(box))[0]!, DPI);
   const cut = createCanvas(px(BOX.width), px(BOX.height));

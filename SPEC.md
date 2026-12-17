@@ -124,7 +124,7 @@ Columns: `id, artist, title, year_override, itunes_track_id_override, clip_start
 - **Box face:** 20 x 9 cm, glued on an existing box. The record with the logo appears only in the top right corner. One stripe per decade, in the card colours.
 - **Inside the box:** two 18 x 8 cm cards. "Start here" has a code for the app, the setup steps and, if a link is given, a code to download the audio pack. The other is a personal dedication.
 - The repository is public, so the name in the dedication and the download link are given on the command line and never committed.
-- `npm run extras -- [--for NAME] [--pack-link URL]` writes `tokens.pdf`, `box-face.pdf`, `box-face.png` and `box-inserts.pdf` to `dist/`.
+- `npm run extras -- [--for NAME] [--title TEXT] [--pack-link URL]` writes `tokens.pdf`, `box-face.pdf`, `box-face.png` and `box-inserts.pdf` to `dist/`.
 
 ## 8. Milestones
 

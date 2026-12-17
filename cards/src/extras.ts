@@ -120,17 +120,19 @@ export const APP_URL = 'https://manuelmfelix.github.io/music-timeline/';
 export interface Inserts {
   /** Who the game is for. It stays out of the repository, which is public. */
   name?: string;
+  /** The large text of the dedication, "For NAME" unless given. */
+  title?: string;
   /** Where to download audio-pack.zip. Also never in the repository. */
   packLink?: string;
 }
 
 /** One A4 page: the Start here card and, when there is a name, the dedication for the inside of the lid. */
-export function insertsPdf({ name, packLink }: Inserts): Promise<Uint8Array> {
+export function insertsPdf({ name, title, packLink }: Inserts): Promise<Uint8Array> {
   const doc = newDocument(`${GAME_NAME} box inserts`);
   doc.addPage({ size: [A4.width * PT, A4.height * PT], margin: 0 });
   note(doc, `${GAME_NAME}, inside of the box, ${INSERT.width / 10} x ${INSERT.height / 10} cm each. Print at 100% and cut from mark to mark.`, 14);
   const left = (A4.width - INSERT.width) / 2;
-  const parts = [(): void => drawStartCard(doc, packLink), ...(name ? [(): void => drawDedication(doc, name)] : [])];
+  const parts = [(): void => drawStartCard(doc, packLink), ...(name ? [(): void => drawDedication(doc, name, title ?? `For ${name}`)] : [])];
   parts.forEach((draw, i) => {
     const top = 40 + i * (INSERT.height + 35);
     doc.save().scale(PT).translate(left, top);
@@ -143,8 +145,8 @@ export function insertsPdf({ name, packLink }: Inserts): Promise<Uint8Array> {
   return finish(doc);
 }
 
-/** The box face in black and pink. There is room next to "With love" to sign by hand. */
-function drawDedication(doc: PDFKit.PDFDocument, name: string): void {
+/** The box face in black and pink. There is room under the text to sign by hand. */
+function drawDedication(doc: PDFKit.PDFDocument, name: string, title: string): void {
   const record = { x: 148, y: 31, radius: 25 };
   const [stripe, gap] = [2.7, 0.45];
   [FAN.vinyl, FAN.hotPink, FAN.pink, FAN.palePink].forEach((colour, i) => {
@@ -155,12 +157,10 @@ function drawDedication(doc: PDFKit.PDFDocument, name: string): void {
   drawFanRecord(doc, 0, 0, { words: name.toUpperCase(), centre: 'heart' });
   doc.restore();
 
-  const title = `For ${name}`;
   const size = Math.min(21, (21 * 105) / doc.font('year').fontSize(21).widthOfString(title));
-  write(doc, 'year', title, 11, 26, size, INK);
-  write(doc, 'bold', 'Every song takes us back to a year.', 12, 36, 4.2, MUTED);
-  write(doc, 'bold', "Here's to all the ones still to come.", 12, 42, 4.2, MUTED);
-  write(doc, 'bold', 'With love,', 12, 53, 4.2, MUTED);
+  write(doc, 'year', title, 11, 28, size, INK);
+  write(doc, 'bold', 'Every song takes us back to a year.', 12, 39, 4.2, MUTED);
+  write(doc, 'bold', "Here's to all the ones still to come.", 12, 45, 4.2, MUTED);
 }
 
 function drawStartCard(doc: PDFKit.PDFDocument, packLink?: string): void {

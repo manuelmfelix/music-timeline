@@ -25,7 +25,7 @@ A private-use, Hitster-style music timeline party game. A PWA scans QR cards (`h
 - `npm run preview` serves the built app with its service worker. `npm run test-cards` writes `dist/test-cards.html`, QR codes to scan from a screen. The phone checklist is `app/TESTING.md`.
 - Pushing to `main` publishes the app to GitHub Pages (`.github/workflows/publish.yml`).
 - `npm run cards -- [IDs] [--size 60]` writes the card PDFs and a preview to `dist/` (printing: see `README.md`).
-- `npm run extras -- [--for NAME] [--pack-link URL]` writes the tokens, the box face and the cards for inside the box to `dist/`. Never commit the name or the link: the repository is public.
+- `npm run extras -- [--for NAME] [--title TEXT] [--pack-link URL]` writes the tokens, the box face and the cards for inside the box to `dist/`. Never commit the name or the link: the repository is public.
 
 ## Conventions
 
