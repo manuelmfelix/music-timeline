@@ -27,8 +27,8 @@ export default defineConfig({
       // The user chooses when to update, because updating reloads the app.
       registerType: 'prompt',
       manifest: {
-        name: 'Music Timeline',
-        short_name: 'Timeline',
+        name: 'Mecoster',
+        short_name: 'Mecoster',
         description: 'Scan a card, hear a song, place it in your timeline.',
         display: 'standalone',
         orientation: 'portrait',

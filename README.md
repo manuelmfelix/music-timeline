@@ -1,4 +1,4 @@
-# Music Timeline
+# Mecoster
 
 A private hobby project: a party game where you scan a card, hear 30 seconds of a song and place it in your timeline by year. The app plays the clips offline; everything else happens on the table.
 
@@ -6,6 +6,17 @@ This repository holds code and the song list only. It contains no audio.
 
 - [SPEC.md](SPEC.md): rules, decisions and how everything fits together
 - [app/TESTING.md](app/TESTING.md): the phone checklist
+
+## Printing the tokens and the box face
+
+```
+npm run extras
+```
+
+- `dist/tokens.pdf`: 35 tokens of 3 cm on one A4 page. Page 2 is only for double-sided printing.
+- `dist/box-face.pdf`: the 20 x 9 cm picture for the box, on landscape A4 with cutting marks. `box-face.png` is the same picture without the paper around it.
+
+Print both at **100%**.
 
 ## Printing the cards
 

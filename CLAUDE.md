@@ -11,7 +11,7 @@ A private-use, Hitster-style music timeline party game. A PWA scans QR cards (`h
 - **Never commit audio.** No `.m4a`, `.mp3`, `.zip` or anything in `/dist` or `data/manual-audio`. Keep them in `.gitignore`. The public app must contain code and `songs.json` only.
 - **Card IDs are permanent.** Never renumber, reuse or reorder IDs in `data/songs.csv`. Only append. Removed songs leave a gap. Shuffle an approved batch before appending it, so IDs never hint at era.
 - **No network at play time.** The app must work in airplane mode once installed and imported. Do not add runtime fetches, analytics or third-party scripts. Bundle the QR decoder's WASM file; never load it from a CDN.
-- **Constants live in one place.** Game numbers are in `app/src/constants.ts`. The rules-sheet generator imports them. Never hard-code token numbers elsewhere.
+- **Constants live in one place.** Game numbers are in `app/src/constants.ts`. The How to play screen (`app/src/rules.ts`) imports them. Never hard-code token numbers elsewhere.
 - **Nothing identifying on the Playing screen.** No title, artist, year, album art or file name, and no identifying text in the page title or media session metadata.
 - **Do not guess years.** The year is the earliest official release of the song by that artist, never a remaster or live date. If MusicBrainz has no confident result, flag it. Never fall back silently to the iTunes year.
 - **Every printed card must work.** `pack` and `cards` refuse to run while any song is blocked (`NO_PREVIEW`, `AMBIGUOUS`, `NO_YEAR`). A year mismatch is only a warning.
@@ -24,11 +24,12 @@ A private-use, Hitster-style music timeline party game. A PWA scans QR cards (`h
 - Set `PIPELINE_ROOT` to another folder to try songs without touching the real deck.
 - `npm run preview` serves the built app with its service worker. `npm run test-cards` writes `dist/test-cards.html`, QR codes to scan from a screen. The phone checklist is `app/TESTING.md`.
 - Pushing to `main` publishes the app to GitHub Pages (`.github/workflows/publish.yml`).
-- `npm run cards -- [IDs] [--size 60]` writes the card PDFs and a preview to `dist/` (printing: see `README.md`). `npm run rules` comes in M5.
+- `npm run cards -- [IDs] [--size 60]` writes the card PDFs and a preview to `dist/` (printing: see `README.md`).
+- `npm run extras` writes the token sheet and the box face to `dist/`.
 
 ## Conventions
 
-- Plain TypeScript with no UI framework. Keep the app to the four screens in the spec, on one URL with no hash routing.
+- Plain TypeScript with no UI framework. Keep the app to the five screens in the spec, on one URL with no hash routing.
 - Small modules, pure functions for ID parsing, manifest validation and zip handling, so they are unit-testable.
 - Tests never hit the network. Use fixtures.
 - MusicBrainz: at most 1 request per second and a descriptive `User-Agent`. Cache all responses.

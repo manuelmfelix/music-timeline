@@ -6,15 +6,15 @@ import { drawFanRecord, fanRecord } from './fan-record.ts';
 /** Both sides are drawn on a 300 x 300 grid, the size of the approved samples, and scaled to the real card. */
 export const GRID = 300;
 
-const SLEEVE = '#F3EBDD';
+export const SLEEVE = '#F3EBDD';
 const SLEEVE_LINE = '#E2D7C2';
 const PANEL = '#FBF7EE';
-const INK = '#231F20';
-const MUTED = '#5A5148';
-const VINYL = '#17151A';
+export const INK = '#231F20';
+export const MUTED = '#5A5148';
+export const VINYL = '#17151A';
 const GROOVE = '#34303A';
 
-const DECADE_COLOURS: Record<number, string> = {
+export const DECADE_COLOURS: Record<number, string> = {
   1950: '#8E1B1B',
   1960: '#8F6A00',
   1970: '#C8581A',

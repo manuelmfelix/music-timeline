@@ -7,14 +7,16 @@ import { cardProblem, parseTypedId } from './cards.ts';
 import { REVEAL_HOLD_MS } from './constants.ts';
 import { holdToTrigger } from './hold.ts';
 import { importErrorMessage, importPack } from './import.ts';
+import { LOGO_PATH } from './logo.ts';
 import type { SongIndex } from './pack.ts';
 import { isInstalled, isIos, keepScreenOn } from './platform.ts';
 import { Player, type PlayerState } from './player.ts';
+import { RULES } from './rules.ts';
 import { Scanner } from './scanner.ts';
 import { installedPack, loadClip, type InstalledPack } from './store.ts';
 
-type Screen = 'setup' | 'scan' | 'playing' | 'reveal';
-const SCREENS: Screen[] = ['setup', 'scan', 'playing', 'reveal'];
+type Screen = 'setup' | 'scan' | 'playing' | 'reveal' | 'rules';
+const SCREENS: Screen[] = ['setup', 'scan', 'playing', 'reveal', 'rules'];
 
 const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
 
@@ -34,7 +36,7 @@ function show(next: Screen): void {
   screen = next;
   for (const name of SCREENS) $(name).hidden = name !== next;
   // Updating reloads the app, so it is never offered in the middle of a song.
-  $('update').hidden = !updateReady || next === 'playing' || next === 'reveal';
+  $('update').hidden = !updateReady || next === 'playing' || next === 'reveal' || next === 'rules';
 }
 
 // Setup
@@ -163,7 +165,34 @@ function hideReveal(): void {
   show('playing');
 }
 
+// Rules
+
+let leaveRules = showSetup;
+
+function showRules(back: () => void): void {
+  leaveRules = back;
+  scanner.close();
+  show('rules');
+  window.scrollTo(0, 0);
+}
+
+function writeRules(): void {
+  for (const { heading, ordered, items } of RULES) {
+    const title = document.createElement('h2');
+    title.textContent = heading;
+    const list = document.createElement(ordered ? 'ol' : 'ul');
+    for (const item of items) list.appendChild(document.createElement('li')).textContent = item;
+    $('rules-text').append(title, list);
+  }
+}
+
 // Wiring
+
+$('logo').setAttribute('d', LOGO_PATH);
+writeRules();
+$('rules-from-setup').addEventListener('click', () => showRules(showSetup));
+$('rules-from-scan').addEventListener('click', () => showRules(showScan));
+$('rules-back').addEventListener('click', () => leaveRules());
 
 $('import').addEventListener('click', () => {
   player.unlock();

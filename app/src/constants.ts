@@ -1,4 +1,4 @@
-/** Game numbers. The app does not use them; the rules-sheet generator imports them from here. */
+/** Game numbers. The app does not track the game; they are only shown on the How to play screen. */
 export const START_TOKENS = 2;
 export const TOKEN_CAP = 5;
 export const CHALLENGE_COST = 1;

@@ -14,11 +14,11 @@ Do this on one iPhone (iOS 18.4 or later) and one Android phone (current Chrome)
    - iPhone: the tab shows how to add the app to the Home Screen and has no import button. Add it and open the new icon. If iOS offers "Open as Web App", leave it on.
    - Android: use the Chrome menu, "Add to Home screen" or "Install app". Open the new icon.
 2. Wait for "The app is saved and works offline."
-3. Import `audio-pack.zip`. It ends with "20 songs ready".
+3. Import `audio-pack.zip`. It ends with "242 songs ready".
 
 **Play** (turn on airplane mode, and Wi-Fi off)
 
-4. Close the app fully, open it again. It still says "20 songs ready".
+4. Close the app fully, open it again. It still says "242 songs ready".
 5. Tap Start and allow the camera. The camera picture appears.
 6. Scan card 001. The song starts **without another tap** and you can hear it.
 7. Scan all 20 cards in a row. The camera question does not come back. Note any card that is slow to scan.
@@ -26,6 +26,7 @@ Do this on one iPhone (iOS 18.4 or later) and one Android phone (current Chrome)
 9. After "Scan next card", keep pointing at the same card. It does not start again by itself.
 10. Scan the last two test codes. The unknown card asks to update the app. The other one does nothing.
 11. Type a number by hand. The song plays.
+    - "How to play" opens from the start screen and from the Scan screen. Back returns there, and after Scan the camera works again.
 12. A quick tap on "Hold to reveal" does nothing. Holding it for 1.5 seconds shows the year, artist and title.
 
 **Interruptions**

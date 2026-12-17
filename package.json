@@ -14,7 +14,8 @@
     "build": "vite build app",
     "preview": "vite preview app",
     "test-cards": "tsx app/test/cards-page.ts",
-    "cards": "tsx cards/src/cli.ts"
+    "cards": "tsx cards/src/cli.ts",
+    "extras": "tsx cards/src/extras-cli.ts"
   },
   "dependencies": {
     "barcode-detector": "^3.2.6",

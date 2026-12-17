@@ -1,8 +1,8 @@
-# Music Timeline Game: Specification
+# Mecoster: Specification
 
 Private-use party game for 2 to 10 players. Players scan QR cards with a phone to hear a 30s song clip, then place the card in their timeline by guessing its release year. First player with 10 correctly placed cards wins.
 
-Working title: `hitline` (placeholder, card IDs use the prefix `hg:`).
+The game is called **Mecoster** (decided by the user on 2026-12-17). Card IDs keep the prefix `hg:`, and the repository and web address keep the name `music-timeline`, because a new address would cut off installed apps.
 
 ## 1. Constraints and decisions
 
@@ -17,7 +17,7 @@ Working title: `hitline` (placeholder, card IDs use the prefix `hg:`).
 | Public hosting | GitHub Pages from a public repo named `music-timeline`, created at the start of M2. It serves code and `songs.json` only. |
 | Year source | Earliest official release of that song by that artist on MusicBrainz, across all its recordings. Remasters, re-recordings and live versions never move the year. A cover takes the cover's own year. `year_override` in `data/songs.csv` wins over it. |
 | QR content | Short ID only, for example `hg:042`. The ID-to-song mapping lives in the app. The `hg:` prefix is permanent, whatever the game is finally called. |
-| Language | English everywhere (UI, cards, rules sheet). Song titles and artists stay as released. |
+| Language | English everywhere (UI, cards, instructions). Song titles and artists stay as released. |
 | Card style | Vinyl / retro, square. Record label colour by decade. Reference samples: artboard "Style B: Vinyl" on the canvas "Music timeline game: card style samples". |
 
 ## 2. Game rules (physical; the app does not track them)
@@ -31,12 +31,13 @@ Working title: `hitline` (placeholder, card IDs use the prefix `hg:`).
    - Placement correct and challenged: you keep the card, and the challenger's token is lost.
    - Placement wrong and challenger correct: the challenger takes the card, adds it to their own timeline at its correct position (no guess needed), and the token is refunded.
    - Both wrong: the card is discarded, and the challenger's token is lost.
+   - Placement wrong and no challenge: the card is discarded.
 6. Naming artist and title correctly on your own turn earns +1 token (cap 5), whether or not the placement is correct. Say it before the flip. The card flip settles it, and the table judges what is close enough.
 7. Spend 1 token to skip a song (scan a new card instead). Or, instead of scanning on your turn, spend 3 tokens to take a free card from the deck, placed correctly by flipping it.
 8. First player with 10 cards in their timeline wins, starting card included. The win is immediate, also when the 10th card is stolen or bought.
 9. If the deck runs out, reshuffle the discards.
 
-Token numbers are constants (defined in `app/src/constants.ts` and imported by the rules-sheet generator): `START_TOKENS=2`, `TOKEN_CAP=5`, `CHALLENGE_COST=1`, `SKIP_COST=1`, `FREE_CARD_COST=3`, `WIN_CARDS=10`. Expect to tune them after playtesting.
+Token numbers are constants (defined in `app/src/constants.ts` and imported by the How to play screen): `START_TOKENS=2`, `TOKEN_CAP=5`, `CHALLENGE_COST=1`, `SKIP_COST=1`, `FREE_CARD_COST=3`, `WIN_CARDS=10`. Expect to tune them after playtesting.
 
 ## 3. Repository layout
 
@@ -48,8 +49,7 @@ Token numbers are constants (defined in `app/src/constants.ts` and imported by t
 /pipeline                 Node + TypeScript CLI
 /app                      the PWA
   public/songs.json       generated: ID -> {year, artist, title}, no audio
-/cards                    card PDF generator
-/rules                    rules-sheet generator
+/cards                    PDF generators: cards, tokens, box face
 /dist                     gitignored: audio-pack.zip, PDFs, previews
 SPEC.md  CLAUDE.md
 ```
@@ -90,7 +90,8 @@ Columns: `id, artist, title, year_override, itunes_track_id_override, clip_start
 1. **Setup**: shown until audio is imported. Explains the import in one sentence and has an "Import audio pack" button that opens a file picker for `audio-pack.zip`. Shows progress, then the song count and pack version ("240 songs ready"). On iPhone it refuses to import in a Safari tab and shows how to add the app to the Home Screen first, because the two keep separate storage. On Android, installing is recommended but not required.
 2. **Scan**: in-app camera view with a QR reader. Reads IDs of the form `hg:NNN` and ignores anything else. Has a manual ID field as a fallback for damaged cards. A card with no stored audio shows "This card needs a newer audio pack"; a card unknown to the app shows "Update the app".
 3. **Playing**: spinning vinyl animation with no identifying information. The record label, here and on the app icon, shows the logo of the user's group of friends; it is not used on the cards. Large Play/Replay and Stop buttons, always visible, so a blocked or silent autoplay is one tap from working. The clip starts automatically after a successful scan. When it ends, a button returns to Scan.
-4. **Reveal**: a backup for damaged cards and disputes, not part of a normal turn and not on the rules sheet. Built last in M2. Reached only by a long-press (about 1.5s) on a small control. Shows year, artist and title from `songs.json`. A "back" button returns to Playing.
+4. **Reveal**: a backup for damaged cards and disputes, not part of a normal turn and not in the instructions. Built last in M2. Reached only by a long-press (about 1.5s) on a small control. Shows year, artist and title from `songs.json`. A "back" button returns to Playing.
+5. **How to play**: the instructions (section 7). Back returns to the screen it was opened from.
 
 ### 5.2 Technical requirements
 
@@ -116,9 +117,12 @@ Columns: `id, artist, title, year_override, itunes_track_id_override, clip_start
 - Backs must be ordered so duplex printing lines up: provide the back pages mirrored for flip-on-long-edge printing, and document it in the README.
 - Approach: the PDFs are drawn directly with `pdfkit`, so no headless browser is needed.
 
-## 7. Rules sheet (`/rules`)
+## 7. Instructions, tokens and box
 
-One A4 page in the same style. Content comes from section 2 of this spec and the constants file, so numbers cannot drift. Output PDF.
+- **Instructions** are in the app, not on paper (decided by the user on 2026-12-17): a "How to play" screen, opened from Setup and Scan, never from Playing. The text is in `app/src/rules.ts`, follows section 2 and takes its numbers from the constants file, so they cannot drift.
+- **Tokens:** 30 tokens of 3 cm, the record with the friends' logo. `tokens.pdf` has 35 on an A4 page, so there are 5 spares. A second, equal page allows double-sided printing.
+- **Box face:** 20 x 9 cm, glued on an existing box. The record with the logo appears only in the top right corner. One stripe per decade, in the card colours.
+- `npm run extras` writes `tokens.pdf`, `box-face.pdf` and `box-face.png` to `dist/`.
 
 ## 8. Milestones
 
@@ -126,12 +130,12 @@ One A4 page in the same style. Content comes from section 2 of this spec and the
 2. **M2, PWA slice:** import, scan, play, reveal working on one Android and one iPhone, offline.
 3. **M3, cards:** PDF generator with the 20 songs, test print, check QR scanning on paper.
 4. **M4, scale up:** grow to about 240 songs (seeds from the user, filler proposed by Claude in `data/candidates.csv`, approved by the user), reprint.
-5. **M5, rules sheet and polish.**
+5. **M5, instructions in the app, tokens, box face and polish.**
 
 ## 9. Open items and defaults
 
 - Defaults assumed: three-digit IDs, a same-year card counts as correct, one random starting card per player.
 - Settled by the test print on 2026-12-16 (reported by the user): home printing, cutting and scanning on paper work at 60 x 60 mm.
-- Still open: the game's real name, and whether the full deck is printed at home or by a print service.
+- Still open: whether the full deck is printed at home or by a print service.
 - Risk to watch: Apple preview clips are not always the recognisable part of the song. Flag such songs during review, and use `manual-audio` for them.
 - Risk to watch: iOS may evict stored data for unused PWAs. The app should detect missing audio on launch and ask to re-import, not fail silently.

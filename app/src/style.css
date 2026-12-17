@@ -67,6 +67,8 @@ button:active { opacity: 0.75; }
 button:disabled { opacity: 0.35; }
 :focus-visible { outline: 3px solid #8a7a62; outline-offset: 3px; }
 #import-panel button, .wide { width: 100%; }
+button.link { min-height: 44px; border: 0; color: var(--muted); font-size: 14px; text-decoration: underline; text-underline-offset: 3px; }
+
 
 .row { display: flex; gap: 12px; width: 100%; }
 .row > * { flex: 1; min-width: 0; }
@@ -124,6 +126,14 @@ button:disabled { opacity: 0.35; }
 #reveal-year { font: 400 96px/1 'Abril Fatface', Georgia, serif; }
 #reveal-artist { font-size: 15px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
 #reveal-title { font-size: 26px; line-height: 1.25; font-weight: 700; margin-bottom: 24px; }
+
+#rules { justify-content: flex-start; }
+#rules-text { text-align: left; }
+#rules-text h2 { margin: 22px 0 6px; font: 400 23px/1.2 'Abril Fatface', Georgia, serif; }
+#rules-text ul, #rules-text ol { margin: 0; padding-left: 22px; }
+#rules-text li { margin-bottom: 8px; }
+/* Always in reach, because the text is longer than the screen. */
+#rules-back { position: sticky; bottom: calc(16px + env(safe-area-inset-bottom)); box-shadow: 0 0 0 10px var(--sleeve), 0 64px 0 10px var(--sleeve); }
 
 #update {
   position: fixed;

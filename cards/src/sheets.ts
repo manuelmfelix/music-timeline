@@ -1,21 +1,21 @@
 import PDFDocument from 'pdfkit';
 import { drawScanSide, drawSongSide, GRID, registerFonts, type Card } from './design.ts';
 
-const PT = 72 / 25.4;
-const A4 = { width: 210, height: 297 };
+export const PT = 72 / 25.4;
+export const A4 = { width: 210, height: 297 };
 /** Print shops ask for 3 mm of extra background around the card. At home 2 mm leaves more room on the page. */
 const SHOP_BLEED = 3;
 const HOME_BLEED = 2;
 /** Most home printers cannot print closer than about 4 mm to the paper edge. */
 const HOME_MARGIN = 9;
 
-function newDocument(): PDFKit.PDFDocument {
-  const doc = new PDFDocument({ autoFirstPage: false, info: { Title: 'Cards' } });
+export function newDocument(title = 'Cards'): PDFKit.PDFDocument {
+  const doc = new PDFDocument({ autoFirstPage: false, info: { Title: title } });
   registerFonts(doc);
   return doc;
 }
 
-async function finish(doc: PDFKit.PDFDocument): Promise<Uint8Array> {
+export async function finish(doc: PDFKit.PDFDocument): Promise<Uint8Array> {
   const chunks: Buffer[] = [];
   doc.on('data', (chunk: Buffer) => chunks.push(chunk));
   const done = new Promise<void>((resolve, reject) => doc.on('end', resolve).on('error', reject));
@@ -108,10 +108,10 @@ function cropMarks(doc: PDFKit.PDFDocument, size: number): void {
   }
 }
 
-function line(doc: PDFKit.PDFDocument, x1: number, y1: number, x2: number, y2: number): void {
+export function line(doc: PDFKit.PDFDocument, x1: number, y1: number, x2: number, y2: number): void {
   doc.moveTo(x1 * PT, y1 * PT).lineTo(x2 * PT, y2 * PT).lineWidth(0.4).stroke('#000');
 }
 
-function note(doc: PDFKit.PDFDocument, value: string, y: number): void {
-  doc.font('bold').fontSize(8).fillColor('#000').text(value, 0, y * PT, { width: A4.width * PT, align: 'center', lineBreak: false });
+export function note(doc: PDFKit.PDFDocument, value: string, y: number, width = A4.width): void {
+  doc.font('bold').fontSize(8).fillColor('#000').text(value, 0, y * PT, { width: width * PT, align: 'center', lineBreak: false });
 }
