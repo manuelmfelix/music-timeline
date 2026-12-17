@@ -5,6 +5,7 @@ import './style.css';
 import { registerSW } from 'virtual:pwa-register';
 import { cardProblem, parseTypedId } from './cards.ts';
 import { REVEAL_HOLD_MS } from './constants.ts';
+import { fanRecord, fanRecordSvg } from './fan-record.ts';
 import { holdToTrigger } from './hold.ts';
 import { importErrorMessage, importPack } from './import.ts';
 import { LOGO_PATH } from './logo.ts';
@@ -157,11 +158,14 @@ function showReveal(): void {
   $('reveal-year').textContent = String(song.year);
   $('reveal-artist').textContent = song.artist;
   $('reveal-title').textContent = song.title;
+  const fan = fanRecord(song.artist);
+  $('reveal-record').innerHTML = fan ? fanRecordSvg(fan) : '';
+  $('reveal-record').toggleAttribute('hidden', !fan);
   show('reveal');
 }
 
 function hideReveal(): void {
-  for (const id of ['reveal-year', 'reveal-artist', 'reveal-title']) $(id).textContent = '';
+  for (const id of ['reveal-year', 'reveal-artist', 'reveal-title', 'reveal-record']) $(id).textContent = '';
   show('playing');
 }
 

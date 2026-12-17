@@ -1,14 +1,15 @@
 import { createRequire } from 'node:module';
 import QRCode from 'qrcode';
 import { CARD_PREFIX } from '../../app/src/pack.ts';
-import { drawFanRecord, fanRecord } from './fan-record.ts';
+import { fanRecord } from '../../app/src/fan-record.ts';
+import { drawFanRecord } from './fan-record.ts';
 
 /** Both sides are drawn on a 300 x 300 grid, the size of the approved samples, and scaled to the real card. */
 export const GRID = 300;
 
 export const SLEEVE = '#F3EBDD';
 const SLEEVE_LINE = '#E2D7C2';
-const PANEL = '#FBF7EE';
+export const PANEL = '#FBF7EE';
 export const INK = '#231F20';
 export const MUTED = '#5A5148';
 export const VINYL = '#17151A';
@@ -59,19 +60,25 @@ export function drawScanSide(doc: PDFKit.PDFDocument, id: string): void {
 
   // Scanners need an empty border of four modules around the code, so the panel is sized from it.
   const { modules } = QRCode.create(CARD_PREFIX + id, { errorCorrectionLevel: 'M' });
-  const module = 148 / modules.size;
-  const panel = (modules.size + 8) * module + 2;
+  const panel = ((modules.size + 8) * 148) / modules.size + 2;
   doc.roundedRect(150 - panel / 2, 150 - panel / 2, panel, panel, 8).lineWidth(1.5).fillAndStroke(PANEL, INK);
-  for (let row = 0; row < modules.size; row++) {
-    for (let col = 0; col < modules.size; col++) {
-      if (modules.get(row, col)) doc.rect(76 + col * module, 76 + row * module, module, module);
-    }
-  }
-  doc.fill(VINYL);
+  drawQrCode(doc, CARD_PREFIX + id, 76, 76, 148);
 
   // Only for typing in a damaged card. Too small to read from across the table and remember.
   centred(doc, id, 36, ID_SIZE);
   centred(doc, 'SCAN · LISTEN · GUESS', 273, 10);
+}
+
+/** The caller leaves an empty border of four modules around it. */
+export function drawQrCode(doc: PDFKit.PDFDocument, value: string, x: number, y: number, size: number): void {
+  const { modules } = QRCode.create(value, { errorCorrectionLevel: 'M' });
+  const module = size / modules.size;
+  for (let row = 0; row < modules.size; row++) {
+    for (let col = 0; col < modules.size; col++) {
+      if (modules.get(row, col)) doc.rect(x + col * module, y + row * module, module, module);
+    }
+  }
+  doc.fill(VINYL);
 }
 
 /** The song side: year, artist and title. */

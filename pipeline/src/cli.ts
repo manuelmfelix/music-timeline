@@ -47,6 +47,10 @@ async function lookUp(kind: 'resolve' | 'years') {
   const failed: string[] = [];
   for (const song of chosen) {
     const entry = lock.songs[song.id]!;
+    if (kind === 'years' && song.yearOverride !== undefined) {
+      console.log(`${song.id}  ${song.artist} - ${song.title}  ${song.yearOverride} (set by hand)`);
+      continue;
+    }
     try {
       if (kind === 'resolve') Object.assign(entry, { itunes: await resolveSong(song, get, refresh), itunesFor: itunesKey(song) });
       else Object.assign(entry, { musicbrainz: await lookUpYear(song, get, refresh), musicbrainzFor: musicbrainzKey(song) });

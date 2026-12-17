@@ -72,7 +72,7 @@ Columns: `id, artist, title, year_override, itunes_track_id_override, clip_start
 ### 4.2 Steps (each step is its own command and is re-runnable)
 
 1. `resolve`: for each row, search the iTunes Search API (`entity=song`) in the Portuguese storefront first, then the US one, and pick the best match by artist and title. Prefer the original studio version, then a remaster of it. Never pick a live, re-recorded, remix or karaoke version automatically: if only those exist, flag `AMBIGUOUS`. Record `trackId`, `previewUrl`, the storefront and the matched names. Songs with no confident match or no `previewUrl` are flagged `NO_PREVIEW` or `AMBIGUOUS`.
-2. `years`: look up all recordings of the song by that artist on MusicBrainz and take the earliest official release date. Flag the song when candidates disagree and none is clearly right. Respect the rate limit (at most 1 request per second) and send a descriptive `User-Agent`. Missing results are flagged `NO_YEAR`. `year_override` always wins.
+2. `years`: look up all recordings of the song by that artist on MusicBrainz and take the earliest official release date. Flag the song when candidates disagree and none is clearly right. Respect the rate limit (at most 1 request per second) and send a descriptive `User-Agent`. Missing results are flagged `NO_YEAR`. `year_override` always wins, and a song that has one is not looked up.
 3. `report`: print a table of every flagged song and any song whose iTunes `releaseDate` year is earlier than the MusicBrainz year, or more than 1 later, so the user can review. A year mismatch is a warning, cleared by writing the confirmed year into `year_override`. `NO_PREVIEW`, `AMBIGUOUS` and `NO_YEAR` block the song until an override or a manual audio file fixes it. Nothing is silently accepted.
 4. `audio`: download each preview, re-encode with ffmpeg (mono, 64 kbps AAC, loudness normalisation, `afade=t=out:st=28:d=2`), name it `<id>.m4a`.
 5. `pack`: write `dist/audio-pack.zip` containing `manifest.json` and all `<id>.m4a`. The manifest holds `version`, `generatedAt` and, per file, `id`, `bytes`, `sha256`. It also writes `app/public/songs.json`. `pack` and the card generator refuse to run while any song is blocked, and list each one with the fix it needs, so every printed card has working audio and a year. Unreviewed year mismatches are repeated as a warning.
@@ -90,7 +90,7 @@ Columns: `id, artist, title, year_override, itunes_track_id_override, clip_start
 1. **Setup**: shown until audio is imported. Explains the import in one sentence and has an "Import audio pack" button that opens a file picker for `audio-pack.zip`. Shows progress, then the song count and pack version ("240 songs ready"). On iPhone it refuses to import in a Safari tab and shows how to add the app to the Home Screen first, because the two keep separate storage. On Android, installing is recommended but not required.
 2. **Scan**: in-app camera view with a QR reader. Reads IDs of the form `hg:NNN` and ignores anything else. Has a manual ID field as a fallback for damaged cards. A card with no stored audio shows "This card needs a newer audio pack"; a card unknown to the app shows "Update the app".
 3. **Playing**: spinning vinyl animation with no identifying information. The record label, here and on the app icon, shows the logo of the user's group of friends; it is not used on the cards. Large Play/Replay and Stop buttons, always visible, so a blocked or silent autoplay is one tap from working. The clip starts automatically after a successful scan. When it ends, a button returns to Scan.
-4. **Reveal**: a backup for damaged cards and disputes, not part of a normal turn and not in the instructions. Built last in M2. Reached only by a long-press (about 1.5s) on a small control. Shows year, artist and title from `songs.json`. A "back" button returns to Playing.
+4. **Reveal**: a backup for damaged cards and disputes, not part of a normal turn and not in the instructions. Built last in M2. Reached only by a long-press (about 1.5s) on a small control. Shows year, artist and title from `songs.json`, and the special pink record for BLACKPINK and JENNIE. That record never appears on the Playing screen, where it would give the song away. A "back" button returns to Playing.
 5. **How to play**: the instructions (section 7). Back returns to the screen it was opened from.
 
 ### 5.2 Technical requirements
@@ -122,7 +122,9 @@ Columns: `id, artist, title, year_override, itunes_track_id_override, clip_start
 - **Instructions** are in the app, not on paper (decided by the user on 2026-12-17): a "How to play" screen, opened from Setup and Scan, never from Playing. The text is in `app/src/rules.ts`, follows section 2 and takes its numbers from the constants file, so they cannot drift.
 - **Tokens:** 30 tokens of 3 cm, the record with the friends' logo. `tokens.pdf` has 35 on an A4 page, so there are 5 spares. A second, equal page allows double-sided printing.
 - **Box face:** 20 x 9 cm, glued on an existing box. The record with the logo appears only in the top right corner. One stripe per decade, in the card colours.
-- `npm run extras` writes `tokens.pdf`, `box-face.pdf` and `box-face.png` to `dist/`.
+- **Inside the box:** two 18 x 8 cm cards. "Start here" has a code for the app, the setup steps and, if a link is given, a code to download the audio pack. The other is a personal dedication.
+- The repository is public, so the name in the dedication and the download link are given on the command line and never committed.
+- `npm run extras -- [--for NAME] [--pack-link URL]` writes `tokens.pdf`, `box-face.pdf`, `box-face.png` and `box-inserts.pdf` to `dist/`.
 
 ## 8. Milestones
 

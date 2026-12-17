@@ -109,15 +109,8 @@
       "artist": "Deep Purple",
       "title": "Smoke on the Water",
       "year": 1972,
-      "yearSource": "musicbrainz",
-      "flags": [
-        {
-          "code": "YEAR_MISMATCH",
-          "blocks": false,
-          "detail": "MusicBrainz says 1972 (Smoke on the Water (edited version) (1972)), iTunes says 1994 (\"Smoke On the Water\" on \"Steel Box Collection - Greatest Hits: Deep Purple\")",
-          "fix": "listen to https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ba/53/f2/ba53f22a-a242-8195-7722-a2a51789c65b/mzaf_7040834549048764414.plus.aac.p.m4a and, if it is not the original, set itunes_track_id_override. Then put the right year in year_override"
-        }
-      ],
+      "yearSource": "override",
+      "flags": [],
       "itunesFor": "Deep Purple | Smoke on the Water",
       "itunes": {
         "track": {
@@ -666,15 +659,8 @@
       "artist": "Europe",
       "title": "The Final Countdown",
       "year": 1986,
-      "yearSource": "musicbrainz",
-      "flags": [
-        {
-          "code": "YEAR_MISMATCH",
-          "blocks": false,
-          "detail": "MusicBrainz says 1986 (The Final Countdown (1986)), iTunes says 1900 (\"The Final Countdown\" on \"Rock the Night - The Very Best of Europe\")",
-          "fix": "listen to https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/e8/0a/3de80a1d-9813-ecd7-ce1e-5a7c83d05a5f/mzaf_1224442296452025713.plus.aac.p.m4a and, if it is not the original, set itunes_track_id_override. Then put the right year in year_override"
-        }
-      ],
+      "yearSource": "override",
+      "flags": [],
       "itunesFor": "Europe | The Final Countdown",
       "itunes": {
         "track": {
@@ -717,15 +703,8 @@
       "artist": "Eurythmics",
       "title": "Sweet Dreams (Are Made of This)",
       "year": 1983,
-      "yearSource": "musicbrainz",
-      "flags": [
-        {
-          "code": "YEAR_MISMATCH",
-          "blocks": false,
-          "detail": "MusicBrainz says 1983 (Sweet Dreams (Are Made of This) (1983)), iTunes says 1982 (\"Sweet Dreams (Are Made of This)\" on \"Sweet Dreams (Are Made of This) [Remastered]\")",
-          "fix": "listen to https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/3c/ea/973ceacd-8953-2d65-07f9-cb531500ec55/mzaf_17486015240360180474.plus.aac.p.m4a and, if it is not the original, set itunes_track_id_override. Then put the right year in year_override"
-        }
-      ],
+      "yearSource": "override",
+      "flags": [],
       "itunesFor": "Eurythmics | Sweet Dreams (Are Made of This)",
       "itunes": {
         "track": {
@@ -1359,15 +1338,8 @@
       "artist": "Madredeus",
       "title": "O Pastor",
       "year": 1990,
-      "yearSource": "musicbrainz",
-      "flags": [
-        {
-          "code": "YEAR_MISMATCH",
-          "blocks": false,
-          "detail": "MusicBrainz says 1990 (Existir (1990)), iTunes says 2000 (\"O pastor\" on \"Antologia\")",
-          "fix": "listen to https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/61/d1/4061d1eb-4606-2810-32fa-a964b5d9ae53/mzaf_15813039112853538559.plus.aac.p.m4a and, if it is not the original, set itunes_track_id_override. Then put the right year in year_override"
-        }
-      ],
+      "yearSource": "override",
+      "flags": [],
       "itunesFor": "Madredeus | O Pastor",
       "itunes": {
         "track": {
@@ -1703,15 +1675,8 @@
       "artist": "The Animals",
       "title": "The House of the Rising Sun",
       "year": 1964,
-      "yearSource": "musicbrainz",
-      "flags": [
-        {
-          "code": "YEAR_MISMATCH",
-          "blocks": false,
-          "detail": "MusicBrainz says 1964 (The Animals (1964-09)), iTunes says 1963 (\"The House of the Rising Sun\" on \"The Most of The Animals\")",
-          "fix": "listen to https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/2e/32/c62e32d8-a99b-9e52-d2f0-7b8c7fc4f434/mzaf_1935037424955701543.plus.aac.p.m4a and, if it is not the original, set itunes_track_id_override. Then put the right year in year_override"
-        }
-      ],
+      "yearSource": "override",
+      "flags": [],
       "itunesFor": "The Animals | The House of the Rising Sun",
       "itunes": {
         "track": {
@@ -1864,15 +1829,8 @@
       "artist": "Bill Haley & His Comets",
       "title": "Rock Around the Clock",
       "year": 1954,
-      "yearSource": "musicbrainz",
-      "flags": [
-        {
-          "code": "YEAR_MISMATCH",
-          "blocks": false,
-          "detail": "MusicBrainz says 1954 (Shake, Rattle and Roll (1954)), iTunes says 1948 (\"Rock Around the Clock\" on \"Bill Haley's Greatest Hits\")",
-          "fix": "listen to https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d2/fb/d7/d2fbd7f8-84d9-1261-b0dd-2af364c52b98/mzaf_228467968979699478.plus.aac.p.m4a and, if it is not the original, set itunes_track_id_override. Then put the right year in year_override"
-        }
-      ],
+      "yearSource": "override",
+      "flags": [],
       "itunesFor": "Bill Haley & His Comets | Rock Around the Clock",
       "itunes": {
         "track": {
@@ -1897,15 +1855,8 @@
       "artist": "Mariza",
       "title": "Ó Gente da Minha Terra",
       "year": 2001,
-      "yearSource": "musicbrainz",
-      "flags": [
-        {
-          "code": "YEAR_MISMATCH",
-          "blocks": false,
-          "detail": "MusicBrainz says 2001 (Fado em mim (2001)), iTunes says 2000 (\"Ó Gente da Minha Terra\" on \"Best of Mariza\")",
-          "fix": "listen to https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/2d/68/532d680b-40a2-6d69-1b08-88258b3eb4e6/mzaf_5475499338362845747.plus.aac.p.m4a and, if it is not the original, set itunes_track_id_override. Then put the right year in year_override"
-        }
-      ],
+      "yearSource": "override",
+      "flags": [],
       "itunesFor": "Mariza | Ó Gente da Minha Terra",
       "itunes": {
         "track": {
@@ -1948,15 +1899,8 @@
       "artist": "Gnarls Barkley",
       "title": "Crazy",
       "year": 2006,
-      "yearSource": "musicbrainz",
-      "flags": [
-        {
-          "code": "YEAR_MISMATCH",
-          "blocks": false,
-          "detail": "MusicBrainz says 2006 (St. Elsewhere (2006-04-24)), iTunes says 2005 (\"Crazy\" on \"Crazy - Single\")",
-          "fix": "listen to https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/02/e4/be02e45d-e81a-09e8-4615-9e0f7cfe5ca7/mzaf_12139023665337301104.plus.aac.p.m4a and, if it is not the original, set itunes_track_id_override. Then put the right year in year_override"
-        }
-      ],
+      "yearSource": "override",
+      "flags": [],
       "itunesFor": "Gnarls Barkley | Crazy",
       "itunes": {
         "track": {
@@ -2007,15 +1951,8 @@
       "artist": "Las Ketchup",
       "title": "Aserejé",
       "year": 2002,
-      "yearSource": "musicbrainz",
-      "flags": [
-        {
-          "code": "YEAR_MISMATCH",
-          "blocks": false,
-          "detail": "MusicBrainz says 2002 (The Ketchup Song (Aserejé) (2002-07-30)), iTunes says 2000 (\"Aserejé (Spanish Version)\" on \"Hijas del Tomate\")",
-          "fix": "listen to https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/10/79/381079dc-8059-355b-f8c8-f1a7a80a336c/mzaf_15537958280286857321.plus.aac.p.m4a and, if it is not the original, set itunes_track_id_override. Then put the right year in year_override"
-        }
-      ],
+      "yearSource": "override",
+      "flags": [],
       "itunesFor": "track 1387977051",
       "itunes": {
         "track": {
@@ -2325,15 +2262,8 @@
       "artist": "Bonnie Tyler",
       "title": "Total Eclipse of the Heart",
       "year": 1983,
-      "yearSource": "musicbrainz",
-      "flags": [
-        {
-          "code": "YEAR_MISMATCH",
-          "blocks": false,
-          "detail": "MusicBrainz says 1983 (Total Eclipse of the Heart (1983)), iTunes says 1982 (\"Total Eclipse of the Heart (Single Version)\" on \"The Very Best of Bonnie Tyler\")",
-          "fix": "listen to https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/32/a1/c1/32a1c15c-659e-b0d8-049c-0e7eef6e3f14/mzaf_13283383208727765642.plus.aac.p.m4a and, if it is not the original, set itunes_track_id_override. Then put the right year in year_override"
-        }
-      ],
+      "yearSource": "override",
+      "flags": [],
       "itunesFor": "Bonnie Tyler | Total Eclipse of the Heart",
       "itunes": {
         "track": {
@@ -2540,15 +2470,8 @@
       "artist": "Ariana Grande",
       "title": "Santa Tell Me",
       "year": 2014,
-      "yearSource": "musicbrainz",
-      "flags": [
-        {
-          "code": "YEAR_MISMATCH",
-          "blocks": false,
-          "detail": "MusicBrainz says 2014 (Santa Tell Me (2014-11-24)), iTunes says 2013 (\"Santa Tell Me\" on \"Santa Tell Me - Single\")",
-          "fix": "listen to https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/d2/1d/6bd21d64-998e-592a-2b7e-f1a42674ce80/mzaf_1649361025127586646.plus.aac.p.m4a and, if it is not the original, set itunes_track_id_override. Then put the right year in year_override"
-        }
-      ],
+      "yearSource": "override",
+      "flags": [],
       "itunesFor": "Ariana Grande | Santa Tell Me",
       "itunes": {
         "track": {
@@ -2677,15 +2600,8 @@
       "artist": "Otis Redding",
       "title": "(Sittin' On) The Dock of the Bay",
       "year": 1968,
-      "yearSource": "musicbrainz",
-      "flags": [
-        {
-          "code": "YEAR_MISMATCH",
-          "blocks": false,
-          "detail": "MusicBrainz says 1968 ((Sittin' on) The Dock of the Bay (1968-01-08)), iTunes says 1964 (\"(Sittin' On) The Dock of the Bay\" on \"The Very Best of Otis Redding\")",
-          "fix": "listen to https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/3b/79/5f3b7985-3c63-28d2-01fe-22c39b38befc/mzaf_4209889687118077384.plus.aac.p.m4a and, if it is not the original, set itunes_track_id_override. Then put the right year in year_override"
-        }
-      ],
+      "yearSource": "override",
+      "flags": [],
       "itunesFor": "Otis Redding | (Sittin' On) The Dock of the Bay",
       "itunes": {
         "track": {
@@ -3174,15 +3090,8 @@
       "artist": "Frank Sinatra",
       "title": "My Way",
       "year": 1969,
-      "yearSource": "musicbrainz",
-      "flags": [
-        {
-          "code": "YEAR_MISMATCH",
-          "blocks": false,
-          "detail": "MusicBrainz says 1969 (My Way (1969-03)), iTunes says 1964 (\"My Way\" on \"Nothing But the Best (Remastered)\")",
-          "fix": "listen to https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/d9/f6/cbd9f62d-6703-54f8-d95f-fdc1d7efe0b5/mzaf_9714336434027105951.plus.aac.p.m4a and, if it is not the original, set itunes_track_id_override. Then put the right year in year_override"
-        }
-      ],
+      "yearSource": "override",
+      "flags": [],
       "itunesFor": "Frank Sinatra | My Way",
       "itunes": {
         "track": {
@@ -4393,15 +4302,8 @@
       "artist": "Radiohead",
       "title": "Creep",
       "year": 1992,
-      "yearSource": "musicbrainz",
-      "flags": [
-        {
-          "code": "YEAR_MISMATCH",
-          "blocks": false,
-          "detail": "MusicBrainz says 1992 (Creep (1992-09-21)), iTunes says 2013 (\"Creep\" on \"Halloween\")",
-          "fix": "listen to https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/4d/71/3a4d71e1-5065-904d-5513-b49415710313/mzaf_5597953917760999756.plus.aac.p.m4a and, if it is not the original, set itunes_track_id_override. Then put the right year in year_override"
-        }
-      ],
+      "yearSource": "override",
+      "flags": [],
       "itunesFor": "Radiohead | Creep",
       "itunes": {
         "track": {
@@ -5053,15 +4955,8 @@
       "artist": "António Variações",
       "title": "Canção de Engate",
       "year": 1984,
-      "yearSource": "musicbrainz",
-      "flags": [
-        {
-          "code": "YEAR_MISMATCH",
-          "blocks": false,
-          "detail": "MusicBrainz says 1984 (Dar & Receber (1984)), iTunes says 1997 (\"Canção de Engate\" on \"O Melhor de António Variações\")",
-          "fix": "listen to https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/8d/02/6b8d02e1-921d-0d3f-f7fa-6608ee9db050/mzaf_810762155103915877.plus.aac.p.m4a and, if it is not the original, set itunes_track_id_override. Then put the right year in year_override"
-        }
-      ],
+      "yearSource": "override",
+      "flags": [],
       "itunesFor": "António Variações | Canção de Engate",
       "itunes": {
         "track": {
@@ -5138,15 +5033,8 @@
       "artist": "Johnny Cash",
       "title": "I Walk the Line",
       "year": 1956,
-      "yearSource": "musicbrainz",
-      "flags": [
-        {
-          "code": "YEAR_MISMATCH",
-          "blocks": false,
-          "detail": "MusicBrainz says 1956 (I Walk the Line / Get Rhythm (1956-05-19)), iTunes says 1955 (\"I Walk the Line\" on \"The Best of Johnny Cash\")",
-          "fix": "listen to https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/de/8c/15de8c00-51e7-75d9-a0cf-a343b7b62207/mzaf_16880841551457906583.plus.aac.p.m4a and, if it is not the original, set itunes_track_id_override. Then put the right year in year_override"
-        }
-      ],
+      "yearSource": "override",
+      "flags": [],
       "itunesFor": "Johnny Cash | I Walk the Line",
       "itunes": {
         "track": {
@@ -5322,15 +5210,8 @@
       "artist": "Meat Loaf",
       "title": "Paradise by the Dashboard Light",
       "year": 1977,
-      "yearSource": "musicbrainz",
-      "flags": [
-        {
-          "code": "YEAR_MISMATCH",
-          "blocks": false,
-          "detail": "MusicBrainz says 1977 (Bat Out of Hell (1977)), iTunes says 1966 (\"Paradise by the Dashboard Light (Radio Edit)\" on \"Best of Rock\")",
-          "fix": "listen to https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/cd/52/46cd52a3-687a-e591-182e-e14dbfef3fb5/mzaf_15789923936536272865.plus.aac.p.m4a and, if it is not the original, set itunes_track_id_override. Then put the right year in year_override"
-        }
-      ],
+      "yearSource": "override",
+      "flags": [],
       "itunesFor": "Meat Loaf | Paradise by the Dashboard Light",
       "itunes": {
         "track": {
@@ -5910,15 +5791,8 @@
       "artist": "Survivor",
       "title": "Eye of the Tiger",
       "year": 1982,
-      "yearSource": "musicbrainz",
-      "flags": [
-        {
-          "code": "YEAR_MISMATCH",
-          "blocks": false,
-          "detail": "MusicBrainz says 1982 (Rocky III: Original Motion Picture Score (1982)), iTunes says 1981 (\"Eye of the Tiger\" on \"The Rocky Story (The Original Soundtrack Songs from the Rocky Movies)\")",
-          "fix": "listen to https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/55/7a/85557adc-53fb-d9af-01b5-9af32cd69c24/mzaf_1813619253390653148.plus.aac.p.m4a and, if it is not the original, set itunes_track_id_override. Then put the right year in year_override"
-        }
-      ],
+      "yearSource": "override",
+      "flags": [],
       "itunesFor": "Survivor | Eye of the Tiger",
       "itunes": {
         "track": {
@@ -6093,15 +5967,8 @@
       "artist": "Creedence Clearwater Revival",
       "title": "Proud Mary",
       "year": 1969,
-      "yearSource": "musicbrainz",
-      "flags": [
-        {
-          "code": "YEAR_MISMATCH",
-          "blocks": false,
-          "detail": "MusicBrainz says 1969 (Proud Mary / Born on the Bayou (1969-01-09)), iTunes says 1968 (\"Proud Mary\" on \"Best of Creedence Clearwater Revival\")",
-          "fix": "listen to https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/14/8e/17148ef5-31a5-dc53-f99d-0f55f04a7b89/mzaf_713576375856524477.plus.aac.p.m4a and, if it is not the original, set itunes_track_id_override. Then put the right year in year_override"
-        }
-      ],
+      "yearSource": "override",
+      "flags": [],
       "itunesFor": "Creedence Clearwater Revival | Proud Mary",
       "itunes": {
         "track": {
@@ -6356,15 +6223,8 @@
       "artist": "Los del Río",
       "title": "Macarena",
       "year": 1993,
-      "yearSource": "musicbrainz",
-      "flags": [
-        {
-          "code": "YEAR_MISMATCH",
-          "blocks": false,
-          "detail": "MusicBrainz says 1993 (Macarena (1993)), iTunes says 1995 (\"Macarena\" on \"A Mi Me Gusta\")",
-          "fix": "listen to https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/af/f7/39aff7be-f804-6e59-c55b-24ea292170fd/mzaf_2722048686717616205.plus.aac.p.m4a and, if it is not the original, set itunes_track_id_override. Then put the right year in year_override"
-        }
-      ],
+      "yearSource": "override",
+      "flags": [],
       "itunesFor": "track 374518110",
       "itunes": {
         "track": {
@@ -6389,15 +6249,8 @@
       "artist": "Domenico Modugno",
       "title": "Nel blu, dipinto di blu",
       "year": 1958,
-      "yearSource": "musicbrainz",
-      "flags": [
-        {
-          "code": "YEAR_MISMATCH",
-          "blocks": false,
-          "detail": "MusicBrainz says 1958 (Nel blu dipinto di blu (Nell‐Blue Dee‐Peento De Blue) (Volaré) / Mariti in citta (1958-07-07)), iTunes says 1957 (\"Nel Blu Dipinto Di Blu\" on \"Volare\")",
-          "fix": "listen to https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0d/55/93/0d559361-796c-7942-cafb-4c710d09a3b0/mzaf_16052847539246138757.plus.aac.p.m4a and, if it is not the original, set itunes_track_id_override. Then put the right year in year_override"
-        }
-      ],
+      "yearSource": "override",
+      "flags": [],
       "itunesFor": "Domenico Modugno | Nel blu, dipinto di blu",
       "itunes": {
         "track": {

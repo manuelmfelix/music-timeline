@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { checkPrintShopPdf, readCodes, readPdf, readText } from '../src/check.ts';
 import { decadeColour, type Card } from '../src/design.ts';
-import { fanRecord } from '../src/fan-record.ts';
+import { fanRecord } from '../../app/src/fan-record.ts';
 import { homeLayout, homePdf, printShopPdf } from '../src/sheets.ts';
 
 /** Years 1950 to 2029, so every decade colour is used. */

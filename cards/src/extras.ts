@@ -1,6 +1,8 @@
 /** The other printed parts of the game: the tokens and the picture for the lid of the box. Sizes are in mm. */
 import { LOGO_PATH } from '../../app/src/logo.ts';
-import { DECADE_COLOURS, INK, MUTED, SLEEVE, VINYL } from './design.ts';
+import { FAN } from '../../app/src/fan-record.ts';
+import { DECADE_COLOURS, drawQrCode, INK, MUTED, PANEL, SLEEVE, VINYL } from './design.ts';
+import { drawFanRecord } from './fan-record.ts';
 import { A4, finish, line, newDocument, note, PT } from './sheets.ts';
 
 export const GAME_NAME = 'Mecoster';
@@ -92,15 +94,100 @@ export function boxPdf(): Promise<Uint8Array> {
   drawBoxFace(doc);
   doc.restore();
 
-  const [near, far] = [BOX_BLEED + 0.5, BOX_BLEED + 5.5];
-  for (const x of [left, left + BOX.width]) {
-    line(doc, x, top - far, x, top - near);
-    line(doc, x, top + BOX.height + near, x, top + BOX.height + far);
-  }
-  for (const y of [top, top + BOX.height]) {
-    line(doc, left - far, y, left - near, y);
-    line(doc, left + BOX.width + near, y, left + BOX.width + far, y);
-  }
+  cuttingMarks(doc, left, top, BOX);
   note(doc, `${GAME_NAME} box, ${BOX.width / 10} x ${BOX.height / 10} cm. Print at 100% and cut from mark to mark.`, top - 22, page.width);
   return finish(doc);
+}
+
+function cuttingMarks(doc: PDFKit.PDFDocument, left: number, top: number, { width, height }: { width: number; height: number }): void {
+  const [near, far] = [BOX_BLEED + 0.5, BOX_BLEED + 5.5];
+  for (const x of [left, left + width]) {
+    line(doc, x, top - far, x, top - near);
+    line(doc, x, top + height + near, x, top + height + far);
+  }
+  for (const y of [top, top + height]) {
+    line(doc, left - far, y, left - near, y);
+    line(doc, left + width + near, y, left + width + far, y);
+  }
+}
+
+// Inside the box
+
+/** Smaller than the lid, so it fits inside it. */
+export const INSERT = { width: 180, height: 80 };
+export const APP_URL = 'https://manuelmfelix.github.io/music-timeline/';
+
+export interface Inserts {
+  /** Who the game is for. It stays out of the repository, which is public. */
+  name?: string;
+  /** Where to download audio-pack.zip. Also never in the repository. */
+  packLink?: string;
+}
+
+/** One A4 page: the Start here card and, when there is a name, the dedication for the inside of the lid. */
+export function insertsPdf({ name, packLink }: Inserts): Promise<Uint8Array> {
+  const doc = newDocument(`${GAME_NAME} box inserts`);
+  doc.addPage({ size: [A4.width * PT, A4.height * PT], margin: 0 });
+  note(doc, `${GAME_NAME}, inside of the box, ${INSERT.width / 10} x ${INSERT.height / 10} cm each. Print at 100% and cut from mark to mark.`, 14);
+  const left = (A4.width - INSERT.width) / 2;
+  const parts = [(): void => drawStartCard(doc, packLink), ...(name ? [(): void => drawDedication(doc, name)] : [])];
+  parts.forEach((draw, i) => {
+    const top = 40 + i * (INSERT.height + 35);
+    doc.save().scale(PT).translate(left, top);
+    doc.rect(-BOX_BLEED, -BOX_BLEED, INSERT.width + 2 * BOX_BLEED, INSERT.height + 2 * BOX_BLEED).clip();
+    doc.rect(-BOX_BLEED, -BOX_BLEED, INSERT.width + 2 * BOX_BLEED, INSERT.height + 2 * BOX_BLEED).fill(SLEEVE);
+    draw();
+    doc.restore();
+    cuttingMarks(doc, left, top, INSERT);
+  });
+  return finish(doc);
+}
+
+/** The box face in black and pink. There is room next to "With love" to sign by hand. */
+function drawDedication(doc: PDFKit.PDFDocument, name: string): void {
+  const record = { x: 148, y: 31, radius: 25 };
+  const [stripe, gap] = [2.7, 0.45];
+  [FAN.vinyl, FAN.hotPink, FAN.pink, FAN.palePink].forEach((colour, i) => {
+    const r = record.radius + 3.2 + stripe / 2 + i * (stripe + gap);
+    doc.path(`M-10 ${record.y + r}H${record.x}A${r} ${r} 0 0 0 ${record.x + r} ${record.y}V-10`).lineWidth(stripe).stroke(colour);
+  });
+  doc.save().translate(record.x, record.y).scale(record.radius / 105);
+  drawFanRecord(doc, 0, 0, { words: name.toUpperCase(), centre: 'heart' });
+  doc.restore();
+
+  const title = `For ${name}`;
+  const size = Math.min(21, (21 * 105) / doc.font('year').fontSize(21).widthOfString(title));
+  write(doc, 'year', title, 11, 26, size, INK);
+  write(doc, 'bold', 'Every song takes us back to a year.', 12, 36, 4.2, MUTED);
+  write(doc, 'bold', "Here's to all the ones still to come.", 12, 42, 4.2, MUTED);
+  write(doc, 'bold', 'With love,', 12, 53, 4.2, MUTED);
+}
+
+function drawStartCard(doc: PDFKit.PDFDocument, packLink?: string): void {
+  write(doc, 'year', 'Start here', 10, 16, 12, INK);
+  const steps = [
+    "Scan the app code with your phone's camera and open the link.",
+    'Add it to your Home Screen. iPhone, in Safari: Share, then Add to Home Screen. Android, in Chrome: menu, then Install app.',
+    'Open Mecoster from its new icon.',
+    packLink ? 'Scan the songs code and save the zip file. Do not unzip it.' : 'Ask us for the songs file (audio-pack.zip). Do not unzip it.',
+    'Tap Import audio pack, choose that file, then tap Start.',
+  ];
+  const textWidth = packLink ? 74 : 110;
+  let y = 21;
+  steps.forEach((step, i) => {
+    write(doc, 'bold', String(i + 1), 10, y + 2.9, 4.2, FAN.hotPink);
+    doc.font('bold').fontSize(3.2).fillColor(INK).text(step, 16, y, { width: textWidth, lineGap: 0.2 });
+    y = doc.y + 1.3;
+  });
+  doc.font('bold').fontSize(2.8).fillColor(MUTED);
+  doc.text('You only do this once, with internet. After that, one phone is enough for everyone. For the rules, tap How to play.', 10, 72, { width: INSERT.width - 20 });
+
+  const codes: [string, string][] = [['THE APP', APP_URL], ...(packLink ? [['THE SONGS', packLink] as [string, string]] : [])];
+  codes.forEach(([label, value], i) => {
+    const side = 36;
+    const x = INSERT.width - 10 - (codes.length - i) * side - (codes.length - 1 - i) * 4;
+    doc.roundedRect(x, 18, side, side, 2).lineWidth(0.3).fillAndStroke(PANEL, INK);
+    drawQrCode(doc, value, x + 4, 22, side - 8);
+    write(doc, 'bold', label, x + 0.5, 60, 3, MUTED, 0.2);
+  });
 }

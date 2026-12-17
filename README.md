@@ -16,7 +16,9 @@ npm run extras
 - `dist/tokens.pdf`: 35 tokens of 3 cm on one A4 page. Page 2 is only for double-sided printing.
 - `dist/box-face.pdf`: the 20 x 9 cm picture for the box, on landscape A4 with cutting marks. `box-face.png` is the same picture without the paper around it.
 
-Print both at **100%**.
+- `dist/box-inserts.pdf`: the "Start here" card for inside the box. Add `-- --for NAME` for a dedication card, and `-- --pack-link https://…` for a code that downloads the audio pack.
+
+Print them at **100%**. The name and the link are only written to `dist/`, so they stay out of this public repository.
 
 ## Printing the cards
 
@@ -48,3 +50,11 @@ To print only some cards, give their numbers: `npm run cards -- 007 014`. To cha
 ### At a print shop
 
 Send `cards-print-shop.pdf` and say: 60 x 60 mm square cards, printed on both sides, 3 mm bleed included, every card different, pages in the order front, back, front, back. Colours are RGB.
+
+## Adding songs later
+
+1. Add the new songs to `data/candidates.csv`: `artist` and `title`, and the other columns if you know them.
+2. `npm run pipeline -- approve` gives them their permanent numbers, in random order. The existing cards do not change.
+3. Run `npm run pipeline -- resolve`, `years` and `report`, fix what the report lists, then run `audio` and `pack`.
+4. Print only the new cards, for example `npm run cards -- 243 244 245`.
+5. Push to `main` to publish the new song list. On each phone, update the app and import the new `dist/audio-pack.zip`. It replaces the old pack.

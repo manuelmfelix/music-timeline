@@ -4,23 +4,23 @@ id,artist,title,year_override,itunes_track_id_override,clip_start,notes
 003,Elvis Presley,Jailhouse Rock,,,,Pre-1960 song
 004,Michael Jackson,Billie Jean,,,,Album and single came out in different years
 005,The Weeknd,Blinding Lights,,,,Single and album came out in different years
-006,Amália Rodrigues,Uma Casa Portuguesa,1953,,,"Portuguese; old release with uncertain date data"
+006,Amália Rodrigues,Uma Casa Portuguesa,1953,,,Portuguese; old release with uncertain date data
 007,Queen,Bohemian Rhapsody,,,,Many remasters
-008,Xutos & Pontapés,A Minha Casinha,,,,"Portuguese; a cover"
+008,Xutos & Pontapés,A Minha Casinha,,,,Portuguese; a cover
 009,Nirvana,Smells Like Teen Spirit,,,,On the card style sample
 010,Gloria Gaynor,I Will Survive,1978,,,Many re-recordings on compilations
 011,Taylor Swift,Love Story,,,,Re-recorded later as Taylor's Version
 012,Harry Styles,As It Was,,,,2020s
-013,Da Weasel,Dialectos da Ternura,,,,"Portuguese; 2000s"
-014,José Afonso,"Grândola, Vila Morena",,,,"Portuguese; artist also listed as Zeca Afonso"
-015,The Beatles,Hey Jude,,,,"Single that was not on an original album; many remasters"
-016,Beyoncé,Crazy in Love,,,,"Accent in the name; featured artist"
-017,Rui Veloso,Chico Fininho,,,,"Portuguese; on the card style sample"
-018,Chuck Berry,Johnny B. Goode,1958,,,"Pre-1960; he re-recorded it later"
-019,Daft Punk,Get Lucky,,,,"Featured artists; radio edit and album version"
-020,Bob Marley & The Wailers,"No Woman, No Cry",,,,"The live version was the hit; studio version came first"
-021,Paulo de Carvalho,E Depois do Adeus,,6836017688,,"Original; the automatic pick was a 2017 duet"
-022,Radiohead,Creep,,,,
+013,Da Weasel,Dialectos da Ternura,,,,Portuguese; 2000s
+014,José Afonso,"Grândola, Vila Morena",,,,Portuguese; artist also listed as Zeca Afonso
+015,The Beatles,Hey Jude,,,,Single that was not on an original album; many remasters
+016,Beyoncé,Crazy in Love,,,,Accent in the name; featured artist
+017,Rui Veloso,Chico Fininho,,,,Portuguese; on the card style sample
+018,Chuck Berry,Johnny B. Goode,1958,,,Pre-1960; he re-recorded it later
+019,Daft Punk,Get Lucky,,,,Featured artists; radio edit and album version
+020,Bob Marley & The Wailers,"No Woman, No Cry",,,,The live version was the hit; studio version came first
+021,Paulo de Carvalho,E Depois do Adeus,,6836017688,,Original; the automatic pick was a 2017 duet
+022,Radiohead,Creep,1992,,,Year confirmed on 2026-12-17: MusicBrainz and a second source agree
 023,Sara Tavares,Eu Sei,1999,,,Album Mi Ma Bô (1999)
 024,Táxi,Chiclete,,,,
 025,The Killers,Mr. Brightside,,,,
@@ -33,29 +33,29 @@ id,artist,title,year_override,itunes_track_id_override,clip_start,notes
 032,Madonna,Like a Virgin,,,,
 033,Linkin Park,In the End,,,,
 034,Ana Paulino,Ciclo Sem Fim (O Rei Leão),1994,714528822,,"Year set by hand: confirmed by the user; 1994 film, the store album is the 2003 special edition"
-035,Emanuel,Pimba Pimba,1995,,,"1995 single (Wikipedia); MusicBrainz only has a 2003 best-of"
+035,Emanuel,Pimba Pimba,1995,,,1995 single (Wikipedia); MusicBrainz only has a 2003 best-of
 036,Simone de Oliveira,Desfolhada Portuguesa,,,,
 037,UHF,Cavalos de Corrida,,,,
 038,Corona,The Rhythm of the Night,,,,
-039,Pitbull,Feel This Moment (feat. Christina Aguilera),2012,,,"Album Global Warming (Nov 2012); single in 2013"
-040,Saul,O Bacalhau Quer Alho,1994,,,"Year set by hand: confirmed by the user; a newspaper says he was a hit with it in 1994"
+039,Pitbull,Feel This Moment (feat. Christina Aguilera),2012,,,Album Global Warming (Nov 2012); single in 2013
+040,Saul,O Bacalhau Quer Alho,1994,,,Year set by hand: confirmed by the user; a newspaper says he was a hit with it in 1994
 041,Whitney Houston,I Wanna Dance with Somebody (Who Loves Me),,,,
 042,Kate Bush,Running Up That Hill (A Deal with God),,,,
 043,Amy Winehouse,Rehab,,,,
 044,Quim Barreiros,Bacalhau à Portuguesa,,,,
 045,Sérgio Godinho,O Primeiro Dia,,,,
 046,Luis Fonsi,Despacito (feat. Daddy Yankee),2017,,,Year set by hand: 2017 single on MusicBrainz
-047,António Variações,Canção de Engate,,,,
+047,António Variações,Canção de Engate,1984,,,Year confirmed on 2026-12-17: MusicBrainz and a second source agree
 048,Wham!,Wake Me Up Before You Go-Go,,,,
 049,Gorillaz,Feel Good Inc.,,,,
-050,Johnny Cash,I Walk the Line,,,,
+050,Johnny Cash,I Walk the Line,1956,,,Year confirmed on 2026-12-17: MusicBrainz and a second source agree
 051,The Monkees,I'm a Believer,,,,
 052,Harry Belafonte,Day-O (The Banana Boat Song),1956,,,Year set by hand: album Calypso (1956)
 053,Bee Gees,Stayin' Alive,,,,
 054,Totó,"Abre a Porta, Tânia",2006,,42,Clip from user. Year set by hand: given by the user
 055,Amor Electro,No Teu Poema,,,,
 056,Ornatos Violeta,Ouvi Dizer,,,,
-057,Meat Loaf,Paradise by the Dashboard Light,,,,
+057,Meat Loaf,Paradise by the Dashboard Light,1977,,,Year confirmed on 2026-12-17: MusicBrainz and a second source agree
 058,Heróis do Mar,Paixão,,,,
 059,The Rolling Stones,(I Can't Get No) Satisfaction,,,,
 060,George Michael,Careless Whisper,,,,
@@ -77,14 +77,14 @@ id,artist,title,year_override,itunes_track_id_override,clip_start,notes
 076,BLACKPINK,How You Like That,,,,
 077,Eiffel 65,Blue (Da Ba Dee),,,,
 078,R.E.M.,Losing My Religion,,,,
-079,Survivor,Eye of the Tiger,,,,
-080,Ala dos Namorados,Loucos de Lisboa,,696220800,,"1994 original; the automatic pick was the 2013 version"
+079,Survivor,Eye of the Tiger,1982,,,Year confirmed on 2026-12-17: MusicBrainz and a second source agree
+080,Ala dos Namorados,Loucos de Lisboa,,696220800,,1994 original; the automatic pick was the 2013 version
 081,Irmãos Catita,"Conan, o Homem-Rã",,,21.5,Clip from user
 082,BLACKPINK,Pink Venom,,,,
 083,Tina Turner,The Best,,,,
 084,Elton John & Dua Lipa,Cold Heart (PNAU Remix),2021,,,
 085,Jerry Lee Lewis,Great Balls of Fire,1957,,,Year set by hand: 1957 single on MusicBrainz
-086,Creedence Clearwater Revival,Proud Mary,,,,
+086,Creedence Clearwater Revival,Proud Mary,1969,,,Year confirmed on 2026-12-17: MusicBrainz and a second source agree
 087,Jemaine Clement,Shiny (Piata Mai Nei),2017,,22,"Clip from user. Maori version, soundtrack November 2017"
 088,Manu Chao,Me Gustas Tú,,,,
 089,Pentatonix,Daft Punk,,,,
@@ -94,20 +94,20 @@ id,artist,title,year_override,itunes_track_id_override,clip_start,notes
 093,Gemini,Dai Li Dou,,,,
 094,Alphaville,Forever Young,,,,
 095,Ivete Sangalo,Festa,2001,1438040722,,Album Festa (2001)
-096,Los del Río,Macarena,,374518110,,"Original version, not the Bayside Boys remix"
-097,Domenico Modugno,"Nel blu, dipinto di blu",,,,
+096,Los del Río,Macarena,1993,374518110,,"Original version, not the Bayside Boys remix. Year confirmed on 2026-12-17: MusicBrainz and a second source agree"
+097,Domenico Modugno,"Nel blu, dipinto di blu",1958,,,Year confirmed on 2026-12-17: MusicBrainz and a second source agree
 098,Backstreet Boys,I Want It That Way,,,,
 099,The Jackson 5,ABC,,,,
 100,Rosinha,Eu Chupo,,,,
 101,Rosinha,Eu Levo no Pacote,,,,
-102,O-Zone,Dragostea Din Tei,2003,1573309498,,"First out in Romania in mid-2003; the automatic pick was a remix"
+102,O-Zone,Dragostea Din Tei,2003,1573309498,,First out in Romania in mid-2003; the automatic pick was a remix
 103,Alejandro Sanz,Corazón Partío,,,,
-104,Deep Purple,Smoke on the Water,,,,
+104,Deep Purple,Smoke on the Water,1972,,,Year confirmed on 2026-12-17: MusicBrainz and a second source agree
 105,The Rolling Stones,"Paint It, Black",,,,
 106,Ritchie Valens,La Bamba,,,,
 107,Ultraleve,A Chata,,,,
 108,Juanes,La Camisa Negra,,,,
-109,Dragon Ball Z,Genérico (versão portuguesa),1996,,9.5,"Clip from user. Year set by hand: given by the user; Infopédia also says it reached Portuguese TV in 1996"
+109,Dragon Ball Z,Genérico (versão portuguesa),1996,,9.5,Clip from user. Year set by hand: given by the user; Infopédia also says it reached Portuguese TV in 1996
 110,Nena,99 Luftballons,,,,
 111,Patrick Hernandez,Born to Be Alive,,,,
 112,Loreen,Euphoria,,,,
@@ -123,18 +123,18 @@ id,artist,title,year_override,itunes_track_id_override,clip_start,notes
 122,Little Mix,Black Magic,,,,
 123,Pedro Abrunhosa & Os Bandemónio,Tudo o Que Eu Te Dou,,,,
 124,Koji Kondo,Super Mario Bros. Theme,1985,1454283639,,"CLIP TO CHECK: from a third-party album, may not be the game recording"
-125,Europe,The Final Countdown,,,,
+125,Europe,The Final Countdown,1986,,,Year confirmed on 2026-12-17: MusicBrainz and a second source agree
 126,MC G15,Deu Onda,,,26.5,Clip from user
-127,Eurythmics,Sweet Dreams (Are Made of This),,,,
+127,Eurythmics,Sweet Dreams (Are Made of This),1983,,,Year confirmed on 2026-12-17: MusicBrainz and a second source agree
 128,Carlos Paião,Playback,1981,,,Year set by hand: Festival da Canção 1981
-129,Iran Costa,O Bicho,1995,,,"Year set by hand: confirmed by the user; iTunes says 1997"
+129,Iran Costa,O Bicho,1995,,,Year set by hand: confirmed by the user; iTunes says 1997
 130,Eagles,Hotel California,,,,
 131,Coolio,Gangsta's Paradise (feat. L.V.),1995,,,Year set by hand: 1995 single on MusicBrainz
 132,Phil Collins,In the Air Tonight,,,,
 133,Quarteto 1111,A Lenda de El-Rei D. Sebastião,1967,,,Year set by hand: 1967 EP on MusicBrainz
 134,Céline Dion,My Heart Will Go On,1997,,,"Year set by hand: album and soundtrack, November 1997"
 135,KISS,I Was Made for Lovin' You,,,,
-136,Los Hermanos,Anna Júlia,,321827507,,"Studio track; the automatic pick was on a live album"
+136,Los Hermanos,Anna Júlia,,321827507,,Studio track; the automatic pick was on a live album
 137,Rihanna,Umbrella (feat. JAY-Z),2007,,,Year set by hand: 2007 single on MusicBrainz
 138,Toy,És Tão Sensual,,,,
 139,Donna Summer,I Feel Love,,,,
@@ -149,11 +149,11 @@ id,artist,title,year_override,itunes_track_id_override,clip_start,notes
 148,Guns N' Roses,Sweet Child O' Mine,,,,
 149,Céline Dion,Hymne à l'amour,2024,1771705504,,"Live at the Paris Olympics, the only release"
 150,Red Hot Chili Peppers,Under the Bridge,,,,
-151,Madredeus,O Pastor,,,,
+151,Madredeus,O Pastor,1990,,,Year confirmed on 2026-12-17: MusicBrainz and a second source agree
 152,U2,With or Without You,,,,
 153,Dean Martin,That's Amore,,,,
 154,Deolinda,Fado Toninho,,,,
-155,Ben E. King,Stand by Me,1961,,,"Year set by hand: single April 1961; MusicBrainz only has the 1962 album"
+155,Ben E. King,Stand by Me,1961,,,Year set by hand: single April 1961; MusicBrainz only has the 1962 album
 156,Bo Burnham,Welcome to the Internet,,1571419368,,
 157,Dulce Pontes,Canção do Mar,,,,
 158,Alanis Morissette,Ironic,,,,
@@ -162,19 +162,19 @@ id,artist,title,year_override,itunes_track_id_override,clip_start,notes
 161,Led Zeppelin,Stairway to Heaven,,,,
 162,"The Weeknd, JENNIE & Lily-Rose Depp",One of the Girls,2023,,,Single released 2023-12-08
 163,The Beach Boys,Good Vibrations,,,,
-164,The Animals,The House of the Rising Sun,,,,
+164,The Animals,The House of the Rising Sun,1964,,,Year confirmed on 2026-12-17: MusicBrainz and a second source agree
 165,Mark Ronson,Uptown Funk (feat. Bruno Mars),2014,,,Year set by hand: 2014 single
 166,Eduardo Nascimento,O Vento Mudou,1967,,,Year set by hand: Eurovision 1967
 167,Nancy Sinatra,These Boots Are Made for Walkin',,,,
 168,Toranja,Carta,,,,
 169,John Lennon,Imagine,,,,
-170,Bill Haley & His Comets,Rock Around the Clock,,,,
-171,Mariza,Ó Gente da Minha Terra,,,,
+170,Bill Haley & His Comets,Rock Around the Clock,1954,,,Year confirmed on 2026-12-17: MusicBrainz and a second source agree
+171,Mariza,Ó Gente da Minha Terra,2001,,,Year confirmed on 2026-12-17: MusicBrainz and a second source agree
 172,Comme Restus,Morte aos Ciquelistas,,,58.5,Clip from user
-173,Gnarls Barkley,Crazy,,,,
+173,Gnarls Barkley,Crazy,2006,,,Year confirmed on 2026-12-17: MusicBrainz and a second source agree
 174,JENNIE,like JENNIE,,,,
-175,Las Ketchup,Aserejé,,1387977051,,"Spanish version; the automatic pick was a 2018 mix"
-176,Lady Gaga,Poker Face,,1440818665,,"Album version; the automatic pick was a remix"
+175,Las Ketchup,Aserejé,2002,1387977051,,Spanish version; the automatic pick was a 2018 mix. Year confirmed on 2026-12-17: MusicBrainz and a second source agree
+176,Lady Gaga,Poker Face,,1440818665,,Album version; the automatic pick was a remix
 177,Blondie,Heart of Glass,,,,
 178,The Cranberries,Zombie,,,,
 179,Anitta,Vai Malandra,,,,
@@ -185,7 +185,7 @@ id,artist,title,year_override,itunes_track_id_override,clip_start,notes
 184,Little Richard,Tutti Frutti,,,,
 185,The Clash,London Calling,,,,
 186,Trovante,125 Azul,,,,
-187,Bonnie Tyler,Total Eclipse of the Heart,,,,
+187,Bonnie Tyler,Total Eclipse of the Heart,1983,,,Year confirmed on 2026-12-17: MusicBrainz and a second source agree
 188,The Kinks,You Really Got Me,,,,
 189,Sétima Legião,Sete Mares,,,,
 190,BLACKPINK,Kill This Love,,,,
@@ -193,12 +193,12 @@ id,artist,title,year_override,itunes_track_id_override,clip_start,notes
 192,António Zambujo,Pica do 7,,,,
 193,Billie Eilish,bad guy,,,,
 194,Louis Armstrong,What a Wonderful World,,,,
-195,Ariana Grande,Santa Tell Me,,,,
+195,Ariana Grande,Santa Tell Me,2014,,,Year confirmed on 2026-12-17: MusicBrainz and a second source agree
 196,Humanos,Muda de Vida,,,,
 197,Sabrina Carpenter,Espresso,,,,
 198,Bob Marley & The Wailers,Is This Love,,,,
 199,Carl Douglas,Kung Fu Fighting,,,,
-200,Otis Redding,(Sittin' On) The Dock of the Bay,,,,
+200,Otis Redding,(Sittin' On) The Dock of the Bay,1968,,,Year confirmed on 2026-12-17: MusicBrainz and a second source agree
 201,Édith Piaf,"Non, je ne regrette rien",,,,
 202,Britney Spears,...Baby One More Time,,,,
 203,Marvin Gaye,I Heard It Through the Grapevine,,,,
@@ -216,7 +216,7 @@ id,artist,title,year_override,itunes_track_id_override,clip_start,notes
 215,MARO,"saudade, saudade",2022,,,Year set by hand: Festival da Canção 2022
 216,Os Lunáticos,Estou na Lua,,998509671,,
 217,Cyndi Lauper,Girls Just Want to Have Fun,,,,
-218,Frank Sinatra,My Way,,,,
+218,Frank Sinatra,My Way,1969,,,Year confirmed on 2026-12-17: MusicBrainz and a second source agree
 219,Netta,Toy,,,,
 220,The White Stripes,Seven Nation Army,,,,
 221,Aqua,Barbie Girl,,,,

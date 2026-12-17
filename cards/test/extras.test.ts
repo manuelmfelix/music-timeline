@@ -1,6 +1,6 @@
 import { expect, it } from 'vitest';
-import { readPdf, readText } from '../src/check.ts';
-import { BOX, boxPdf, TOKEN_GRID, TOKEN_SIZE, tokensPdf } from '../src/extras.ts';
+import { readCodes, readPdf, readText } from '../src/check.ts';
+import { APP_URL, BOX, boxPdf, insertsPdf, TOKEN_GRID, TOKEN_SIZE, tokensPdf } from '../src/extras.ts';
 
 const mm = (points: number) => (points / 72) * 25.4;
 
@@ -17,4 +17,17 @@ it('makes a 20 x 9 cm box face with the name of the game', async () => {
   expect(BOX).toEqual({ width: 200, height: 90 });
   expect(mm(page!.view[2]!)).toBeCloseTo(297);
   expect(await readText(page!)).toContain('Mecoster');
+});
+
+it('puts a working app code on the Start here card', async () => {
+  const [page] = await readPdf(await insertsPdf({}));
+  expect((await readCodes(page!, 300)).map((c) => c.text)).toEqual([APP_URL]);
+  expect(await readText(page!)).not.toContain('Withlove');
+});
+
+it('adds the dedication and the download code when asked to', async () => {
+  const packLink = 'https://example.com/a-long-download-link/audio-pack.zip?with=some&more=text';
+  const [page] = await readPdf(await insertsPdf({ name: 'Alex', packLink }));
+  expect((await readCodes(page!, 300)).map((c) => c.text).sort()).toEqual([packLink, APP_URL].sort());
+  expect(await readText(page!)).toContain('ForAlex');
 });
