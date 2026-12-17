@@ -123,7 +123,7 @@ button.link { min-height: 44px; border: 0; color: var(--muted); font-size: 14px;
 }
 .small-control.holding { background-size: 100% 100%; transition: background-size var(--hold) linear; opacity: 1; }
 
-#reveal-record { width: 210px; margin-bottom: 8px; animation: spin 8s linear infinite; }
+#reveal-record { width: min(210px, 28dvh); margin-bottom: 8px; animation: spin 8s linear infinite; }
 #reveal-year { font: 400 96px/1 'Abril Fatface', Georgia, serif; }
 #reveal-artist { font-size: 15px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
 #reveal-title { font-size: 26px; line-height: 1.25; font-weight: 700; margin-bottom: 24px; }

@@ -2,6 +2,7 @@ import { createRequire } from 'node:module';
 import QRCode from 'qrcode';
 import { CARD_PREFIX } from '../../app/src/pack.ts';
 import { fanRecord } from '../../app/src/fan-record.ts';
+import { decadeColour, GROOVE, SHINE, VINYL } from '../../app/src/record.ts';
 import { drawFanRecord } from './fan-record.ts';
 
 /** Both sides are drawn on a 300 x 300 grid, the size of the approved samples, and scaled to the real card. */
@@ -12,29 +13,9 @@ const SLEEVE_LINE = '#E2D7C2';
 export const PANEL = '#FBF7EE';
 export const INK = '#231F20';
 export const MUTED = '#5A5148';
-export const VINYL = '#17151A';
-const GROOVE = '#34303A';
-
-export const DECADE_COLOURS: Record<number, string> = {
-  1950: '#8E1B1B',
-  1960: '#8F6A00',
-  1970: '#C8581A',
-  1980: '#C2255C',
-  1990: '#12786B',
-  2000: '#1B62B0',
-  2010: '#5B3FD6',
-  2020: '#3E4A57',
-};
-const BEFORE_1950 = '#5F3A22';
 
 /** Height of the printed card number: 1.2 mm on a 60 mm card. */
 const ID_SIZE = 6;
-
-export function decadeColour(year: number): string {
-  const colour = year < 1950 ? BEFORE_1950 : DECADE_COLOURS[Math.floor(year / 10) * 10];
-  if (!colour) throw new Error(`There is no card colour for ${year} yet. Add its decade in cards/src/design.ts.`);
-  return colour;
-}
 
 const fontFile = createRequire(import.meta.url).resolve;
 const FONTS = {
@@ -112,7 +93,7 @@ function record(doc: PDFKit.PDFDocument, x: number, y: number, label: string): v
   doc.circle(x, y, 105).fill(VINYL);
   for (let r = 56; r <= 96; r += 8) doc.circle(x, y, r).lineWidth(1).stroke(GROOVE);
   doc.save().translate(x - 205, y - 92).lineCap('round').lineWidth(3).strokeOpacity(0.16);
-  doc.path('M130 40 A82 82 0 0 1 182 12').stroke('#fff').restore();
+  doc.path(SHINE).stroke('#fff').restore();
   doc.circle(x, y, 38).fill(label);
   doc.save().strokeOpacity(0.35).circle(x, y, 30).lineWidth(1).stroke('#fff').restore();
   doc.circle(x, y, 4).fill(SLEEVE);

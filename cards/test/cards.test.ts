@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { checkPrintShopPdf, readCodes, readPdf, readText } from '../src/check.ts';
-import { decadeColour, type Card } from '../src/design.ts';
+import { decadeColour } from '../../app/src/record.ts';
+import type { Card } from '../src/design.ts';
 import { fanRecord } from '../../app/src/fan-record.ts';
 import { homeLayout, homePdf, printShopPdf } from '../src/sheets.ts';
 

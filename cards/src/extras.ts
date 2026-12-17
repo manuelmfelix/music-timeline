@@ -1,7 +1,8 @@
 /** The other printed parts of the game: the tokens and the picture for the lid of the box. Sizes are in mm. */
 import { LOGO_PATH } from '../../app/src/logo.ts';
 import { FAN } from '../../app/src/fan-record.ts';
-import { DECADE_COLOURS, drawQrCode, INK, MUTED, PANEL, SLEEVE, VINYL } from './design.ts';
+import { DECADE_COLOURS, VINYL } from '../../app/src/record.ts';
+import { drawQrCode, INK, MUTED, PANEL, SLEEVE } from './design.ts';
 import { drawFanRecord } from './fan-record.ts';
 import { A4, finish, line, newDocument, note, PT } from './sheets.ts';
 
