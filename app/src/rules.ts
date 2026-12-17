@@ -1,4 +1,5 @@
 import { CHALLENGE_COST, FREE_CARD_COST, NAMING_REWARD, SKIP_COST, START_TOKENS, TOKEN_CAP, WIN_CARDS } from './constants.ts';
+import { MODES } from './modes.ts';
 
 export interface RulesSection {
   heading: string;
@@ -14,6 +15,10 @@ export const RULES: RulesSection[] = [
   {
     heading: 'Goal',
     items: [`Build a timeline of songs, from oldest to newest. The first player with ${WIN_CARDS} cards in their timeline wins.`],
+  },
+  {
+    heading: 'Three ways to play',
+    items: Object.values(MODES).map(({ name, text }) => `${name}: ${text.charAt(0).toLowerCase()}${text.slice(1)}`),
   },
   {
     heading: 'Set up',
@@ -56,6 +61,14 @@ export const RULES: RulesSection[] = [
       `Earn ${tokens(NAMING_REWARD)}: on your turn, name the artist and the title before the card is turned over. It counts even if the card is in the wrong place. The table decides what is close enough. You can have ${TOKEN_CAP} at most.`,
       `Skip a song: pay ${tokens(SKIP_COST)} and scan a new card.`,
       `Get a free card: instead of scanning, pay ${tokens(FREE_CARD_COST)}, take the top card, turn it over and put it in the right place.`,
+    ],
+  },
+  {
+    heading: 'In the digital game',
+    items: [
+      'The rules are the same. The app deals the songs, and you tap the place in your timeline.',
+      'A challenger taps another place. The app then shows the answer and moves the cards and the tokens.',
+      'Pass the phone on after each turn.',
     ],
   },
   {

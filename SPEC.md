@@ -22,7 +22,7 @@ The game is called **Mecoster** (decided by the user on 2026-12-17). Card IDs ke
 
 ## 2. Game rules
 
-The cards and tokens are physical. The app can also keep score (section 5.3), but the game never depends on it.
+The main game is played with physical cards and tokens. The app can also track a player's score, or run the whole game without them (section 5.3). The rules are the same in every mode.
 
 1. Each player starts with 1 random card face-up in their timeline and 2 tokens.
 2. On your turn, scan the next card. The app plays the clip. Replay as often as needed.
@@ -95,7 +95,7 @@ Columns: `id, artist, title, year_override, itunes_track_id_override, clip_start
 4. **Reveal**: a backup for damaged cards and disputes, not part of a normal turn and not in the instructions. Built last in M2. Reached only by a long-press (about 1.5s) on a small control. Shows year, artist and title from `songs.json`, with the record from the card: label and year in the colour of the decade, or the special pink record for BLACKPINK and JENNIE (colours for every song added on 2026-12-17, because the cards were printed in black and white). These colours never appear on the Playing screen, where they would give the song away. A "Back" button returns to Playing, and "Scan next card" goes straight to Scan.
 5. **How to play**: the instructions (section 7). Back returns to the screen it was opened from.
 
-Keeping score adds three more screens: **Modes**, **Players** and **Board** (section 5.3).
+The game modes add four more screens: **Modes**, **Players**, **Board** and **Place** (section 5.3).
 
 ### 5.2 Technical requirements
 
@@ -106,31 +106,35 @@ Keeping score adds three more screens: **Modes**, **Players** and **Board** (sec
 - Screen should stay awake while playing if the Wake Lock API is available. Request it again when the app returns to the foreground.
 - No analytics, no network calls other than loading the app itself.
 
-### 5.3 Keeping score
+### 5.3 Game modes
 
-Asked for by the user on 2026-12-17. In development on the branch `score-tracking`; not in the published app until the user has tested it.
+Asked for by the user on 2026-12-17. In development on the branch `score-tracking`; not in the published app until the user has tested it. Start asks for the mode. In the order of the menu, each with its own colour:
 
-Start asks how to play:
+1. **Main game mode** (pink `#C2255C`): physical cards and tokens. Screens 1 to 5 as described above, with no score. Reveal stays hidden.
+2. **Tracking game mode** (blue `#1B62B0`): physical cards, and everyone uses their own phone, which keeps only its owner's timeline and tokens. Phones are not connected. A phone without the audio pack can still do this ("Only keep my score"), because adding a card needs only `songs.json`.
+3. **Digital game mode** (green `#12786B`): no physical cards or tokens and no scanning. 2 to 10 named players pass one phone around.
 
-- **Just play the songs**: screens 1 to 5 as described above, with no score. Reveal stays hidden.
-- **One phone for everyone**: 2 to 10 named players in turn order. The phone keeps every timeline and all tokens, and says whose turn it is.
-- **Everyone on their own phone**: each phone keeps only its owner's timeline and tokens. Phones are not connected. A phone without the audio pack can still do this ("Only keep my score"), because adding a card needs only `songs.json`.
+The colour of the mode is used in the menu and on Players, Board and Scan. It is never used on Playing, Place or Reveal, where it could be taken for the colour of a decade.
 
-Rules of the screens:
+Tracking:
 
-- The game starts by scanning each player's starting card. Scanning a card to add it (starting card, bought or won) never plays it.
-- In a scored game, "Hold to reveal" is a normal step, after the real card is turned over. It still needs the long press, so it cannot give the song away by accident. Reveal then asks for the result: Correct or Wrong, whether the artist and title were named, and on a shared phone who challenged and whether they were right. The app applies section 2.
-- Going back from a song without a result costs nothing and keeps the turn. Skip costs a token.
+- It starts by scanning the player's starting card. Scanning a card to add it (starting card, bought or won) never plays it.
+- "Hold to reveal" is a normal step here, after the real card is turned over. It still needs the long press. Reveal then asks Correct or Wrong, and whether the artist and title were named.
 - Buying a card opens the camera, takes the tokens once the card is scanned, and ends the turn.
-- On their own phone, a challenger who wins scans the card with "Add a card I won", and one who loses takes off a token by hand.
-- A card can be in only one timeline on a phone. The Board shows timelines in order of year, in the decade colours.
-- Tokens can be corrected by hand, and Undo takes back up to 30 steps. The game is saved on the phone after every step and can be continued. Only the last game is kept. Names never leave the phone.
+- A challenger who wins scans the card with "Add a card I won", and one who loses takes off a token by hand.
+
+Digital:
+
+- The app shuffles all the songs of the pack, deals one to each player, and plays the next one on each turn. The discards are shuffled again when the deck runs out.
+- Place: the player hears the song and taps a place in their timeline. Then the others may challenge, in turn order, by tapping another place. "Show the answer" goes to Reveal, where the app judges both places. Only naming the artist and title is judged by the table.
+- Buying a card adds the next song of the deck and ends the turn.
+
+Both:
+
+- Going back from a song without a result costs nothing and keeps the turn, and in a digital game the same song comes back. Skip costs a token.
+- The Board shows timelines in order of year, in the decade colours. Undo takes back up to 30 steps.
+- The game is saved on the phone after every step and can be continued. Only the last game is kept. Names never leave the phone.
 - The rules are pure functions in `app/src/game.ts`.
-
-### 5.3 Tests
-
-- Vitest unit tests: ID parsing, manifest validation, zip import logic with a small fixture, reveal gesture timing.
-- A manual device checklist in `app/TESTING.md`: install on iPhone and Android, import the zip, scan 20 cards in a row, airplane-mode replay, kill and reopen the app, check that audio is still present and audible after reopening (a known iOS 26 bug can make it silent), and check that a scan starts the clip without an extra tap.
 
 ## 6. Card generator (`/cards`)
 

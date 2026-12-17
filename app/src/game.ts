@@ -1,8 +1,8 @@
 /** The rules of section 2 in SPEC.md, for when the app keeps score. Every function returns a new game and leaves the old one as it was. */
 import { CHALLENGE_COST, FREE_CARD_COST, NAMING_REWARD, SKIP_COST, START_TOKENS, TOKEN_CAP, WIN_CARDS } from './constants.ts';
 
-/** `shared`: one phone keeps everyone's score. `own`: the phone keeps only its owner's score. */
-export type GameMode = 'shared' | 'own';
+/** `digital`: no real cards; the app deals the songs to everyone on one phone. `own`: the phone keeps only its owner's score. */
+export type GameMode = 'digital' | 'own';
 
 export interface GamePlayer {
   name: string;
@@ -16,12 +16,17 @@ export interface Game {
   players: GamePlayer[];
   /** Whose turn it is. */
   turn: number;
+  /** Only in a digital game: the songs still to come, the next one first. */
+  deck: string[];
+  discards: string[];
 }
+
+export type Result = 'correct' | 'wrong' | 'stolen';
 
 /** How the turn ended, once the card was turned over. */
 export interface Verdict {
   /** `stolen`: the player was wrong and the challenger was right. */
-  result: 'correct' | 'wrong' | 'stolen';
+  result: Result;
   /** The player said the artist and the title. */
   named: boolean;
   challenger?: number | undefined;
@@ -30,9 +35,24 @@ export interface Verdict {
 export const MIN_PLAYERS = 2;
 export const MAX_PLAYERS = 10;
 
-export function newGame(mode: GameMode, names: string[]): Game {
-  const players = names.map((name, i) => ({ name: name.trim() || `Player ${i + 1}`, tokens: START_TOKENS, cards: [] }));
-  return { mode, players, turn: 0 };
+export const newOwnGame = (): Game => ({ mode: 'own', players: [newPlayer('You')], turn: 0, deck: [], discards: [] });
+
+/** Shuffles the songs and deals one to each player. */
+export function newDigitalGame(names: string[], songIds: string[], random = Math.random): Game {
+  const deck = shuffle(songIds, random);
+  const players = names.map((name, i) => ({ ...newPlayer(name.trim() || `Player ${i + 1}`), cards: [deck[i]!] }));
+  return { mode: 'digital', players, turn: 0, deck: deck.slice(names.length), discards: [] };
+}
+
+const newPlayer = (name: string): GamePlayer => ({ name, tokens: START_TOKENS, cards: [] });
+
+function shuffle(ids: string[], random: () => number): string[] {
+  const deck = [...ids];
+  for (let i = deck.length - 1; i > 0; i--) {
+    const j = Math.floor(random() * (i + 1));
+    [deck[i], deck[j]] = [deck[j]!, deck[i]!];
+  }
+  return deck;
 }
 
 /** The player who still needs a starting card, or -1. */
@@ -68,9 +88,10 @@ export function buyCard(game: Game, id: string): Game {
   return nextTurn(giveCard(pay(game, game.turn, FREE_CARD_COST), game.turn, id));
 }
 
-/** The same player scans another card. */
+/** The same player gets another song. */
 export function skipSong(game: Game): Game {
-  return pay(game, game.turn, SKIP_COST);
+  const paid = pay(game, game.turn, SKIP_COST);
+  return game.mode === 'digital' ? takeFromDeck(paid, true) : paid;
 }
 
 export function finishTurn(game: Game, id: string, { result, named, challenger }: Verdict): Game {
@@ -84,6 +105,42 @@ export function finishTurn(game: Game, id: string, { result, named, challenger }
     if (result === 'correct') next = giveCard(next, game.turn, id);
   }
   return nextTurn(next);
+}
+
+// The digital game
+
+/** The song that is dealt next. It stays on the deck until the turn ends, so leaving a song does not change it. */
+export const topCard = (game: Game): string | undefined => game.deck[0];
+
+/** Slot 0 is before the first card of a timeline, slot 1 after it, and so on. */
+export interface Placement {
+  slot: number;
+  challenge?: { player: number; slot: number } | undefined;
+}
+
+/** The same year as a card next to it is also right. */
+const fits = (years: number[], slot: number, year: number): boolean =>
+  (slot === 0 || years[slot - 1]! <= year) && (slot === years.length || year <= years[slot]!);
+
+export function judge(game: Game, yearOf: (id: string) => number, { slot, challenge }: Placement): Result {
+  const years = timeline(game.players[game.turn]!, yearOf).map(yearOf);
+  const year = yearOf(topCard(game)!);
+  if (fits(years, slot, year)) return 'correct';
+  return challenge && fits(years, challenge.slot, year) ? 'stolen' : 'wrong';
+}
+
+export function playRound(game: Game, yearOf: (id: string) => number, placement: Placement, named: boolean): Game {
+  const result = judge(game, yearOf, placement);
+  const next = finishTurn(game, topCard(game)!, { result, named, challenger: placement.challenge?.player });
+  return takeFromDeck(next, result === 'wrong');
+}
+
+export const buyTopCard = (game: Game): Game => takeFromDeck(buyCard(game, topCard(game)!), false);
+
+function takeFromDeck(game: Game, discard: boolean, random = Math.random): Game {
+  const deck = game.deck.slice(1);
+  const discards = discard ? [...game.discards, game.deck[0]!] : game.discards;
+  return deck.length > 0 ? { ...game, deck, discards } : { ...game, deck: shuffle(discards, random), discards: [] };
 }
 
 function withPlayer(game: Game, player: number, change: Partial<GamePlayer>): Game {

@@ -43,13 +43,15 @@
     <main id="modes" class="screen" hidden>
       <h1>How do you want to play?</h1>
       <p id="modes-warning" class="small" hidden>Keeping score again ends the game you have now.</p>
-      <button id="mode-none" class="choice"><b>Just play the songs</b><span>Use the real cards and tokens to keep score.</span></button>
-      <button id="mode-shared" class="choice"><b>One phone for everyone</b><span>This phone keeps every player's timeline and tokens.</span></button>
-      <button id="mode-own" class="choice"><b>Everyone on their own phone</b><span>This phone keeps only your timeline and tokens.</span></button>
+      <!-- Filled by main.ts from modes.ts. -->
+      <button id="mode-main" class="choice"></button>
+      <button id="mode-own" class="choice"></button>
+      <button id="mode-digital" class="choice"></button>
       <button id="modes-back" class="link">Home</button>
     </main>
 
     <main id="players" class="screen" hidden>
+      <p class="mode-name">Digital game mode</p>
       <h1>Who is playing?</h1>
       <p class="small">In the order of the turns.</p>
       <form id="players-form" autocomplete="off">
@@ -64,6 +66,7 @@
     </main>
 
     <main id="board" class="screen" hidden>
+      <p id="board-mode" class="mode-name"></p>
       <h1 id="board-title"></h1>
       <p id="board-message" class="small" role="status"></p>
       <div id="board-players"></div>
@@ -80,7 +83,7 @@
         </div>
       </div>
       <p id="board-hint" class="small">Challenged someone and lost? Tap − for the token.</p>
-      <ol id="timeline"></ol>
+      <ol id="timeline" class="timeline"></ol>
       <div class="links">
         <button id="home-from-board" class="link">Home</button>
         <button id="board-undo" class="link">Undo</button>
@@ -89,6 +92,7 @@
     </main>
 
     <main id="scan" class="screen" hidden>
+      <p id="scan-mode" class="mode-name"></p>
       <h1 id="scan-title">Scan a card</h1>
       <div class="viewfinder">
         <video id="camera" playsinline muted></video>
@@ -123,19 +127,37 @@
       </div>
     </main>
 
+    <main id="place" class="screen" hidden>
+      <h1 id="place-title"></h1>
+      <div class="row">
+        <button id="place-play" class="primary">Play</button>
+        <button id="place-stop">Stop</button>
+      </div>
+      <p id="place-help" role="status"></p>
+      <div id="challengers"></div>
+      <ol id="slots" class="timeline"></ol>
+      <div id="place-foot">
+        <button id="place-go" class="primary wide"></button>
+        <div class="links">
+          <button id="place-back" class="link"></button>
+          <button id="place-skip" class="link"></button>
+        </div>
+      </div>
+    </main>
+
     <main id="reveal" class="screen" hidden>
       <svg id="reveal-record" class="record" viewBox="-105 -105 210 210" aria-hidden="true"></svg>
       <p id="reveal-year"></p>
       <p id="reveal-artist"></p>
       <p id="reveal-title"></p>
+      <p id="outcome" role="status" hidden></p>
       <form id="verdict" hidden>
         <label class="check"><input id="named" type="checkbox" /> <span id="named-label"></span></label>
-        <select id="challenger" aria-label="Who challenged?"></select>
-        <button type="button" id="stolen" class="wide" hidden></button>
-        <div class="row">
+        <div id="verdict-own" class="row">
           <button type="button" id="wrong">Wrong</button>
           <button type="button" id="correct" class="primary">Correct</button>
         </div>
+        <button type="button" id="round-next" class="primary wide">Next</button>
       </form>
       <div id="reveal-buttons" class="row">
         <button id="reveal-back">Back</button>

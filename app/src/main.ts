@@ -5,10 +5,12 @@ import './style.css';
 import { registerSW } from 'virtual:pwa-register';
 import { drawBoard, nameOf } from './board.ts';
 import { cardProblem, parseTypedId } from './cards.ts';
-import { FREE_CARD_COST, NAMING_REWARD, REVEAL_HOLD_MS, SKIP_COST } from './constants.ts';
+import { CHALLENGE_COST, FREE_CARD_COST, NAMING_REWARD, REVEAL_HOLD_MS, SKIP_COST } from './constants.ts';
 import { fanRecord, fanRecordSvg } from './fan-record.ts';
 import { decadeColour, recordSvg } from './record.ts';
 import * as rules from './game.ts';
+import { MODES, type Mode } from './modes.ts';
+import { drawPlace, newRound } from './place.ts';
 import { holdToTrigger } from './hold.ts';
 import { importErrorMessage, importPack } from './import.ts';
 import { LOGO_PATH } from './logo.ts';
@@ -19,7 +21,7 @@ import { RULES } from './rules.ts';
 import { Scanner } from './scanner.ts';
 import { installedPack, loadClip, loadGame, saveGame, type InstalledPack } from './store.ts';
 
-const SCREENS = ['setup', 'modes', 'players', 'board', 'scan', 'playing', 'reveal', 'rules'] as const;
+const SCREENS = ['setup', 'modes', 'players', 'board', 'scan', 'playing', 'place', 'reveal', 'rules'] as const;
 type Screen = (typeof SCREENS)[number];
 
 const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
@@ -35,8 +37,11 @@ let saved: rules.SavedGame | null = null;
 let scoring = false;
 /** The player whose timeline is open on the Board. */
 let open = 0;
+/** The choices of this turn in a digital game. */
+let round = newRound();
 /** What scanning a card does: play it, or add it to a timeline. */
-let purpose: 'play' | 'first' | 'buy' | 'won' = 'play';
+type Purpose = 'play' | 'first' | 'buy' | 'won';
+let purpose: Purpose = 'play';
 
 const player = new Player(showPlayer);
 const scanner = new Scanner($<HTMLVideoElement>('camera'), (id) => void useCard(id), (message) => {
@@ -48,7 +53,7 @@ function show(next: Screen): void {
   screen = next;
   for (const name of SCREENS) $(name).hidden = name !== next;
   // Updating reloads the app, so it is never offered in the middle of a song.
-  $('update').hidden = !updateReady || next === 'playing' || next === 'reveal' || next === 'rules' || next === 'players';
+  $('update').hidden = !updateReady || !['setup', 'modes', 'board', 'scan'].includes(next);
 }
 
 const ready = () => pack !== null && pack.missing.length === 0;
@@ -66,7 +71,8 @@ function showSetup(): void {
       ? 'Some songs are gone from this phone. Import the audio pack again.'
       : 'Import the audio pack once. After that the game works without internet.';
   $('pack-version').textContent = ready() ? `Audio pack ${pack!.version}` : '';
-  const playing = saved !== null && rules.winner(saved.game) === -1;
+  // A digital game cannot go on without the songs.
+  const playing = saved !== null && rules.winner(saved.game) === -1 && (saved.game.mode === 'own' || ready());
   $('continue').hidden = !playing;
   $('start').hidden = !ready();
   $('start').classList.toggle('primary', !playing);
@@ -128,6 +134,13 @@ function goHome(): void {
 
 // Keeping score
 
+/** Colours the screens of this mode. Playing, Place and Reveal keep their own colours. */
+function setMode(mode: Mode): void {
+  scoring = mode !== 'main';
+  document.body.dataset.mode = mode;
+  $('scan-mode').textContent = MODES[mode].name;
+}
+
 function showModes(): void {
   $('modes-warning').hidden = saved === null || rules.winner(saved.game) !== -1;
   show('modes');
@@ -136,8 +149,9 @@ function showModes(): void {
 const nameInputs = () => [...document.querySelectorAll<HTMLInputElement>('#names input')];
 
 function showPlayers(): void {
+  setMode('digital');
   // The same people often play again.
-  const names = saved?.game.mode === 'shared' ? saved.game.players.map((p) => p.name) : ['', ''];
+  const names = saved?.game.mode === 'digital' ? saved.game.players.map((p) => p.name) : ['', ''];
   $('names').replaceChildren();
   for (const name of names) addNameInput(name);
   show('players');
@@ -158,11 +172,18 @@ function limitPlayers(): void {
   $<HTMLButtonElement>('player-more').disabled = nameInputs().length >= rules.MAX_PLAYERS;
 }
 
-function startGame(mode: rules.GameMode, names: string[]): void {
-  saved = { game: rules.newGame(mode, names), past: [] };
+function startOwnGame(): void {
+  setMode('own');
+  saved = { game: rules.newOwnGame(), past: [] };
   keep();
-  scoring = true;
   scanFor('first');
+}
+
+function startDigitalGame(names: string[]): void {
+  const playable = pack!.ids.filter((id) => Object.hasOwn(songs, id));
+  saved = { game: rules.newDigitalGame(names, playable), past: [] };
+  keep();
+  showBoard('Everyone has one card. Pass the phone to the first player.');
 }
 
 function keep(): void {
@@ -173,7 +194,7 @@ function keep(): void {
 }
 
 function continueGame(): void {
-  scoring = true;
+  setMode(saved!.game.mode);
   showBoard();
 }
 
@@ -204,83 +225,129 @@ function change(game: rules.Game): void {
   keep();
 }
 
-/** Adds a scanned card to a timeline without playing it. */
+const songLine = (id: string) => `${songs[id]!.year}, ${songs[id]!.title}`;
+const yearOf = (id: string) => songs[id]!.year;
+
+/** Adds a scanned card to the owner's timeline without playing it. */
 function takeCard(id: string): void {
   const { game } = saved!;
   const first = purpose === 'first';
-  const taker = first ? rules.needsFirstCard(game) : game.turn;
   change(first ? rules.giveFirstCard(game, id) : purpose === 'buy' ? rules.buyCard(game, id) : rules.addWonCard(game, id));
-  const added = `${nameOf(game, taker)}: ${songs[id]!.year}, ${songs[id]!.title}`;
-  if (first && rules.needsFirstCard(saved!.game) !== -1) {
-    // The camera stays on for the next player.
-    $('scan-message').textContent = added;
-    $<HTMLInputElement>('typed-id').value = '';
-    nameScan();
-  } else showBoard(added, first ? undefined : id);
+  showBoard(`You got ${songLine(id)}.`, id);
 }
 
-function showVerdict(): void {
-  $('verdict').hidden = !scoring;
-  $('reveal-buttons').hidden = scoring;
-  if (!scoring) return;
-  const { game } = saved!;
-  $<HTMLInputElement>('named').checked = false;
-  $('named-label').textContent = `Named artist and title (+${NAMING_REWARD})`;
-  const select = $<HTMLSelectElement>('challenger');
-  select.hidden = game.mode === 'own';
-  select.replaceChildren(new Option('Nobody challenged', ''));
-  // From the next player on, which is the order in which they may challenge.
-  for (let step = 1; step < game.players.length; step++) {
-    const i = (game.turn + step) % game.players.length;
-    if (game.players[i]!.tokens > 0) select.add(new Option(`${game.players[i]!.name} challenged`, String(i)));
-  }
-  $('stolen').hidden = true;
-}
-
-const challenger = (): number | undefined => {
-  const { value } = $<HTMLSelectElement>('challenger');
-  return value === '' ? undefined : Number(value);
-};
-
-function endTurn(result: rules.Verdict['result']): void {
+function endOwnTurn(result: 'correct' | 'wrong'): void {
   if (screen !== 'reveal' || card === null) return;
   const id = card;
-  const { game } = saved!;
-  const verdict = { result, named: $<HTMLInputElement>('named').checked, challenger: challenger() };
-  change(rules.finishTurn(game, id, verdict));
+  change(rules.finishTurn(saved!.game, id, { result, named: named() }));
   clearReveal();
-  const taker = result === 'stolen' ? verdict.challenger! : game.turn;
-  const verb = game.mode === 'own' ? 'You keep' : `${nameOf(game, taker)} ${result === 'stolen' ? 'takes' : 'keeps'}`;
   if (result === 'wrong') showBoard('The card is discarded.');
-  else showBoard(`${verb} the card.`, id);
+  else showBoard('You keep the card.', id);
+}
+
+const named = () => $<HTMLInputElement>('named').checked;
+
+/** After the answer: what happened in a digital game, or the question in a game on your own phone. */
+function showVerdict(): void {
+  const digital = scoring && saved!.game.mode === 'digital';
+  $('verdict').hidden = !scoring;
+  $('reveal-buttons').hidden = scoring;
+  $('verdict-own').hidden = digital;
+  $('round-next').hidden = $('outcome').hidden = !digital;
+  $<HTMLInputElement>('named').checked = false;
+  const who = digital ? `${nameOf(saved!.game, saved!.game.turn)} named` : 'Named';
+  $('named-label').textContent = `${who} artist and title (+${NAMING_REWARD})`;
+  if (digital) $('outcome').textContent = outcome();
+}
+
+// The digital game
+
+async function playNextSong(): Promise<void> {
+  const id = rules.topCard(saved!.game);
+  if (id === undefined) {
+    draw('There are no more songs.');
+    return;
+  }
+  const clip = await songClip(id, 'board');
+  if (!clip) return;
+  card = id;
+  round = newRound();
+  drawRound();
+  $('place-skip').textContent = `Skip (-${SKIP_COST} token)`;
+  $<HTMLButtonElement>('place-skip').disabled = !rules.canPay(saved!.game, saved!.game.turn, SKIP_COST);
+  show('place');
+  window.scrollTo(0, 0);
+  startSong(clip);
+}
+
+function drawRound(): void {
+  drawPlace({
+    songs, game: saved!.game, round,
+    onSlot: (slot) => {
+      if (!round.locked) round.slot = slot;
+      else if (slot !== round.slot) round.challengeSlot = slot;
+      drawRound();
+    },
+    onChallenger: (challenger) => {
+      round = { ...round, challenger, challengeSlot: undefined };
+      drawRound();
+    },
+  });
+}
+
+function placement(): rules.Placement {
+  const { slot, challenger, challengeSlot } = round;
+  return { slot: slot!, challenge: challenger === undefined ? undefined : { player: challenger, slot: challengeSlot! } };
+}
+
+function outcome(): string {
+  const { game } = saved!;
+  const result = rules.judge(game, yearOf, placement());
+  const challenger = round.challenger === undefined ? '' : nameOf(game, round.challenger);
+  const lost = challenger && result !== 'stolen' ? ` ${challenger} loses ${CHALLENGE_COST} token.` : '';
+  const name = nameOf(game, game.turn);
+  if (result === 'correct') return `${name} is right and keeps the card.${lost}`;
+  if (result === 'stolen') return `${name} is wrong. ${challenger} is right and takes the card.`;
+  return `${challenger ? `${name} and ${challenger} are both` : `${name} is`} wrong. The card is discarded.${lost}`;
+}
+
+function endRound(): void {
+  if (screen !== 'reveal' || card === null) return;
+  const id = card;
+  const message = outcome();
+  change(rules.playRound(saved!.game, yearOf, placement(), named()));
+  clearReveal();
+  showBoard(message, id);
+}
+
+function buyFromDeck(): void {
+  const { game } = saved!;
+  const id = rules.topCard(game);
+  if (id === undefined) return;
+  change(rules.buyTopCard(game));
+  showBoard(`${nameOf(game, game.turn)} got ${songLine(id)}.`, id);
 }
 
 // Scan
 
-function scanFor(next: typeof purpose): void {
+function scanFor(next: Purpose): void {
   purpose = next;
   showScan();
 }
 
-function nameScan(): void {
-  const game = saved?.game;
-  const first = game && purpose === 'first' ? rules.needsFirstCard(game) : -1;
-  $('scan-title').textContent =
-    purpose === 'buy'
-      ? `Buy a card for ${FREE_CARD_COST} tokens`
-      : purpose === 'won'
-        ? 'Scan the card you won'
-        : first !== -1
-          ? game!.mode === 'own' ? 'Scan your first card' : `Scan ${nameOf(game!, first)}'s first card`
-          : 'Scan a card';
-  $('typed-go').textContent = purpose === 'play' ? 'Play' : 'Add';
-  $('home-from-scan').textContent = scoring ? 'Back' : 'Home';
-}
+const SCAN_TITLES: Record<Purpose, string> = {
+  play: 'Scan a card',
+  first: 'Scan your first card',
+  buy: `Buy a card for ${FREE_CARD_COST} tokens`,
+  won: 'Scan the card you won',
+};
 
 function showScan(): void {
   player.unload();
   card = null;
-  nameScan();
+  $('scan-title').textContent = SCAN_TITLES[purpose];
+  $('typed-go').textContent = purpose === 'play' ? 'Play' : 'Add';
+  $('home-from-scan').textContent = scoring ? 'Back' : 'Home';
   $('scan-message').textContent = '';
   $('camera-retry').hidden = true;
   $<HTMLInputElement>('typed-id').value = '';
@@ -300,23 +367,16 @@ async function useCard(id: string): Promise<void> {
         : `Card ${id} needs a newer audio pack.`;
     return;
   }
-  const owner = scoring ? rules.holder(saved!.game, id) : -1;
-  if (owner !== -1) {
-    $('scan-message').textContent = `This card is already in ${saved!.game.mode === 'own' ? 'your' : `${nameOf(saved!.game, owner)}'s`} timeline.`;
+  if (scoring && rules.holder(saved!.game, id) !== -1) {
+    $('scan-message').textContent = 'This card is already in your timeline.';
     return;
   }
   if (adding) {
     takeCard(id);
     return;
   }
-  const clip = await loadClip(pack!.version, id).catch(() => undefined);
-  if (screen !== 'scan') return;
-  if (!clip) {
-    scanner.close();
-    await refreshPack();
-    showSetup();
-    return;
-  }
+  const clip = await songClip(id, 'scan');
+  if (!clip) return;
   scanner.pause();
   ($('typed-id') as HTMLInputElement).blur();
   card = id;
@@ -327,7 +387,23 @@ async function useCard(id: string): Promise<void> {
   $('next').hidden = scoring;
   $('playing').classList.toggle('scoring', scoring);
   show('playing');
-  $('play').textContent = 'Play';
+  startSong(clip);
+}
+
+/** The stored song. If the phone has lost it, the start screen asks for a new import. */
+async function songClip(id: string, from: Screen): Promise<ArrayBuffer | undefined> {
+  const clip = await loadClip(pack!.version, id).catch(() => undefined);
+  if (screen !== from) return undefined;
+  if (!clip) {
+    scanner.close();
+    await refreshPack();
+    showSetup();
+  }
+  return clip;
+}
+
+function startSong(clip: ArrayBuffer): void {
+  for (const id of ['play', 'place-play']) $(id).textContent = 'Play';
   player.load(clip);
   void player.play();
 }
@@ -338,8 +414,8 @@ function showPlayer(state: PlayerState): void {
   const active = state === 'starting' || state === 'playing';
   $('spinning-record').classList.toggle('spinning', state === 'playing');
   $('play-message').textContent = state === 'blocked' ? 'Tap Play to hear the song.' : '';
-  if (state === 'playing') $('play').textContent = 'Replay';
-  $<HTMLButtonElement>('stop').disabled = !active;
+  for (const id of ['play', 'place-play']) if (state === 'playing') $(id).textContent = 'Replay';
+  for (const id of ['stop', 'place-stop']) $<HTMLButtonElement>(id).disabled = !active;
   $('next').classList.toggle('waiting', active);
 }
 
@@ -416,14 +492,21 @@ $('continue').addEventListener('click', () => {
 });
 $('score-only').addEventListener('click', () => {
   keepScreenOn();
-  startGame('own', ['You']);
+  startOwnGame();
 });
-$('mode-none').addEventListener('click', () => {
-  scoring = false;
+for (const [mode, { name, text }] of Object.entries(MODES)) {
+  const title = document.createElement('b');
+  title.textContent = name;
+  const about = document.createElement('span');
+  about.textContent = text;
+  $(`mode-${mode}`).append(title, about);
+}
+$('mode-main').addEventListener('click', () => {
+  setMode('main');
   scanFor('play');
 });
-$('mode-shared').addEventListener('click', showPlayers);
-$('mode-own').addEventListener('click', () => startGame('own', ['You']));
+$('mode-own').addEventListener('click', startOwnGame);
+$('mode-digital').addEventListener('click', showPlayers);
 $('modes-back').addEventListener('click', goHome);
 $('players-back').addEventListener('click', showModes);
 $('player-more').addEventListener('click', () => addNameInput().focus());
@@ -433,10 +516,13 @@ $('player-less').addEventListener('click', () => {
 });
 $('players-form').addEventListener('submit', (e) => {
   e.preventDefault();
-  startGame('shared', nameInputs().map((input) => input.value));
+  startDigitalGame(nameInputs().map((input) => input.value));
 });
-$('board-scan').addEventListener('click', () => scanFor(rules.needsFirstCard(saved!.game) === -1 ? 'play' : 'first'));
-$('board-buy').addEventListener('click', () => scanFor('buy'));
+$('board-scan').addEventListener('click', () => {
+  if (saved!.game.mode === 'digital') void playNextSong();
+  else scanFor(rules.needsFirstCard(saved!.game) === -1 ? 'play' : 'first');
+});
+$('board-buy').addEventListener('click', () => (saved!.game.mode === 'digital' ? buyFromDeck() : scanFor('buy')));
 $('board-won').addEventListener('click', () => scanFor('won'));
 $('board-new').addEventListener('click', showModes);
 $('board-undo').addEventListener('click', () => {
@@ -454,13 +540,27 @@ $('skip').addEventListener('click', () => {
   change(rules.skipSong(saved!.game));
   scanFor('play');
 });
-$('challenger').addEventListener('change', () => {
-  const i = challenger();
-  $('stolen').hidden = i === undefined;
-  if (i !== undefined) $('stolen').textContent = `${saved!.game.players[i]!.name} was right and takes it`;
-});
 $('verdict').addEventListener('submit', (e) => e.preventDefault());
-for (const result of ['correct', 'wrong', 'stolen'] as const) $(result).addEventListener('click', () => endTurn(result));
+for (const result of ['correct', 'wrong'] as const) $(result).addEventListener('click', () => endOwnTurn(result));
+$('round-next').addEventListener('click', endRound);
+$('place-play').addEventListener('click', () => void player.play());
+$('place-stop').addEventListener('click', () => player.stop());
+$('place-go').addEventListener('click', () => {
+  if (round.locked) return showReveal();
+  round.locked = true;
+  drawRound();
+  window.scrollTo(0, 0);
+});
+$('place-back').addEventListener('click', () => {
+  if (!round.locked) return showBoard();
+  round = { ...newRound(), slot: round.slot };
+  drawRound();
+});
+$('place-skip').addEventListener('click', () => {
+  change(rules.skipSong(saved!.game));
+  showBoard('Song skipped.');
+  void playNextSong();
+});
 $('camera-retry').addEventListener('click', showScan);
 $('typed-card').addEventListener('submit', (e) => {
   e.preventDefault();
@@ -507,7 +607,8 @@ $('update').addEventListener('click', () => void update(true));
 async function restoreGame(): Promise<void> {
   const found = await loadGame().catch(() => undefined);
   const cards = [found?.game, ...(found?.past ?? [])].flatMap((g) => g?.players.flatMap((p) => p.cards) ?? []);
-  if (found && cards.every((id) => Object.hasOwn(songs, id))) saved = found;
+  // Test versions before the digital mode saved a game of another kind.
+  if (found && Object.hasOwn(MODES, found.game.mode) && cards.every((id) => Object.hasOwn(songs, id))) saved = found;
 }
 
 async function launch(): Promise<void> {

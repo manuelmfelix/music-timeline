@@ -4,20 +4,29 @@ import { FREE_CARD_COST, START_TOKENS, TOKEN_CAP, WIN_CARDS } from '../src/const
 import * as g from '../src/game.ts';
 import { loadGame, saveGame } from '../src/store.ts';
 
-/** Ana, Rui and Eva, each with a starting card. It is Ana's turn. */
-const started = () => ['001', '002', '003'].reduce(g.giveFirstCard, g.newGame('shared', ['Ana', 'Rui', 'Eva']));
+/** Leaves the songs in their order. */
+const unshuffled = () => 0.999;
+/** Ana, Rui and Eva have cards 001, 002 and 003. It is Ana's turn, and 010 is the next song. */
+const started = () => g.newDigitalGame(['Ana', 'Rui', 'Eva'], ['001', '002', '003', '010', '011', '012'], unshuffled);
 const tokens = (game: g.Game) => game.players.map((p) => p.tokens);
 const cards = (game: g.Game) => game.players.map((p) => p.cards.length);
 
 describe('starting', () => {
-  it('gives tokens, names the nameless and asks for one first card each', () => {
-    let game = g.newGame('shared', ['Ana ', ' ']);
-    expect(game.players.map((p) => p.name)).toEqual(['Ana', 'Player 2']);
-    expect(tokens(game)).toEqual([START_TOKENS, START_TOKENS]);
-    expect(g.needsFirstCard(game)).toBe(0);
-    game = g.giveFirstCard(game, '001');
-    expect(g.needsFirstCard(game)).toBe(1);
-    expect(g.needsFirstCard(g.giveFirstCard(game, '002'))).toBe(-1);
+  it('a digital game deals one card each and names the nameless', () => {
+    const game = g.newDigitalGame(['Ana ', ' '], ['001', '002', '003'], unshuffled);
+    expect(game.players.map((p) => [p.name, p.tokens, p.cards])).toEqual([['Ana', START_TOKENS, ['001']], ['Player 2', START_TOKENS, ['002']]]);
+    expect([g.topCard(game), g.needsFirstCard(game)]).toEqual(['003', -1]);
+  });
+  it('shuffles without losing a song', () => {
+    const ids = Array.from({ length: 200 }, (_, i) => String(i + 1).padStart(3, '0'));
+    const { players, deck } = g.newDigitalGame(['Ana', 'Rui'], ids);
+    const dealt = [...players.flatMap((p) => p.cards), ...deck];
+    expect([...dealt].sort()).toEqual(ids);
+    expect(dealt).not.toEqual(ids);
+  });
+  it('a game on your own phone asks for the first card', () => {
+    expect(g.needsFirstCard(g.newOwnGame())).toBe(0);
+    expect(g.needsFirstCard(g.giveFirstCard(g.newOwnGame(), '001'))).toBe(-1);
   });
 });
 
@@ -50,6 +59,47 @@ describe('the end of a turn', () => {
   });
   it('goes back to the first player after the last', () => {
     expect(g.finishTurn({ ...started(), turn: 2 }, '010', { result: 'wrong', named: false }).turn).toBe(0);
+  });
+});
+
+describe('a digital round', () => {
+  // Ana's timeline is 1970, 1985, 1985, 1999.
+  const years: Record<string, number> = { '001': 1970, '002': 1950, '003': 2020, '020': 1985, '021': 1985, '022': 1999, '010': 1985 };
+  const yearOf = (id: string) => years[id]!;
+  const ready = (): g.Game => ['020', '021', '022'].reduce(g.addWonCard, started());
+  const right = (year: number) => {
+    years['010'] = year;
+    return [0, 1, 2, 3, 4].filter((slot) => g.judge(ready(), yearOf, { slot }) === 'correct');
+  };
+
+  it('accepts exactly the places where the year fits', () => {
+    expect(right(1960)).toEqual([0]);
+    expect(right(1980)).toEqual([1]);
+    expect(right(1990)).toEqual([3]);
+    expect(right(2022)).toEqual([4]);
+  });
+  it('accepts every place next to the same year', () => {
+    expect(right(1970)).toEqual([0, 1]);
+    expect(right(1985)).toEqual([1, 2, 3]);
+  });
+  it('gives the card to the player, the challenger or nobody, and moves on to the next song', () => {
+    years['010'] = 1990;
+    const play = (slot: number, challenge?: { player: number; slot: number }) => g.playRound(ready(), yearOf, { slot, challenge }, false);
+    expect(g.holder(play(3, { player: 1, slot: 2 }), '010')).toBe(0);
+    expect(g.holder(play(2, { player: 1, slot: 3 }), '010')).toBe(1);
+    const nobody = play(2, { player: 1, slot: 4 });
+    expect([g.holder(nobody, '010'), nobody.discards, g.topCard(nobody), nobody.turn, tokens(nobody)]).toEqual([-1, ['010'], '011', 1, [2, 1, 2]]);
+  });
+  it('a skipped song is discarded, a bought one is kept', () => {
+    const skipped = g.skipSong(started());
+    expect([skipped.discards, g.topCard(skipped), skipped.turn]).toEqual([['010'], '011', 0]);
+    const bought = g.buyTopCard(g.changeTokens(started(), 0, 1));
+    expect([g.holder(bought, '010'), bought.discards, g.topCard(bought), bought.turn]).toEqual([0, [], '011', 1]);
+  });
+  it('shuffles the discards when the deck runs out', () => {
+    const last: g.Game = { ...started(), deck: ['012'], discards: ['010', '011'] };
+    const next = g.skipSong(last);
+    expect([[...next.deck].sort(), next.discards]).toEqual([['010', '011', '012'], []]);
   });
 });
 

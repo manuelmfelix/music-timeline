@@ -2,6 +2,7 @@
 import { FREE_CARD_COST, TOKEN_CAP, WIN_CARDS } from './constants.ts';
 import { FAN, fanRecord } from './fan-record.ts';
 import { canPay, needsFirstCard, timeline, winner, type Game, type SavedGame } from './game.ts';
+import { MODES } from './modes.ts';
 import type { SongIndex } from './pack.ts';
 import { decadeColour, recordSvg } from './record.ts';
 
@@ -28,8 +29,7 @@ function heading(game: Game): string {
   const own = game.mode === 'own';
   const won = winner(game);
   if (won !== -1) return own ? 'You win!' : `${nameOf(game, won)} wins!`;
-  const first = needsFirstCard(game);
-  if (first !== -1) return own ? 'Your first card' : `${nameOf(game, first)}'s first card`;
+  if (needsFirstCard(game) !== -1) return 'Your first card';
   return own ? 'Your timeline' : `${nameOf(game, game.turn)}'s turn`;
 }
 
@@ -40,11 +40,12 @@ export function drawBoard({ songs, saved, open, canPlay, message, newCard, onOpe
   const starting = needsFirstCard(game) !== -1;
   const player = game.players[open]!;
 
+  $('board-mode').textContent = MODES[game.mode].name;
   $('board-title').textContent = heading(game);
   $('board-message').textContent = message;
 
   $('board-scan').hidden = over || (!starting && !canPlay);
-  $('board-scan').textContent = starting ? 'Scan first card' : 'Scan a card';
+  $('board-scan').textContent = starting ? 'Scan first card' : own ? 'Scan a card' : 'Play a song';
   $('board-buy').hidden = over || starting;
   $('board-buy').textContent = `Buy a card (${FREE_CARD_COST} tokens)`;
   $<HTMLButtonElement>('board-buy').disabled = !canPay(game, game.turn, FREE_CARD_COST);
@@ -68,12 +69,14 @@ export function drawBoard({ songs, saved, open, canPlay, message, newCard, onOpe
 
   $('timeline-title').textContent = own ? `${player.cards.length} of ${WIN_CARDS} cards` : `${player.name}'s timeline`;
   $('token-count').textContent = count(player.tokens);
+  // In a digital game the app counts the tokens itself.
+  $('token-less').hidden = $('token-more').hidden = !own;
   $<HTMLButtonElement>('token-less').disabled = player.tokens === 0;
   $<HTMLButtonElement>('token-more').disabled = player.tokens === TOKEN_CAP;
-  $('timeline').replaceChildren(...timeline(player, (id) => songs[id]!.year).map((id) => row(songs, id, id === newCard)));
+  $('timeline').replaceChildren(...timeline(player, (id) => songs[id]!.year).map((id) => timelineRow(songs, id, id === newCard)));
 }
 
-function row(songs: SongIndex, id: string, isNew: boolean): HTMLElement {
+export function timelineRow(songs: SongIndex, id: string, isNew = false): HTMLElement {
   const { year, artist, title } = songs[id]!;
   const colour = decadeColour(year);
   const item = document.createElement('li');

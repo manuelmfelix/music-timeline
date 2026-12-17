@@ -4,7 +4,7 @@ Read `SPEC.md` first. It is the source of truth for scope, rules and decisions. 
 
 ## What this is
 
-A private-use, Hitster-style music timeline party game. A PWA scans QR cards (`hg:NNN`), plays a bundled 30s clip with no identifying information, and has a hidden long-press Reveal. Timelines, tokens and turns are physical; the app can also keep score (`SPEC.md` section 5.3), with the rules in `app/src/game.ts`.
+A private-use, Hitster-style music timeline party game. A PWA scans QR cards (`hg:NNN`), plays a bundled 30s clip with no identifying information, and has a hidden long-press Reveal. In the main mode timelines, tokens and turns are physical. A tracking mode and a fully digital mode are in `SPEC.md` section 5.3, with the rules in `app/src/game.ts`.
 
 ## Hard rules
 
