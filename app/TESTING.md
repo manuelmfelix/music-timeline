@@ -39,9 +39,21 @@ Do this on one iPhone (iOS 18.4 or later) and one Android phone (current Chrome)
 16. Leave the phone on the table for 3 minutes on the Scan screen. The screen stays on.
 17. Pull down the notification shade or Control Center during a song. It shows no artist, title or year.
 
+**Game modes**
+
+18. "Main game mode" works as in steps 5 to 12.
+19. "Tracking game mode" on two phones: scan a first card on each. It is added without playing.
+20. Scan a card, hold "Hold to reveal", and tap Correct. The card is in the timeline. One player wins a challenge and scans the card with "Add a card I won".
+21. Buy a card with 3 tokens, skip a song, and Undo both.
+22. On a phone without the songs, "Only keep my score" works.
+23. "Digital game mode" with three names: songs start without another tap, and the camera is never used.
+24. Play some turns with and without a challenge. The answer, the cards and the tokens are right, and everyone can read and tap the timeline.
+25. In the middle of a game, close the app fully and open it. "Continue the game" brings everything back.
+
 ## Results
 
 | Date | Phone | Version | Failed steps and notes |
 |---|---|---|---|
 | 2026-12-16 | iPhone | not noted | None. All 17 steps passed (reported by the user) with the 20-song pack. |
 | 2026-12-16 | Android | not noted | None. All 17 steps passed (reported by the user) with the 20-song pack. |
+| 2026-12-17 | Not noted | not noted | None. The user reported that everything worked on the phones, in the test app with the three game modes. |

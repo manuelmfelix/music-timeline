@@ -30,16 +30,70 @@
         <p id="offline-status" class="small" role="status"></p>
         <p id="import-error" class="error" role="alert"></p>
         <progress id="import-progress" aria-label="Import progress" hidden></progress>
+        <button id="continue" class="primary" hidden>Continue the game</button>
         <button id="start" class="primary" hidden>Start</button>
         <button id="import" class="primary">Import audio pack</button>
         <p id="import-hint" class="small">Choose <b>audio-pack.zip</b> as it is. Do not unzip it.</p>
         <input id="pack-file" type="file" accept=".zip,application/zip,application/x-zip-compressed" hidden />
       </div>
+      <button id="score-only" class="wide" hidden>Only keep my score</button>
       <button id="rules-from-setup" class="wide">How to play</button>
     </main>
 
+    <main id="modes" class="screen" hidden>
+      <h1>How do you want to play?</h1>
+      <p id="modes-warning" class="small" hidden>Keeping score again ends the game you have now.</p>
+      <!-- Filled by main.ts from modes.ts. -->
+      <button id="mode-main" class="choice"></button>
+      <button id="mode-own" class="choice"></button>
+      <button id="mode-digital" class="choice"></button>
+      <button id="modes-back" class="link">Home</button>
+    </main>
+
+    <main id="players" class="screen" hidden>
+      <p class="mode-name">Digital game mode</p>
+      <h1>Who is playing?</h1>
+      <p class="small">In the order of the turns.</p>
+      <form id="players-form" autocomplete="off">
+        <div id="names"></div>
+        <div class="row">
+          <button type="button" id="player-less">Remove</button>
+          <button type="button" id="player-more">Add player</button>
+        </div>
+        <button class="primary wide">Start the game</button>
+      </form>
+      <button id="players-back" class="link">Back</button>
+    </main>
+
+    <main id="board" class="screen" hidden>
+      <p id="board-mode" class="mode-name"></p>
+      <h1 id="board-title"></h1>
+      <p id="board-message" class="small" role="status"></p>
+      <div id="board-players"></div>
+      <button id="board-scan" class="primary wide"></button>
+      <button id="board-won" class="wide">Add a card I won</button>
+      <button id="board-buy" class="wide"></button>
+      <button id="board-new" class="primary wide">New game</button>
+      <div id="timeline-head">
+        <h2 id="timeline-title"></h2>
+        <div id="tokens">
+          <button id="token-less" aria-label="One token less">−</button>
+          <span id="token-count" role="status"></span>
+          <button id="token-more" aria-label="One token more">+</button>
+        </div>
+      </div>
+      <p id="board-hint" class="small">Challenged someone and lost? Tap − for the token.</p>
+      <ol id="timeline" class="timeline"></ol>
+      <div class="links">
+        <button id="home-from-board" class="link">Home</button>
+        <button id="board-undo" class="link">Undo</button>
+        <button id="rules-from-board" class="link">How to play</button>
+      </div>
+    </main>
+
     <main id="scan" class="screen" hidden>
-      <h1>Scan a card</h1>
+      <p id="scan-mode" class="mode-name"></p>
+      <h1 id="scan-title">Scan a card</h1>
       <div class="viewfinder">
         <video id="camera" playsinline muted></video>
         <button id="camera-retry" class="primary" hidden>Try again</button>
@@ -49,7 +103,7 @@
         <label for="typed-id">Card will not scan? Type its number.</label>
         <div class="row">
           <input id="typed-id" inputmode="numeric" maxlength="3" placeholder="042" />
-          <button>Play</button>
+          <button id="typed-go">Play</button>
         </div>
       </form>
       <div class="links">
@@ -68,7 +122,26 @@
       <button id="next" class="primary wide">Scan next card</button>
       <div class="links">
         <button id="home-from-playing" class="link">Home</button>
+        <button id="skip" class="link" hidden></button>
         <button id="reveal-hold" class="small-control">Hold to reveal</button>
+      </div>
+    </main>
+
+    <main id="place" class="screen" hidden>
+      <h1 id="place-title"></h1>
+      <div class="row">
+        <button id="place-play" class="primary">Play</button>
+        <button id="place-stop">Stop</button>
+      </div>
+      <p id="place-help" role="status"></p>
+      <div id="challengers"></div>
+      <ol id="slots" class="timeline"></ol>
+      <div id="place-foot">
+        <button id="place-go" class="primary wide"></button>
+        <div class="links">
+          <button id="place-back" class="link"></button>
+          <button id="place-skip" class="link"></button>
+        </div>
       </div>
     </main>
 
@@ -77,7 +150,16 @@
       <p id="reveal-year"></p>
       <p id="reveal-artist"></p>
       <p id="reveal-title"></p>
-      <div class="row">
+      <p id="outcome" role="status" hidden></p>
+      <form id="verdict" hidden>
+        <label class="check"><input id="named" type="checkbox" /> <span id="named-label"></span></label>
+        <div id="verdict-own" class="row">
+          <button type="button" id="wrong">Wrong</button>
+          <button type="button" id="correct" class="primary">Correct</button>
+        </div>
+        <button type="button" id="round-next" class="primary wide">Next</button>
+      </form>
+      <div id="reveal-buttons" class="row">
         <button id="reveal-back">Back</button>
         <button id="reveal-next" class="primary">Scan next card</button>
       </div>
