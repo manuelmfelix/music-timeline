@@ -52,7 +52,10 @@
           <button>Play</button>
         </div>
       </form>
-      <button id="rules-from-scan" class="link">How to play</button>
+      <div class="links">
+        <button id="home-from-scan" class="link">Home</button>
+        <button id="rules-from-scan" class="link">How to play</button>
+      </div>
     </main>
 
     <main id="playing" class="screen" hidden>
@@ -63,7 +66,10 @@
         <button id="stop">Stop</button>
       </div>
       <button id="next" class="primary wide">Scan next card</button>
-      <button id="reveal-hold" class="small-control">Hold to reveal</button>
+      <div class="links">
+        <button id="home-from-playing" class="link">Home</button>
+        <button id="reveal-hold" class="small-control">Hold to reveal</button>
+      </div>
     </main>
 
     <main id="reveal" class="screen" hidden>
@@ -71,7 +77,10 @@
       <p id="reveal-year"></p>
       <p id="reveal-artist"></p>
       <p id="reveal-title"></p>
-      <button id="reveal-back">Back</button>
+      <div class="row">
+        <button id="reveal-back">Back</button>
+        <button id="reveal-next" class="primary">Scan next card</button>
+      </div>
     </main>
 
     <main id="rules" class="screen" hidden>

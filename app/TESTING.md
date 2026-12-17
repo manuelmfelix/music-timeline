@@ -27,7 +27,9 @@ Do this on one iPhone (iOS 18.4 or later) and one Android phone (current Chrome)
 10. Scan the last two test codes. The unknown card asks to update the app. The other one does nothing.
 11. Type a number by hand. The song plays.
     - "How to play" opens from the start screen and from the Scan screen. Back returns there, and after Scan the camera works again.
-12. A quick tap on "Hold to reveal" does nothing. Holding it for 1.5 seconds shows the year, artist and title.
+12. A quick tap on "Hold to reveal" does nothing. Holding it for 1.5 seconds shows the year, artist and title, with a coloured record.
+    - "Scan next card" on that screen opens the camera.
+    - "Home" on the Scan and Playing screens stops the song and returns to the start screen. After Start, the camera works again.
 
 **Interruptions**
 

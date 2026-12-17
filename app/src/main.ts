@@ -101,6 +101,14 @@ async function refreshPack(): Promise<void> {
   }
 }
 
+/** Stops the song and the camera. The imported songs stay. */
+function goHome(): void {
+  player.unload();
+  scanner.close();
+  card = null;
+  showSetup();
+}
+
 // Scan
 
 function showScan(): void {
@@ -166,10 +174,9 @@ function showReveal(): void {
   show('reveal');
 }
 
-function hideReveal(): void {
+function clearReveal(): void {
   for (const id of ['reveal-year', 'reveal-artist', 'reveal-title', 'reveal-record']) $(id).textContent = '';
   $('reveal-year').style.color = '';
-  show('playing');
 }
 
 // Rules
@@ -227,7 +234,16 @@ $('stop').addEventListener('click', () => player.stop());
 $('next').addEventListener('click', showScan);
 $('reveal-hold').style.setProperty('--hold', `${REVEAL_HOLD_MS}ms`);
 holdToTrigger($('reveal-hold'), REVEAL_HOLD_MS, showReveal);
-$('reveal-back').addEventListener('click', hideReveal);
+$('reveal-back').addEventListener('click', () => {
+  clearReveal();
+  show('playing');
+});
+$('reveal-next').addEventListener('click', () => {
+  clearReveal();
+  showScan();
+});
+$('home-from-scan').addEventListener('click', goHome);
+$('home-from-playing').addEventListener('click', goHome);
 
 // The camera is released in the background and opened again on return.
 document.addEventListener('visibilitychange', () => {
