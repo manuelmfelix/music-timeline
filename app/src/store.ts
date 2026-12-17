@@ -1,3 +1,5 @@
+import type { SavedGame } from './game.ts';
+
 /**
  * The imported audio, in IndexedDB. Clips are stored as ArrayBuffers, not Blobs, because iOS 18.4
  * crashed when reading stored Blobs. Every call opens its own connection, because iOS can drop an
@@ -9,6 +11,7 @@ const DB_NAME = 'music-timeline';
 const CLIPS = 'clips';
 const META = 'meta';
 const CURRENT = 'current-pack';
+const GAME = 'game';
 
 interface CurrentPack {
   version: string;
@@ -85,3 +88,8 @@ export const discardUnfinished = (): Promise<void> =>
 
 export const loadClip = (version: string, id: string): Promise<ArrayBuffer | undefined> =>
   transact('readonly', (clips) => result<ArrayBuffer | undefined>(clips.get(clipKey(version, id))));
+
+/** The game being scored. It stays on this phone, like the songs. */
+export const loadGame = (): Promise<SavedGame | undefined> => transact('readonly', (_, meta) => result<SavedGame | undefined>(meta.get(GAME)));
+
+export const saveGame = (game: SavedGame): Promise<unknown> => transact('readwrite', (_, meta) => result(meta.put(game, GAME)));

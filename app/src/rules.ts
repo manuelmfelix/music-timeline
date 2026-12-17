@@ -1,4 +1,4 @@
-import { CHALLENGE_COST, FREE_CARD_COST, SKIP_COST, START_TOKENS, TOKEN_CAP, WIN_CARDS } from './constants.ts';
+import { CHALLENGE_COST, FREE_CARD_COST, NAMING_REWARD, SKIP_COST, START_TOKENS, TOKEN_CAP, WIN_CARDS } from './constants.ts';
 
 export interface RulesSection {
   heading: string;
@@ -53,7 +53,7 @@ export const RULES: RulesSection[] = [
   {
     heading: 'Tokens',
     items: [
-      `Earn ${tokens(1)}: on your turn, name the artist and the title before the card is turned over. It counts even if the card is in the wrong place. The table decides what is close enough. You can have ${TOKEN_CAP} at most.`,
+      `Earn ${tokens(NAMING_REWARD)}: on your turn, name the artist and the title before the card is turned over. It counts even if the card is in the wrong place. The table decides what is close enough. You can have ${TOKEN_CAP} at most.`,
       `Skip a song: pay ${tokens(SKIP_COST)} and scan a new card.`,
       `Get a free card: instead of scanning, pay ${tokens(FREE_CARD_COST)}, take the top card, turn it over and put it in the right place.`,
     ],

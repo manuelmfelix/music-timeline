@@ -20,7 +20,9 @@ The game is called **Mecoster** (decided by the user on 2026-12-17). Card IDs ke
 | Language | English everywhere (UI, cards, instructions). Song titles and artists stay as released. |
 | Card style | Vinyl / retro, square. Record label colour by decade. Reference samples: artboard "Style B: Vinyl" on the canvas "Music timeline game: card style samples". |
 
-## 2. Game rules (physical; the app does not track them)
+## 2. Game rules
+
+The cards and tokens are physical. The app can also keep score (section 5.3), but the game never depends on it.
 
 1. Each player starts with 1 random card face-up in their timeline and 2 tokens.
 2. On your turn, scan the next card. The app plays the clip. Replay as often as needed.
@@ -37,7 +39,7 @@ The game is called **Mecoster** (decided by the user on 2026-12-17). Card IDs ke
 8. First player with 10 cards in their timeline wins, starting card included. The win is immediate, also when the 10th card is stolen or bought.
 9. If the deck runs out, reshuffle the discards.
 
-Token numbers are constants (defined in `app/src/constants.ts` and imported by the How to play screen): `START_TOKENS=2`, `TOKEN_CAP=5`, `CHALLENGE_COST=1`, `SKIP_COST=1`, `FREE_CARD_COST=3`, `WIN_CARDS=10`. Expect to tune them after playtesting.
+Token numbers are constants (defined in `app/src/constants.ts` and imported by the How to play screen): `START_TOKENS=2`, `TOKEN_CAP=5`, `CHALLENGE_COST=1`, `SKIP_COST=1`, `FREE_CARD_COST=3`, `NAMING_REWARD=1`, `WIN_CARDS=10`. Expect to tune them after playtesting.
 
 ## 3. Repository layout
 
@@ -93,6 +95,8 @@ Columns: `id, artist, title, year_override, itunes_track_id_override, clip_start
 4. **Reveal**: a backup for damaged cards and disputes, not part of a normal turn and not in the instructions. Built last in M2. Reached only by a long-press (about 1.5s) on a small control. Shows year, artist and title from `songs.json`, with the record from the card: label and year in the colour of the decade, or the special pink record for BLACKPINK and JENNIE (colours for every song added on 2026-12-17, because the cards were printed in black and white). These colours never appear on the Playing screen, where they would give the song away. A "Back" button returns to Playing, and "Scan next card" goes straight to Scan.
 5. **How to play**: the instructions (section 7). Back returns to the screen it was opened from.
 
+Keeping score adds three more screens: **Modes**, **Players** and **Board** (section 5.3).
+
 ### 5.2 Technical requirements
 
 - Offline-first: the app shell is precached by the service worker. Imported audio is stored locally and never fetched from the network. Use IndexedDB only, storing raw bytes (`ArrayBuffer`) and building the `Blob` at play time, and call `navigator.storage.persist()`.
@@ -101,6 +105,27 @@ Columns: `id, artist, title, year_override, itunes_track_id_override, clip_start
 - Validate the imported zip against `manifest.json` (file count and `sha256`) and show clear errors. Also support re-importing to repair or update.
 - Screen should stay awake while playing if the Wake Lock API is available. Request it again when the app returns to the foreground.
 - No analytics, no network calls other than loading the app itself.
+
+### 5.3 Keeping score
+
+Asked for by the user on 2026-12-17. In development on the branch `score-tracking`; not in the published app until the user has tested it.
+
+Start asks how to play:
+
+- **Just play the songs**: screens 1 to 5 as described above, with no score. Reveal stays hidden.
+- **One phone for everyone**: 2 to 10 named players in turn order. The phone keeps every timeline and all tokens, and says whose turn it is.
+- **Everyone on their own phone**: each phone keeps only its owner's timeline and tokens. Phones are not connected. A phone without the audio pack can still do this ("Only keep my score"), because adding a card needs only `songs.json`.
+
+Rules of the screens:
+
+- The game starts by scanning each player's starting card. Scanning a card to add it (starting card, bought or won) never plays it.
+- In a scored game, "Hold to reveal" is a normal step, after the real card is turned over. It still needs the long press, so it cannot give the song away by accident. Reveal then asks for the result: Correct or Wrong, whether the artist and title were named, and on a shared phone who challenged and whether they were right. The app applies section 2.
+- Going back from a song without a result costs nothing and keeps the turn. Skip costs a token.
+- Buying a card opens the camera, takes the tokens once the card is scanned, and ends the turn.
+- On their own phone, a challenger who wins scans the card with "Add a card I won", and one who loses takes off a token by hand.
+- A card can be in only one timeline on a phone. The Board shows timelines in order of year, in the decade colours.
+- Tokens can be corrected by hand, and Undo takes back up to 30 steps. The game is saved on the phone after every step and can be continued. Only the last game is kept. Names never leave the phone.
+- The rules are pure functions in `app/src/game.ts`.
 
 ### 5.3 Tests
 

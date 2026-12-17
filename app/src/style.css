@@ -137,6 +137,44 @@ button.link { min-height: 44px; border: 0; color: var(--muted); font-size: 14px;
 /* Always in reach, because the text is longer than the screen. */
 #rules-back { position: sticky; bottom: calc(16px + env(safe-area-inset-bottom)); box-shadow: 0 0 0 10px var(--sleeve), 0 64px 0 10px var(--sleeve); }
 
+/* Keeping score */
+button.choice { width: 100%; padding: 14px 18px; display: flex; flex-direction: column; gap: 2px; text-align: left; }
+.choice span { font-size: 14px; font-weight: 400; color: var(--muted); }
+
+#players-form, #names, #verdict { width: 100%; display: flex; flex-direction: column; gap: 12px; }
+#names input, #challenger { width: 100%; padding: 0 16px; border: 2px solid var(--line); background: var(--panel); color: var(--ink); }
+#names input { min-height: 48px; }
+
+#board { justify-content: flex-start; gap: 12px; }
+#board-message:empty { display: none; }
+#board-players { width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+#board-players button { min-width: 0; min-height: 52px; padding: 6px 10px; border-color: var(--line); display: flex; flex-direction: column; justify-content: center; text-align: left; line-height: 1.25; }
+#board-players button[aria-pressed='true'] { background: var(--panel); border-color: var(--muted); }
+#board-players .name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 100%; align-self: stretch; }
+#board-players .turn .name::before { content: '\25B6\FE0E '; font-size: 12px; }
+#board-players .score { font-size: 12px; font-weight: 400; color: var(--muted); }
+#timeline-head { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 8px; }
+#timeline-head h2 { margin: 0; min-width: 0; overflow-wrap: anywhere; text-align: left; font: 400 21px/1.2 'Abril Fatface', Georgia, serif; }
+#tokens { display: flex; align-items: center; gap: 8px; white-space: nowrap; font-size: 15px; font-weight: 700; }
+#tokens button { min-height: 44px; width: 44px; padding: 0; border-color: var(--line); font-size: 20px; }
+#timeline { width: 100%; margin: 0; padding: 0; list-style: none; }
+#timeline li { margin: 0; padding: 8px 4px; display: flex; align-items: center; gap: 12px; border-top: 1px solid var(--line); }
+#timeline li.new { background: var(--panel); }
+#timeline svg { width: 40px; flex: none; }
+#timeline .year { font: 400 24px/1 'Abril Fatface', Georgia, serif; }
+#timeline .song { min-width: 0; font-weight: 700; font-size: 15px; line-height: 1.25; overflow-wrap: anywhere; }
+#timeline .artist { display: block; font-size: 13px; font-weight: 400; color: var(--muted); }
+
+.scoring .links { flex-wrap: wrap; width: 100%; }
+.scoring #reveal-hold { order: -1; flex: 1 0 100%; min-height: 56px; border: 2px solid var(--vinyl); color: var(--ink); font-size: 17px; font-weight: 700; }
+#reveal.scoring { gap: 12px; }
+.scoring #reveal-record { width: min(180px, 18dvh); margin-bottom: 0; }
+.scoring #reveal-year { font-size: 64px; }
+.scoring #reveal-title { font-size: 21px; margin-bottom: 4px; }
+#challenger { font: inherit; border-radius: 12px; min-height: 52px; }
+.check { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 44px; font-weight: 700; font-size: 15px; }
+.check input { width: 24px; height: 24px; min-height: 0; accent-color: var(--vinyl); }
+
 #update {
   position: fixed;
   left: 16px;
