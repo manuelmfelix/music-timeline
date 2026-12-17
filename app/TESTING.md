@@ -39,7 +39,7 @@ Do this on one iPhone (iOS 18.4 or later) and one Android phone (current Chrome)
 16. Leave the phone on the table for 3 minutes on the Scan screen. The screen stays on.
 17. Pull down the notification shade or Control Center during a song. It shows no artist, title or year.
 
-**Game modes** (branch `score-tracking`, in the test app)
+**Game modes**
 
 18. "Main game mode" works as in steps 5 to 12.
 19. "Tracking game mode" on two phones: scan a first card on each. It is added without playing.
@@ -56,3 +56,4 @@ Do this on one iPhone (iOS 18.4 or later) and one Android phone (current Chrome)
 |---|---|---|---|
 | 2026-12-16 | iPhone | not noted | None. All 17 steps passed (reported by the user) with the 20-song pack. |
 | 2026-12-16 | Android | not noted | None. All 17 steps passed (reported by the user) with the 20-song pack. |
+| 2026-12-17 | Not noted | not noted | None. The user reported that everything worked on the phones, in the test app with the three game modes. |

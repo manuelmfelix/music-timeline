@@ -108,7 +108,7 @@ The game modes add four more screens: **Modes**, **Players**, **Board** and **Pl
 
 ### 5.3 Game modes
 
-Asked for by the user on 2026-12-17. In development on the branch `score-tracking`; not in the published app until the user has tested it. Start asks for the mode. In the order of the menu, each with its own colour:
+Asked for by the user on 2026-12-17. Tested on phones and approved by the user on the same day. Start asks for the mode. In the order of the menu, each with its own colour:
 
 1. **Main game mode** (pink `#C2255C`): physical cards and tokens. Screens 1 to 5 as described above, with no score. Reveal stays hidden.
 2. **Tracking game mode** (blue `#1B62B0`): physical cards, and everyone uses their own phone, which keeps only its owner's timeline and tokens. Phones are not connected. A phone without the audio pack can still do this ("Only keep my score"), because adding a card needs only `songs.json`.
