@@ -52,11 +52,11 @@ export function tokensPdf(): Promise<Uint8Array> {
 
 // Box
 
-export const BOX = { width: 200, height: 90 };
+export const BOX = { width: 180, height: 85 };
 const BOX_BLEED = 3;
 
 function drawBoxFace(doc: PDFKit.PDFDocument): void {
-  const record = { x: 166, y: 31, radius: 26 };
+  const record = { x: 148, y: 29, radius: 24 };
   doc.rect(-BOX_BLEED, -BOX_BLEED, BOX.width + 2 * BOX_BLEED, BOX.height + 2 * BOX_BLEED).fill(SLEEVE);
 
   // One stripe per decade: a timeline that runs in from the left and turns around the record.
@@ -68,13 +68,13 @@ function drawBoxFace(doc: PDFKit.PDFDocument): void {
     const y = record.y + r;
     doc.path(`M-10 ${y}H${record.x}A${r} ${r} 0 0 0 ${record.x + r} ${record.y}V-10`).lineWidth(stripe).stroke(colour);
     const age = decades.length - 1 - i;
-    write(doc, 'bold', `${decade}s`, 12 + age * 15, y + 0.72, 2, SLEEVE, 0.08);
+    write(doc, 'bold', `${decade}s`, 11 + age * 14, y + 0.72, 2, SLEEVE, 0.08);
   });
 
   logoRecord(doc, record.x, record.y, record.radius);
 
-  write(doc, 'year', GAME_NAME, 11, 36, 28, INK);
-  write(doc, 'bold', 'SCAN · LISTEN · GUESS THE YEAR', 12.6, 48.5, 4.1, MUTED, 0.2);
+  write(doc, 'year', GAME_NAME, 10, 33, 25.5, INK);
+  write(doc, 'bold', 'SCAN · LISTEN · GUESS THE YEAR', 11.5, 45, 3.8, MUTED, 0.2);
 }
 
 function write(doc: PDFKit.PDFDocument, font: 'year' | 'bold', value: string, x: number, baseline: number, size: number, colour: string, spacing = 0): void {
@@ -113,8 +113,8 @@ function cuttingMarks(doc: PDFKit.PDFDocument, left: number, top: number, { widt
 
 // Inside the box
 
-/** Smaller than the lid, so it fits inside it. */
-export const INSERT = { width: 180, height: 80 };
+/** The inside of the box is slightly narrower than its face. */
+export const INSERT = { width: 178, height: 85 };
 export const APP_URL = 'https://manuelmfelix.github.io/music-timeline/';
 
 export interface Inserts {
@@ -147,7 +147,7 @@ export function insertsPdf({ name, title, packLink }: Inserts): Promise<Uint8Arr
 
 /** The box face in black and pink. There is room under the text to sign by hand. */
 function drawDedication(doc: PDFKit.PDFDocument, name: string, title: string): void {
-  const record = { x: 148, y: 31, radius: 25 };
+  const record = { x: 145, y: 33, radius: 25 };
   const [stripe, gap] = [2.7, 0.45];
   [FAN.vinyl, FAN.hotPink, FAN.pink, FAN.palePink].forEach((colour, i) => {
     const r = record.radius + 3.2 + stripe / 2 + i * (stripe + gap);
@@ -157,14 +157,14 @@ function drawDedication(doc: PDFKit.PDFDocument, name: string, title: string): v
   drawFanRecord(doc, 0, 0, { words: name.toUpperCase(), centre: 'heart' });
   doc.restore();
 
-  const size = Math.min(21, (21 * 105) / doc.font('year').fontSize(21).widthOfString(title));
-  write(doc, 'year', title, 11, 28, size, INK);
-  write(doc, 'bold', 'Every song takes us back to a year.', 12, 39, 4.2, MUTED);
-  write(doc, 'bold', "Here's to all the ones still to come.", 12, 45, 4.2, MUTED);
+  const size = Math.min(21, (21 * 102) / doc.font('year').fontSize(21).widthOfString(title));
+  write(doc, 'year', title, 11, 31, size, INK);
+  write(doc, 'bold', 'Every song takes us back to a year.', 12, 42, 4.2, MUTED);
+  write(doc, 'bold', "Here's to all the ones still to come.", 12, 48, 4.2, MUTED);
 }
 
 function drawStartCard(doc: PDFKit.PDFDocument, packLink?: string): void {
-  write(doc, 'year', 'Start here', 10, 16, 12, INK);
+  write(doc, 'year', 'Start here', 10, 18, 12, INK);
   const steps = [
     "Scan the app code with your phone's camera and open the link.",
     'Add it to your Home Screen. iPhone, in Safari: Share, then Add to Home Screen. Android, in Chrome: menu, then Install app.',
@@ -172,22 +172,22 @@ function drawStartCard(doc: PDFKit.PDFDocument, packLink?: string): void {
     packLink ? 'Scan the songs code and save the zip file. Do not unzip it.' : 'Ask us for the songs file (audio-pack.zip). Do not unzip it.',
     'Tap Import audio pack, choose that file, then tap Start.',
   ];
-  const textWidth = packLink ? 74 : 110;
-  let y = 21;
+  const textWidth = packLink ? 73 : 110;
+  let y = 24;
   steps.forEach((step, i) => {
     write(doc, 'bold', String(i + 1), 10, y + 2.9, 4.2, FAN.hotPink);
     doc.font('bold').fontSize(3.2).fillColor(INK).text(step, 16, y, { width: textWidth, lineGap: 0.2 });
     y = doc.y + 1.3;
   });
   doc.font('bold').fontSize(2.8).fillColor(MUTED);
-  doc.text('You only do this once, with internet. After that, one phone is enough for everyone. For the rules, tap How to play.', 10, 72, { width: INSERT.width - 20 });
+  doc.text('You only do this once, with internet. After that, one phone is enough for everyone. For the rules, tap How to play.', 10, 75.5, { width: INSERT.width - 20 });
 
   const codes: [string, string][] = [['THE APP', APP_URL], ...(packLink ? [['THE SONGS', packLink] as [string, string]] : [])];
   codes.forEach(([label, value], i) => {
     const side = 36;
     const x = INSERT.width - 10 - (codes.length - i) * side - (codes.length - 1 - i) * 4;
-    doc.roundedRect(x, 18, side, side, 2).lineWidth(0.3).fillAndStroke(PANEL, INK);
-    drawQrCode(doc, value, x + 4, 22, side - 8);
-    write(doc, 'bold', label, x + 0.5, 60, 3, MUTED, 0.2);
+    doc.roundedRect(x, 21, side, side, 2).lineWidth(0.3).fillAndStroke(PANEL, INK);
+    drawQrCode(doc, value, x + 4, 25, side - 8);
+    write(doc, 'bold', label, x + 0.5, 63, 3, MUTED, 0.2);
   });
 }

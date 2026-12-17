@@ -12,9 +12,9 @@ it('makes two A4 pages with at least 30 tokens of 3 cm', async () => {
   expect(TOKEN_GRID.columns * TOKEN_GRID.rows).toBeGreaterThanOrEqual(30);
 });
 
-it('makes a 20 x 9 cm box face with the name of the game', async () => {
+it('makes an 18 x 8.5 cm box face with the name of the game', async () => {
   const [page] = await readPdf(await boxPdf());
-  expect(BOX).toEqual({ width: 200, height: 90 });
+  expect(BOX).toEqual({ width: 180, height: 85 });
   expect(mm(page!.view[2]!)).toBeCloseTo(297);
   expect(await readText(page!)).toContain('Mecoster');
 });

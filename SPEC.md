@@ -121,8 +121,8 @@ Columns: `id, artist, title, year_override, itunes_track_id_override, clip_start
 
 - **Instructions** are in the app, not on paper (decided by the user on 2026-12-17): a "How to play" screen, opened from Setup and Scan, never from Playing. The text is in `app/src/rules.ts`, follows section 2 and takes its numbers from the constants file, so they cannot drift.
 - **Tokens:** 30 tokens of 3 cm, the record with the friends' logo. `tokens.pdf` has 35 on an A4 page, so there are 5 spares. A second, equal page allows double-sided printing.
-- **Box face:** 20 x 9 cm, glued on an existing box. The record with the logo appears only in the top right corner. One stripe per decade, in the card colours.
-- **Inside the box:** two 18 x 8 cm cards. "Start here" has a code for the app, the setup steps and, if a link is given, a code to download the audio pack. The other is a personal dedication.
+- **Box face:** 18 x 8.5 cm (the user measured the box on 2026-12-17), glued on an existing box. The record with the logo appears only in the top right corner. One stripe per decade, in the card colours.
+- **Inside the box:** two 17.8 x 8.5 cm cards. "Start here" has a code for the app, the setup steps and, if a link is given, a code to download the audio pack. The other is a personal dedication.
 - The repository is public, so the name in the dedication and the download link are given on the command line and never committed.
 - `npm run extras -- [--for NAME] [--title TEXT] [--pack-link URL]` writes `tokens.pdf`, `box-face.pdf`, `box-face.png` and `box-inserts.pdf` to `dist/`.
 
