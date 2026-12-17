@@ -27,6 +27,8 @@ async function main(): Promise<void> {
   const unknown = positionals.filter((id) => !lock.songs[id]);
   if (unknown.length) throw new Error(`Unknown cards: ${unknown.join(', ')}`);
   const cards = Object.entries(lock.songs)
+    // JavaScript lists keys like "100" before "001".
+    .sort(([a], [b]) => a.localeCompare(b))
     .filter(([id]) => positionals.length === 0 || positionals.includes(id))
     .map(([id, { year, artist, title }]): Card => {
       if (year === null) throw new Error(`Song ${id} has no year`);

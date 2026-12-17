@@ -1,6 +1,7 @@
 import { createRequire } from 'node:module';
 import QRCode from 'qrcode';
 import { CARD_PREFIX } from '../../app/src/pack.ts';
+import { drawFanRecord, fanRecord } from './fan-record.ts';
 
 /** Both sides are drawn on a 300 x 300 grid, the size of the approved samples, and scaled to the real card. */
 export const GRID = 300;
@@ -24,6 +25,9 @@ const DECADE_COLOURS: Record<number, string> = {
   2020: '#3E4A57',
 };
 const BEFORE_1950 = '#5F3A22';
+
+/** Height of the printed card number: 1.2 mm on a 60 mm card. */
+const ID_SIZE = 6;
 
 export function decadeColour(year: number): string {
   const colour = year < 1950 ? BEFORE_1950 : DECADE_COLOURS[Math.floor(year / 10) * 10];
@@ -65,7 +69,8 @@ export function drawScanSide(doc: PDFKit.PDFDocument, id: string): void {
   }
   doc.fill(VINYL);
 
-  centred(doc, id, 34, 13);
+  // Only for typing in a damaged card. Too small to read from across the table and remember.
+  centred(doc, id, 36, ID_SIZE);
   centred(doc, 'SCAN · LISTEN · GUESS', 273, 10);
 }
 
@@ -82,7 +87,10 @@ export function drawSongSide(doc: PDFKit.PDFDocument, card: Card): void {
   const yearLine = artistTop - 23;
 
   background(doc);
-  record(doc, 205, 92 - (235 - yearLine), colour);
+  const recordTop = 92 - (235 - yearLine);
+  const fan = fanRecord(card.artist);
+  if (fan) drawFanRecord(doc, 205, recordTop, fan);
+  else record(doc, 205, recordTop, colour);
   text(doc, 'year', String(card.year), 20, yearLine, 56, colour);
   artist.lines.forEach((line, i) => text(doc, 'bold', line, 20, artistTop + i * artist.lineHeight, artist.size, MUTED, 0.16));
   title.lines.forEach((line, i) => text(doc, 'bold', line, 20, titleTop + i * title.lineHeight, title.size, INK));

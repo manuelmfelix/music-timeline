@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { checkPrintShopPdf, readCodes, readPdf, readText } from '../src/check.ts';
 import { decadeColour, type Card } from '../src/design.ts';
+import { fanRecord } from '../src/fan-record.ts';
 import { homeLayout, homePdf, printShopPdf } from '../src/sheets.ts';
 
 /** Years 1950 to 2029, so every decade colour is used. */
@@ -24,6 +25,21 @@ describe('print shop PDF', () => {
   it('shows nothing about the song on the scan side', async () => {
     const [a] = await readPdf(await printShopPdf([song('Queen', 'Bohemian Rhapsody', 1975)], 60));
     expect(await readText(a!)).toBe('001SCAN·LISTEN·GUESS');
+  });
+
+  it('prints the card number too small to remember', async () => {
+    const [a] = await readPdf(await printShopPdf(deck(1), 60));
+    const { items } = await a!.getTextContent();
+    const number = items.find((i) => 'str' in i && i.str.startsWith('0'));
+    if (!number || !('height' in number)) throw new Error('There is no number');
+    expect((number.height / 72) * 25.4).toBeLessThan(1.3);
+  });
+
+  it('gives the special records the same scan side and text as any other card', async () => {
+    const cards = [song('BLACKPINK', 'Pink Venom', 2022), song('The Weeknd, JENNIE & Lily-Rose Depp', 'One of the Girls', 2023)].map((c, i) => ({ ...c, id: `00${i + 1}` }));
+    const pdf = await printShopPdf(cards, 60);
+    await checkPrintShopPdf(pdf, cards);
+    expect(await readText((await readPdf(pdf))[0]!)).toBe('001SCAN·LISTEN·GUESS');
   });
 
   it('never cuts off long names', async () => {
@@ -76,4 +92,11 @@ it('has a colour for every decade up to now and stops after that', () => {
   expect(new Set(colours).size).toBe(9);
   expect(decadeColour(1979)).toBe(decadeColour(1970));
   expect(() => decadeColour(2031)).toThrow(/no card colour/);
+});
+
+it('uses the special record for BLACKPINK and JENNIE only', () => {
+  expect(fanRecord('BLACKPINK')?.words).toBe('BLACKPINK');
+  expect(fanRecord('The Weeknd, JENNIE & Lily-Rose Depp')?.words).toBe('JENNIE');
+  expect(fanRecord('The Weeknd')).toBeUndefined();
+  expect(fanRecord('P!nk')).toBeUndefined();
 });
