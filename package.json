@@ -13,7 +13,6 @@
     "dev": "vite app",
     "build": "vite build app",
     "preview": "vite preview app",
-    "publish-test": "sh app/publish-test.sh",
     "test-cards": "tsx app/test/cards-page.ts",
     "cards": "tsx cards/src/cli.ts",
     "extras": "tsx cards/src/extras-cli.ts"

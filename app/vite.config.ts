@@ -18,12 +18,8 @@ const contentSecurityPolicy: Plugin = {
   transformIndexHtml: () => [{ tag: 'meta', attrs: { 'http-equiv': 'Content-Security-Policy', content: CSP }, injectTo: 'head-prepend' }],
 };
 
-// `npm run publish-test` builds a second app, with its own name and address.
-const base = process.env.APP_BASE ?? '/music-timeline/';
-const name = process.env.APP_NAME ?? 'Mecoster';
-
 export default defineConfig({
-  base,
+  base: '/music-timeline/',
   build: { target: 'es2022' },
   plugins: [
     contentSecurityPolicy,
@@ -31,8 +27,8 @@ export default defineConfig({
       // The user chooses when to update, because updating reloads the app.
       registerType: 'prompt',
       manifest: {
-        name,
-        short_name: name,
+        name: 'Mecoster',
+        short_name: 'Mecoster',
         description: 'Scan a card, hear a song, place it in your timeline.',
         display: 'standalone',
         orientation: 'portrait',
