@@ -1,5 +1,5 @@
 {
-  "lastId": 242,
+  "lastId": 249,
   "songs": {
     "100": {
       "artist": "Rosinha",
@@ -3742,6 +3742,164 @@
       "musicbrainz": {
         "problem": "no dated official release found",
         "candidates": []
+      }
+    },
+    "243": {
+      "artist": "Moonspell",
+      "title": "Noddy",
+      "year": 2006,
+      "yearSource": "override",
+      "flags": [],
+      "itunesFor": "Moonspell | Noddy",
+      "itunes": {
+        "problem": "NO_PREVIEW",
+        "detail": "not found in PT or US"
+      }
+    },
+    "244": {
+      "artist": "Scatman John",
+      "title": "Scatman (Ski-Ba-Bop-Ba-Dop-Bop)",
+      "year": 1994,
+      "yearSource": "musicbrainz",
+      "flags": [],
+      "itunesFor": "Scatman John | Scatman (Ski-Ba-Bop-Ba-Dop-Bop)",
+      "itunes": {
+        "track": {
+          "trackId": 330241516,
+          "storefront": "PT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/4d/f1/014df144-d2cf-438e-e6c3-2657a075b8c9/mzaf_17769503112125329875.plus.aac.p.m4a",
+          "artistName": "Scatman John",
+          "trackName": "Scatman (ski-ba-bop-ba-dop-bop)",
+          "collectionName": "Scatman's World",
+          "releaseYear": 1994,
+          "version": "studio"
+        }
+      },
+      "musicbrainzFor": "Scatman John | Scatman (Ski-Ba-Bop-Ba-Dop-Bop)",
+      "musicbrainz": {
+        "year": 1994,
+        "release": "Scatman (Ski-Ba-Bop-Ba-Dop-Bop) (1994-12)",
+        "recordings": 34
+      }
+    },
+    "245": {
+      "artist": "Ram Jam",
+      "title": "Black Betty",
+      "year": 1977,
+      "yearSource": "override",
+      "flags": [],
+      "itunesFor": "Ram Jam | Black Betty",
+      "itunes": {
+        "track": {
+          "trackId": 193764124,
+          "storefront": "PT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/12/00/35/12003517-b6c2-d9c7-582f-5b5d0a9f2010/mzaf_15590025765322013582.plus.aac.p.m4a",
+          "artistName": "Ram Jam",
+          "trackName": "Black Betty",
+          "collectionName": "Disco Super Hits",
+          "releaseYear": 1972,
+          "version": "studio"
+        }
+      },
+      "musicbrainzFor": "Ram Jam | Black Betty",
+      "musicbrainz": {
+        "year": 1977,
+        "release": "Black Betty (1977)",
+        "recordings": 42
+      }
+    },
+    "246": {
+      "artist": "Paulo Durão",
+      "title": "Chá da Índia, Chá da Pérsia, Chá Chinês",
+      "year": 2002,
+      "yearSource": "override",
+      "flags": [],
+      "itunesFor": "Paulo Durão | Chá da Índia, Chá da Pérsia, Chá Chinês",
+      "itunes": {
+        "problem": "NO_PREVIEW",
+        "detail": "not found in PT or US"
+      }
+    },
+    "247": {
+      "artist": "Lou Bega",
+      "title": "Mambo No. 5 (A Little Bit Of...)",
+      "year": 1999,
+      "yearSource": "override",
+      "flags": [],
+      "itunesFor": "Lou Bega | Mambo No. 5 (A Little Bit Of...)",
+      "itunes": {
+        "track": {
+          "trackId": 1322068804,
+          "storefront": "PT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/12/14/951214ff-a3f2-7b9c-094c-385b382b5a14/mzaf_6010878480642586774.plus.aac.p.m4a",
+          "artistName": "Lou Bega",
+          "trackName": "Mambo No. 5 (a Little Bit of...)",
+          "collectionName": "A Little Bit of Mambo",
+          "releaseYear": 1999,
+          "version": "studio"
+        }
+      },
+      "musicbrainzFor": "Lou Bega | Mambo No. 5 (A Little Bit Of...)",
+      "musicbrainz": {
+        "problem": "only compilations found, the oldest from 1999",
+        "candidates": [
+          {
+            "year": 1999,
+            "release": "La fiesta del milenio (1999-12-11)"
+          }
+        ]
+      }
+    },
+    "248": {
+      "artist": "Rednex",
+      "title": "Cotton Eye Joe",
+      "year": 1994,
+      "yearSource": "musicbrainz",
+      "flags": [],
+      "itunesFor": "Rednex | Cotton Eye Joe",
+      "itunes": {
+        "track": {
+          "trackId": 1297392650,
+          "storefront": "PT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/a2/69/30a26969-0269-2aa1-94a5-b1d83f0bc01e/mzaf_4987706653241660299.plus.aac.p.m4a",
+          "artistName": "Rednex",
+          "trackName": "Cotton Eye Joe",
+          "collectionName": "Sex & Violins",
+          "releaseYear": 1994,
+          "version": "studio"
+        }
+      },
+      "musicbrainzFor": "Rednex | Cotton Eye Joe",
+      "musicbrainz": {
+        "year": 1994,
+        "release": "Cotton Eye Joe (1994)",
+        "recordings": 21
+      }
+    },
+    "249": {
+      "artist": "Van Halen",
+      "title": "Jump",
+      "year": 1983,
+      "yearSource": "musicbrainz",
+      "flags": [],
+      "itunesFor": "Van Halen | Jump",
+      "itunes": {
+        "track": {
+          "trackId": 976832495,
+          "storefront": "PT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/fa/f1/89faf128-b7de-808a-6893-4fc730dcfbe4/mzaf_10903024022773138434.plus.aac.p.m4a",
+          "artistName": "Van Halen",
+          "trackName": "Jump",
+          "collectionName": "1984",
+          "releaseYear": 1983,
+          "version": "studio"
+        }
+      },
+      "musicbrainzFor": "Van Halen | Jump",
+      "musicbrainz": {
+        "year": 1983,
+        "release": "Jump (1983)",
+        "recordings": 15
       }
     },
     "001": {
