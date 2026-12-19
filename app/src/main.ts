@@ -7,6 +7,7 @@ import { drawBoard, nameOf } from './board.ts';
 import { cardProblem, parseTypedId } from './cards.ts';
 import { CHALLENGE_COST, FREE_CARD_COST, NAMING_REWARD, REVEAL_HOLD_MS, SKIP_COST } from './constants.ts';
 import { fanRecord, fanRecordSvg } from './fan-record.ts';
+import { homeBackSvg } from './home-record.ts';
 import { decadeColour, recordSvg } from './record.ts';
 import * as rules from './game.ts';
 import { MODES, type Mode } from './modes.ts';
@@ -465,6 +466,11 @@ function writeRules(): void {
 // Wiring
 
 $('logo').setAttribute('d', LOGO_PATH);
+const homeBack = homeBackSvg(import.meta.env.VITE_DEDICATION);
+if (homeBack) {
+  $('home-record-back').innerHTML = homeBack;
+  $('home-record').classList.add('two-sided');
+}
 writeRules();
 $('rules-from-setup').addEventListener('click', () => showRules(showSetup));
 $('rules-from-board').addEventListener('click', () => showRules(showBoard));

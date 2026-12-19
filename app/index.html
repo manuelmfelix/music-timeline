@@ -12,7 +12,13 @@
   </head>
   <body>
     <main id="setup" class="screen" hidden>
-      <svg class="record" viewBox="0 0 200 200" aria-hidden="true"><use href="#record" /></svg>
+      <div id="home-record" class="record" aria-hidden="true">
+        <div class="sides">
+          <div class="side"><svg viewBox="0 0 200 200"><use href="#record" /></svg></div>
+          <!-- Drawn by main.ts when the app was built with a name. -->
+          <div class="side back"><svg id="home-record-back" viewBox="-107 -107 214 214"></svg></div>
+        </div>
+      </div>
       <h1>Mecoster</h1>
 
       <div id="install-ios" hidden>

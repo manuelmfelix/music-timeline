@@ -49,6 +49,7 @@ Do this on one iPhone (iOS 18.4 or later) and one Android phone (current Chrome)
 23. "Digital game mode" with three names: songs start without another tap, and the camera is never used.
 24. Play some turns with and without a challenge. The answer, the cards and the tokens are right, and everyone can read and tap the timeline.
 25. In the middle of a game, close the app fully and open it. "Continue the game" brings everything back.
+26. On the first screen the record spins and turns over: the logo on one side, the pink record with the name on the other. The name is not written backwards.
 
 ## Results
 

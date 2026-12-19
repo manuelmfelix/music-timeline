@@ -33,6 +33,9 @@ jobs:
       - run: npm run typecheck
       - run: npm test
       - run: npm run build
+        env:
+          # The name on the other side of the home record. A secret, because the repository is public.
+          VITE_DEDICATION: ${{ secrets.DEDICATION }}
       - uses: actions/upload-pages-artifact@v5
         with:
           path: app/dist

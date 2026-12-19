@@ -26,6 +26,7 @@ A private-use, Hitster-style music timeline party game. A PWA scans QR cards (`h
 - Pushing to `main` publishes the app to GitHub Pages (`.github/workflows/publish.yml`).
 - `npm run cards -- [IDs] [--size 60]` writes the card PDFs and a preview to `dist/` (printing: see `README.md`).
 - `npm run extras -- [--for NAME] [--title TEXT] [--pack-link URL]` writes the tokens, the box face and the cards for inside the box to `dist/`. Never commit the name or the link: the repository is public.
+- The home record gets its second side from `VITE_DEDICATION` at build time: the repository secret `DEDICATION` when publishing, `app/.env.local` on this computer. Never commit that name either.
 
 ## Conventions
 
